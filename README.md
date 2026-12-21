@@ -37,6 +37,18 @@ I love ASUS hardware. This curved display has enormous potential, and I wanted m
 
 Pin imbalance indicators are diagnostic observations, not certified electrical protection. Studio does not automatically shut down the machine or replace motherboard pump/fan control.
 
+## On the real cooler
+
+These owner-recorded GIFs show the **ASUS ROG RYUO IV SLC 360 ARGB** in use. They are silent, looping excerpts at normal speed, with loading waits and camera pans shortened. Weather location details are blurred for privacy; sensor values are the readings captured in the recording.
+
+**Changing backgrounds** — Studio's folded preview, followed by animated background changes on the actual curved display. The six-pin group stays on the front.
+
+![Studio preview and background changes on the real cooler, with weather location blurred](docs/images/background-changing-demo.gif)
+
+**Automatic game profiles** — launching Team Fortress 2 and Portal 2 in Steam, followed by their animated cooler backgrounds with the six-pin dashboard still visible.
+
+![Team Fortress 2 and Portal 2 launches and their cooler profiles, with weather location blurred](docs/images/game-profile-switching-demo.gif)
+
 ## A look at Studio
 
 Preview images use **simulated data** and an illustrative profile. They do not contain an owner's live device identifiers or weather location.
