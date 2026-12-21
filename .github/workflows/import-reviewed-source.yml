@@ -11,13 +11,17 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-      - name: Guard one-time import
+        with:
+          fetch-depth: 2
+      - name: Guard one-time import and reviewed public base
         id: guard
         shell: bash
         run: |
-          if test -f .github/imported-0.8.0; then
+          if test -f .github/imported-0.8.1; then
             echo 'skip=true' >> "$GITHUB_OUTPUT"
           else
+            test "$(git rev-parse HEAD^)" = ad8cff8a9060c62be717d684089d17229b8c4860
+            test "$(git diff --name-only HEAD^ HEAD)" = .github/workflows/import-reviewed-source.yml
             echo 'skip=false' >> "$GITHUB_OUTPUT"
           fi
       - name: Download reviewed source from this repository's draft release
@@ -27,7 +31,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p "$RUNNER_TEMP/ryuo-source"
-          gh release download v0.8.0-preview.1 --repo "$GITHUB_REPOSITORY" --pattern RYUO-Studio-0.8.0-source.zip --dir "$RUNNER_TEMP/ryuo-source"
+          gh release download v0.8.1-preview.1 --repo "$GITHUB_REPOSITORY" --pattern RYUO-Studio-0.8.1-source.zip --dir "$RUNNER_TEMP/ryuo-source"
       - name: Verify archive and every source file before extraction
         if: steps.guard.outputs.skip != 'true'
         shell: bash
@@ -35,21 +39,22 @@ jobs:
           python3 - <<'PY'
           import hashlib, json, os, stat, zipfile
           from pathlib import Path, PurePosixPath
-          source_sha = '5c03b225476bb7efb2fe9b0c179decf1d92eefd2d4e208b291504c0f5d6e5fb2'
-          archive = Path(os.environ['RUNNER_TEMP']) / 'ryuo-source/RYUO-Studio-0.8.0-source.zip'
+          source_sha = 'db887df05151444496df52926f39719a765533b6191f2a552620de9430459885'
+          archive = Path(os.environ['RUNNER_TEMP']) / 'ryuo-source/RYUO-Studio-0.8.1-source.zip'
           with archive.open('rb') as stream:
               assert hashlib.file_digest(stream, 'sha256').hexdigest() == source_sha, 'Archive hash mismatch'
-          prefix = 'RYUO-Studio-0.8.0/'
+          prefix = 'RYUO-Studio-0.8.1/'
           with zipfile.ZipFile(archive) as bundle:
               infos = bundle.infolist()
-              assert len({i.filename for i in infos}) == len(infos), 'Duplicate archive entries'
+              assert len({i.filename.casefold() for i in infos}) == len(infos), 'Duplicate archive entries'
               manifest_name = prefix + 'SOURCE-MANIFEST.json'
               manifest = json.loads(bundle.read(manifest_name))
-              assert manifest['version'] == '0.8.0' and len(manifest['files']) == 385
+              assert manifest['version'] == '0.8.1' and len(manifest['files']) == 394
               assert manifest['privateHistoryIncluded'] is False
               assert manifest['personalDataIncluded'] is False
               assert manifest['fullAsusFirmwareIncluded'] is False
               expected = {prefix + row['path']: row for row in manifest['files']}
+              assert len(expected) == len(manifest['files'])
               assert set(i.filename for i in infos) == set(expected) | {manifest_name}, 'Unexpected archive entries'
               assert sum(i.file_size for i in infos) < 400_000_000
               for info in infos:
@@ -58,7 +63,10 @@ jobs:
                   parts = PurePosixPath(rel).parts
                   assert parts and not PurePosixPath(rel).is_absolute()
                   assert '\\' not in rel and ':' not in rel
-                  assert all(part not in ('..', '.', '.git', '.github') for part in parts)
+                  assert PurePosixPath(rel).as_posix() == rel
+                  assert all(part not in ('..', '.', '.git') for part in parts)
+                  if '.github' in parts:
+                      assert rel == '.github/ISSUE_TEMPLATE/firmware-compatibility.yml'
                   assert not stat.S_ISLNK(info.external_attr >> 16)
                   payload = bundle.read(info)
                   if info.filename != manifest_name:
@@ -71,8 +79,8 @@ jobs:
                   dest.parent.mkdir(parents=True, exist_ok=True)
                   dest.write_bytes(bundle.read(info))
                   dest.chmod(0o755 if dest.suffix == '.sh' else 0o644)
-          Path('.github/imported-0.8.0').write_text(source_sha + '\n')
-          print('Verified 385 reviewed files; no private development history imported.')
+          Path('.github/imported-0.8.1').write_text(source_sha + '\n')
+          print('Verified 394 reviewed files; no private development history imported.')
           PY
       - name: Commit reviewed source and tag its complete tree
         if: steps.guard.outputs.skip != 'true'
@@ -81,7 +89,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
-          git commit -m 'Publish reviewed RYUO Studio 0.8.0 community source'
+          git commit -m 'Publish reviewed RYUO Studio 0.8.1 compatibility reports'
           git push origin HEAD:main
-          git tag v0.8.0-preview.1
-          git push origin v0.8.0-preview.1
+          git tag v0.8.1-preview.1
+          git push origin v0.8.1-preview.1
