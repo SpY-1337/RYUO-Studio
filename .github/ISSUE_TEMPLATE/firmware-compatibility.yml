@@ -1,0 +1,74 @@
+name: Firmware compatibility (read-only)
+description: Request verification of an exact cooler and ASUS firmware build using a reviewed, redacted report.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Unverified firmware remains blocked from flashing. This form requests investigation; it cannot authorize an installation.
+
+        In Studio0.8.1 or later, open Display settings → Open firmware installer → Collect read-only report. Review the JSON before sharing it. See the [report guide](https://github.com/SpY-1337/RYUO-Studio/blob/main/docs/COMPATIBILITY-REPORT.md) and [support table](https://github.com/SpY-1337/RYUO-Studio/blob/main/docs/FIRMWARE-SUPPORT.md).
+
+        Do not attach full firmware backups, AppData/configuration folders, logs, installer status, serial numbers, tokens, local paths or screenshots revealing your location.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Report and privacy checks
+      options:
+        - label: I collected this using Studio's read-only report action, without flashing an unverified image.
+          required: true
+        - label: I reviewed the JSON and removed any personal details I added; I am not posting raw output, backups, logs or private settings.
+          required: true
+        - label: I understand this report does not enable flashing and an unverified base must remain blocked.
+          required: true
+  - type: dropdown
+    id: cooler
+    attributes:
+      label: Exact cooler variant
+      description: A cm16 identity alone cannot distinguish an unverified enclosure variant.
+      options:
+        - ASUS ROG RYUO IV SLC 360 ARGB (black)
+        - ASUS ROG RYUO IV SLC 360 ARGB White Edition (unverified)
+        - Unsure or another cooler (unverified)
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating system
+      options:
+        - Windows x64
+        - Native Ubuntu
+        - Native Linux Mint
+        - WSL or virtual machine (software testing only)
+        - Another platform
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: Reason for the report
+      options:
+        - Older ASUS firmware
+        - Newer or different build
+        - Same version label but a failed exact-base check
+        - Unverified cooler variant
+        - Read-only identification or connection problem
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Reviewed redacted compatibility report
+      description: Paste only the JSON from Copy JSON or ryuo-compatibility-report.json. Do not paste the surrounding installer status or raw command output.
+      placeholder: Paste the complete reviewed report here.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Optional short description
+      description: Describe the observed behaviour without identifiers, paths, locations, logs or credentials.
+    validations:
+      required: false

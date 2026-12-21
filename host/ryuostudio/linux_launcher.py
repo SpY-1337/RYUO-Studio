@@ -79,7 +79,7 @@ def main(argv=None):
             log.flush();detail=log_path.read_text(encoding='utf-8',errors='replace')[-2000:]
             raise RuntimeError('Local service did not start. '+detail)
         record=endpoints(json.loads(line),child.pid)
-        marker.write_text(json.dumps(dict(record,launcherPid=os.getpid(),version='0.8.0',platform='linux'))+'\n',encoding='utf-8')
+        marker.write_text(json.dumps(dict(record,launcherPid=os.getpid(),version='0.8.1',platform='linux'))+'\n',encoding='utf-8')
         if not args.no_browser:webbrowser.open(record['url'])
         print(json.dumps(dict(record,launcherPid=os.getpid(),platform='linux')),flush=True)
         if args.parent_pipe:

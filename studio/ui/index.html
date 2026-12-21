@@ -16,7 +16,7 @@
 <div class="app">
   <header class="titlebar">
     <div class="brand" aria-label="RYUO Studio"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><strong>RYUO <span>Studio</span></strong></div>
-    <span class="build-label">v0.8.0</span>
+    <span class="build-label">v0.8.1</span>
     <button class="button game-button" id="open-games">Game profiles<small id="games-state">Default</small></button>
     <button class="button" id="open-standalone">After hours</button>
     <button class="button" id="open-backgrounds">Backgrounds</button>
@@ -123,6 +123,18 @@
   <div class="firmware-step" id="fw-step-4"><b>4</b><div><strong>Install & verify</strong><small>Confirm the device, write product and verify complete readback.</small></div></div>
  </div>
  <details class="firmware-connection"><summary>Connection & platform tools</summary><div class="firmware-fields"><label class="field">Selected cm16 cooler<select id="fw-device"><option value="">Select a cooler</option></select></label><label class="field">ADB executable<input id="fw-adb" type="text" value="adb" spellcheck="false"></label><label class="field">Fastboot executable<input id="fw-fastboot" type="text" value="fastboot" spellcheck="false"></label></div><div class="firmware-connection-actions"><button id="fw-scan" class="button small">Scan USB</button><button id="fw-save-device" class="button small">Save connection</button></div><p class="firmware-hint" id="fw-connection-note">Use Google's official platform tools. Windows also needs the signed USB driver for fastbootd. Connection changes take effect after reopening Studio.</p></details>
+ <section class="compatibility-report" aria-labelledby="fw-report-title">
+  <h3 id="fw-report-title">Read-only compatibility report</h3>
+  <p>Identify an older or unrecognized build without rebooting or flashing. This report does not verify firmware images or authorize installation. Collecting it clears any previous installation receipt.</p>
+  <button id="fw-report" class="button">Collect read-only report</button>
+  <p id="fw-report-summary" class="firmware-hint" role="status">Model, build and partition sizes only.</p>
+  <details><summary>Review redacted JSON</summary><textarea id="fw-report-preview" aria-label="Redacted compatibility report" rows="12" readonly spellcheck="false">Collect a report to review its complete contents here.</textarea></details>
+  <p class="firmware-hint">Serials, usernames, hostnames, file paths, network addresses, weather location, settings and raw device output are excluded. Nothing is uploaded automatically.</p>
+  <label class="report-review"><input id="fw-report-reviewed" type="checkbox" disabled>I have reviewed this report before sharing it.</label>
+  <div class="report-actions"><button id="fw-report-copy" class="button small" disabled>Copy JSON</button><button id="fw-report-download" class="button small" disabled>Download JSON</button></div>
+  <p class="firmware-hint">To request verification, choose <strong>Firmware compatibility (read-only)</strong> when opening an issue in the RYUO Studio GitHub repository. Share only the reviewed JSON above.</p>
+  <details class="report-support-table"><summary>Firmware support table</summary><table><thead><tr><th>Firmware / hardware</th><th>Status</th></tr></thead><tbody><tr><td>Tested black SLC360 cm16 · exact V1.0.11 / 20261114.100507</td><td>Experimental Windows support, subject to all image, backup and recovery checks.</td></tr><tr><td>Older, newer, modified or same-label different builds</td><td>Unverified · recovery and flashing blocked.</td></tr><tr><td>White Edition or other cooler variants</td><td>Hardware unverified · report identity cannot establish compatibility.</td></tr><tr><td>Native Ubuntu / Linux Mint</td><td>Reports available; recovery reboots and firmware writes disabled pending hardware testing.</td></tr></tbody></table></details>
+ </section>
  <div class="firmware-toolbar"><label class="field">Installation target<select id="fw-mode"><option value="dashboard">Community dashboard · Android 0.11.0</option><option value="stock">Restore exact ASUS stock product</option></select></label><button id="fw-check" class="button">Check compatibility</button><button id="fw-prepare" class="button">Back up & prepare</button><button id="fw-recovery" class="button">Test recovery</button></div>
  <div class="firmware-status" role="status" aria-live="polite"><strong id="fw-state">IDLE</strong><p id="fw-message">Check compatibility before preparing an installation.</p><p id="fw-error" class="firmware-error" hidden></p><progress id="fw-progress" hidden></progress></div>
  <dl class="firmware-review"><div><dt>Selected cooler</dt><dd id="fw-device-label">No cooler selected</dd></div><div><dt>Target</dt><dd id="fw-target">RYUO Studio Android receiver 0.11.0</dd></div><div class="wide"><dt>Private backup folder · keep this for recovery</dt><dd><code id="fw-backup-folder">Created during preparation</code></dd></div><div class="wide"><dt>Verified installation image SHA-256</dt><dd><code id="fw-image-hash">Created after compatibility and backup verification</code></dd></div></dl>

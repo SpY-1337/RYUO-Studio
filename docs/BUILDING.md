@@ -15,7 +15,7 @@ Some platform-specific tests are skipped on the other operating system. A passin
 Install Python3.12.10 from the Python Software Foundation, Microsoft WebView2 Evergreen runtime and .NET Framework4.8. In PowerShell run:
 
 ```powershell
-./studio/build.ps1 -OutputName 'RYUO Studio 0.8.0'
+./studio/build.ps1 -OutputName 'RYUO Studio 0.8.1'
 ```
 
 The build verifies the pinned WebView2 package hash and Microsoft signatures, compiles the C# launcher, runs native policy tests and assembles a private Python runtime. It does not install a global Python package, flash a cooler or copy personal AppData. Original firmware components are copied from `studio/ui/firmware`.

@@ -55,19 +55,21 @@ def main():
         if 'LICENSE' in item.name.upper(): copy(item,Path('licenses')/('WebView2-'+item.name))
     copy(project/'studio/dependencies.json',Path('dependencies.json'))
     readme=(project/'studio/README-RELEASE.md').read_text(encoding='utf-8')
-    for before,after in [('(../docs/FIRMWARE-INSTALLATION.md)','(FIRMWARE-INSTALLATION.md)'),('(../LICENSE)','(LICENSE)'),('(../THIRD_PARTY.md)','(THIRD_PARTY.md)')]:readme=readme.replace(before,after)
+    for before,after in [('(../docs/'+name+')','('+name+')') for name in ('FIRMWARE-INSTALLATION.md','FIRMWARE-SUPPORT.md','COMPATIBILITY-REPORT.md')]+[('(../LICENSE)','(LICENSE)'),('(../THIRD_PARTY.md)','(THIRD_PARTY.md)')]:readme=readme.replace(before,after)
     target('README.md').write_text(readme,encoding='utf-8')
     copy(project/'LICENSE',Path('LICENSE'))
     copy(project/'THIRD_PARTY.md',Path('THIRD_PARTY.md'))
-    copy(project/'docs/FIRMWARE-INSTALLATION.md',Path('FIRMWARE-INSTALLATION.md'))
+    for name in ('FIRMWARE-INSTALLATION.md','FIRMWARE-SUPPORT.md','COMPATIBILITY-REPORT.md'):copy(project/'docs'/name,Path(name))
     for name in ('README-LINUX.md','INSTALL-WINDOWS.md','RELEASE-NOTES.md','GAME-PROFILES.md','STREAMED-BACKGROUNDS.md','AFTER-HOURS.md','BACKGROUND-LIBRARY.md'):
-        copy(project/'studio'/name,Path(name))
+        raw=(project/'studio'/name).read_text(encoding='utf-8')
+        for doc in ('FIRMWARE-INSTALLATION.md','FIRMWARE-SUPPORT.md','COMPATIBILITY-REPORT.md'):raw=raw.replace('(../docs/'+doc+')','('+doc+')')
+        target(name).write_text(raw,encoding='utf-8')
     records=[]
     for item in sorted(output.rglob('*')):
         if item.is_file() and item.relative_to(output).as_posix() not in ('manifest.json','SHA256SUMS.txt'):
             if item.is_symlink() or not item.resolve().is_relative_to(output): raise ValueError('Linked bundle file')
             records.append(dict(path=item.relative_to(output).as_posix(),bytes=item.stat().st_size,sha256=hashlib.sha256(item.read_bytes()).hexdigest()))
-    target('manifest.json').write_text(json.dumps(dict(product='RYUO Studio',version='0.8.0',privatePython='3.12.10',files=records),indent=2)+'\n',encoding='utf-8')
+    target('manifest.json').write_text(json.dumps(dict(product='RYUO Studio',version='0.8.1',privatePython='3.12.10',files=records),indent=2)+'\n',encoding='utf-8')
     lines=[r['sha256']+'  '+r['path'] for r in records]
     lines.append(hashlib.sha256((output/'manifest.json').read_bytes()).hexdigest()+'  manifest.json')
     target('SHA256SUMS.txt').write_text('\n'.join(lines)+'\n',encoding='utf-8')

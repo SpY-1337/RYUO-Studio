@@ -21,6 +21,8 @@ This is an **experimental, narrowly compatible** community installer. Start with
 
 ## Four steps in Studio
 
+For an older or unrecognized build, first use **Collect read-only report** above the installation controls. Review and copy/download its redacted JSON; see the [report guide](COMPATIBILITY-REPORT.md), [support table](FIRMWARE-SUPPORT.md) and the repository's firmware compatibility issue form. This action does not reboot or authorize installation. It clears any earlier installation receipt. Exact-base installation checks remain separate and unchanged.
+
 1. **Check compatibility.** Read-only identity, build, geometry, snapshot and firmware-hash checks. An unsupported firmware report means stop; do not try an image intended for another build. Request separate verification in an issue with the model/build and the error, without posting serials or private backups.
 2. Choose **Community dashboard** or **Restore exact ASUS stock product**, then **Back up & prepare**. Studio saves the current full product and2.5GB super image, independently hashes both, verifies their physical relationship and creates the target locally. The reversible delta can recover the exact original stock product from an already reviewed community product. Full vendor firmware is not downloaded from this repository.
 3. **Test recovery.** This explicitly reboots the selected cooler into userspace fastbootd, checks its identity/capabilities, and returns to Android without flashing. All original hashes/layouts must still match. Installation remains disabled if this test fails. If Windows cannot see fastbootd, install/check its signed driver, then use **Return to Android** and prepare/test again. Do not unplug an internal motherboard USB header while the PC is powered.

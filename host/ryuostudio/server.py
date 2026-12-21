@@ -17,7 +17,7 @@ ASSETS.update({'pin-styles.mjs','pin-group-model.mjs','pin-group-painter.mjs','g
 ASSETS.add('sensor-catalog.mjs')
 ASSETS.update({'background-library.mjs','background-library.css','show-model.mjs'})
 ASSETS.add('game-statistics.mjs')
-ASSETS.update({'firmware-controls.mjs','firmware.css'})
+ASSETS.update({'firmware-controls.mjs','firmware.css','compatibility-report.mjs'})
 ASSETS.update({'personal-profiles.mjs','personal-profiles.css','standalone.mjs'})
 
 def create_server(sampler,settings,assets,port=0,read_only=False,display=None,weather=None,preview_only=False,games=None,device_link=None,backgrounds=None,statistics=None,startup=None,standalone=None,media=None,shows=None,photos=None,presets=None,firmware=None,device_config=None,device_options=None):

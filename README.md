@@ -24,6 +24,7 @@ I love ASUS hardware. This curved display has enormous potential, and I wanted m
 - **Background Library:**30 original animated presets, user video playlists, shuffled photo slideshows, transitions, missing-media repair and a bounded local media cache.
 - **After-hours display:** digital/analogue clocks, date, configurable screen-off mode and a cached animated mascot when the PC is off and USB standby power remains available. PC time synchronization and offline choices are configurable.
 - **Backup-first firmware installer** inside Studio, with strict base checks, recovery testing, explicit confirmation, stock-product reconstruction and full readback verification.
+- **Read-only compatibility reports** with a complete JSON preview and redacted copy/download. Identify an older build without rebooting or enabling flashing; review the [support table](docs/FIRMWARE-SUPPORT.md) and [report guide](docs/COMPATIBILITY-REPORT.md) before opening a firmware compatibility issue.
 
 ## Compatibility — read before installing
 
@@ -71,6 +72,6 @@ Personal settings, location, game-integration credentials, imported media and fi
 
 `host/` contains Windows/Linux collection, the local service, firmware installer and persistence. `studio/ui/` is the shared editor/renderer; `studio/native/` is the Windows launcher. `android/` contains the original receiver. `firmware/` contains offline image/delta tooling. `studio/artwork/` holds original shader and character-film tooling; the latter uses separately installed, legitimately owned games and local render tools. No extracted game archives/models/textures are supplied.
 
-See [building and testing](docs/BUILDING.md). Reports of additional cooler/GPU/firmware versions should start with read-only identification, without flashing a guessed image. Include platform, build label and the redacted error; remove serials, tokens, locations and personal paths. Contributions for native Linux acceptance, more source providers and accessible widget designs are welcome.
+See [building and testing](docs/BUILDING.md). Reports of additional firmware versions should use the [read-only report guide and compatibility issue form](docs/COMPATIBILITY-REPORT.md), without flashing a guessed image. Review the export and identify the exact cooler variant and platform; do not post raw installer output or private settings. Contributions for native Linux acceptance, more source providers and accessible widget designs are welcome.
 
 Our original code is **MIT**. Original procedural art, third-party runtimes, NASA imagery and rendered game-character fan videos are documented in [third-party notices](THIRD_PARTY.md); the MIT licence does not grant rights to other owners' characters, trademarks or firmware.

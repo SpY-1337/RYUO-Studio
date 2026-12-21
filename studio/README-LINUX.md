@@ -1,4 +1,4 @@
-# RYUO Studio 0.8.0 on Ubuntu / Linux Mint
+# RYUO Studio 0.8.1 on Ubuntu / Linux Mint
 
 The shared Startup control reports Windows login registration as unavailable on Linux. Use the Linux desktop's Startup Applications settings for login launch; Studio does not edit them. Selected-device USB return checks use the shared host recovery code. Physical native Linux acquisition, brightness, sleep and USB acceptance remain pending; Windows or WSL checks are not physical Linux proof.
 
@@ -37,6 +37,8 @@ Success prints one measured frame with all six identities/raw bytes. Missing har
 Studio owns its Linux collector and validates PID/session. It never adopts a foreign localhost8765 feed. Stalled readers cannot keep old currents live. CPU/board/fans use labelled hwmon; CPU/memory use procfs; storage uses mounted capacities. Conventional GPU data ages independently. Unlabelled motherboard channels are not assigned to a physical header.
 
 ## Optional cooler connection
+
+The installer also offers **Collect read-only report** for older or unknown builds. It reads only model/build/boot information and two partition sizes, with no fastboot, reboot or firmware dump. Review its redacted JSON before sharing it through the [compatibility issue form](../docs/COMPATIBILITY-REPORT.md). This report does not enable recovery or flashing; see the [support table](../docs/FIRMWARE-SUPPORT.md).
 
 This release targets the existing custom Android0.11.0 dashboard for Background Library playback. The ordinary launcher never flashes firmware automatically. The explicit guided firmware installer requires the exact tested ASUS V1.0.11 / 20261114.100507 hashes and layout; other builds are refused. Native Linux flash hardware acceptance is pending; recovery reboots and firmware writes are disabled in this public Linux build. Read-only compatibility checks and preparation remain available. Use the tested Windows route first. Read [firmware installation](../docs/FIRMWARE-INSTALLATION.md). Install Android platform-tools and follow [Google's Ubuntu device permissions guidance](https://developer.android.com/studio/run/device). Select the exact serial:
 

@@ -1,3 +1,13 @@
+# RYUO Studio 0.8.1 · read-only firmware reports
+
+Adds a separate compatibility inventory for unsupported ASUS builds. At most two fixed ADB queries collect bounded model/build/boot fields and partition sizes. The complete JSON is reviewed before copy/download. Serial numbers and hashes, usernames, paths, locations, credentials, settings, raw output and exception text are excluded. Nothing is uploaded automatically.
+
+The shared Windows/Ubuntu/Mint interface includes a firmware support table and links its instructions to a dedicated GitHub issue form. A report always says installation is not authorized and full image/recovery verification was not run. Collecting it clears any earlier installer receipt. Exact-base fingerprint, full image/protected-partition/layout, backup, recovery and confirmation gates are unchanged. Older/newer/modified bases remain blocked. Linux recovery reboots and writes remain disabled pending native hardware acceptance.
+
+This is a desktop update for Android receiver0.11.0. No firmware flash is needed to gain the report feature; saved layouts and brightness stay outside the application package.
+
+Verification:370 Python tests on Windows and370 under Ubuntu/WSL (18 expected skips each),139 JavaScript tests,43 native policy checks and35 offline product-builder tests (5 platform skips). The actual installed Windows app collected the development cooler's report and downloaded the reviewed JSON while all six currents stayed live. Its saved layout/brightness and stock-restore inputs remained unchanged. Report collection left installation disabled and wrote no firmware. Older/newer/different builds and export privacy failures were tested with synthetic transports; no older build has gained hardware acceptance.
+
 # RYUO Studio 0.8.0 · first public community preview
 
 Adds the guided firmware installer with exact ASUS V1.0.11/build/hash/layout matching, local device selection, verified product/full-super backups, reversible locally reconstructed stock/custom products, userspace-fastboot recovery roundtrip and explicit serial confirmation. Only product is writable; full readback and surrounding hash/layout checks follow. Unsupported older/newer firmware is refused before reboot. The compiled receiver remains Android0.11.0; no kernel, panel, driver or boot-verification change is introduced.

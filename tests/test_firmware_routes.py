@@ -45,6 +45,19 @@ class FirmwareRoutesTests(unittest.TestCase):
         self.assertEqual(error.exception.code,404)
         with self.assertRaises(HTTPError) as error:urlopen(Request(base+'/api/firmware',b'{"action":"check"}',{'Content-Type':'application/json','Origin':base}),timeout=3)
         self.assertEqual(error.exception.code,405);self.assertEqual(self.calls,[])
+    def test_report_requires_private_session_and_same_origin(self):
+        base,token=self.server();body=b'{"action":"report"}'
+        for extra in ({'Origin':base},{'Origin':base,'X-Ryuo-Session':'wrong'},
+                      {'Origin':'https://example.invalid','X-Ryuo-Session':token},{'X-Ryuo-Session':token}):
+            with self.subTest(headers=extra):
+                with self.assertRaises(HTTPError) as error:urlopen(Request(base+'/api/firmware',body,{'Content-Type':'application/json',**extra}),timeout=3)
+                self.assertEqual(error.exception.code,403);self.assertEqual(self.calls,[])
+        with urlopen(Request(base+'/api/firmware',body,{'Content-Type':'application/json','Origin':base,'X-Ryuo-Session':token}),timeout=3) as response:self.assertEqual(response.status,200)
+        self.assertEqual(self.calls,[dict(action='report')])
+    def test_report_is_not_available_through_the_cooler_listener(self):
+        base,_=self.server(True)
+        with self.assertRaises(HTTPError) as error:urlopen(Request(base+'/api/firmware',b'{"action":"report"}',{'Content-Type':'application/json','Origin':base}),timeout=3)
+        self.assertEqual(error.exception.code,405);self.assertEqual(self.calls,[])
 
 class ExplicitDisplayTests(unittest.TestCase):
     def test_brightness_requires_an_explicit_selected_cooler(self):

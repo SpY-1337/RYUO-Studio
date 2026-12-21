@@ -1,7 +1,7 @@
 {
   "product": "RYUO Studio",
-  "version": "0.8.0",
-  "developmentSourceRevision": "cc4b0d5e3fb004e0dd4d627d0687c7ae9a1f1243",
+  "version": "0.8.1",
+  "developmentSourceRevision": "0dc2ae6e49bb93ebd9c1ad877ea24a341c874fd0",
   "privateHistoryIncluded": false,
   "personalDataIncluded": false,
   "fullAsusFirmwareIncluded": false,
@@ -12,6 +12,11 @@
       "path": ".gitattributes",
       "bytes": 89,
       "sha256": "404c57419fcae17a0dffeee4c9b4fdb0b4f5c725a838bff5929122de6a235398"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/firmware-compatibility.yml",
+      "bytes": 3097,
+      "sha256": "629ecbbebea02b66f0460ab8d2b9e2399753a0c1f82748356182f58669616e84"
     },
     {
       "path": ".gitignore",
@@ -25,13 +30,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 7517,
-      "sha256": "d9116e18314669143b905681481e04f6617c20348203d0acbe1b31aebcca535b"
+      "bytes": 8803,
+      "sha256": "7a5d5aeb1de2b1ceb592735349cce24cba4cd5992757b91f936b784b0521bb85"
     },
     {
       "path": "THIRD_PARTY.md",
-      "bytes": 3133,
-      "sha256": "aff88ffec696ca7992b70b8391f17cb833699c69909352f9c3b29894a1b34feb"
+      "bytes": 3491,
+      "sha256": "8908e55486fccc946a6c17b59de8ec217273d6cab851b6ba1ed6cde761f8726e"
     },
     {
       "path": "android/app/build.gradle",
@@ -261,7 +266,7 @@
     {
       "path": "docs/BUILDING.md",
       "bytes": 3084,
-      "sha256": "7666257fc7c98afd502f4c62f6762933abbd2b9c7d8729d0e0e5df1ce5fbb3f0"
+      "sha256": "cdb0d97a31db1255be5f7ff313a6bffc3feb8560db8ea10f3dd59b10d72032a4"
     },
     {
       "path": "docs/COMMUNITY-README.md",
@@ -269,9 +274,24 @@
       "sha256": "d9fb0f8960e1fd63e00ca796d4ffb11b533b7d6308e0f2b21eff26e651c7a74a"
     },
     {
+      "path": "docs/COMPATIBILITY-REPORT.md",
+      "bytes": 3934,
+      "sha256": "e66ff17b2bb8bd4778e94453dad4001f08e9c22e78916f40c7ae5fe088506633"
+    },
+    {
       "path": "docs/FIRMWARE-INSTALLATION.md",
-      "bytes": 5970,
-      "sha256": "d3fe92ad67aca1cdf9fb81a13b86fee606eaa1d58f266a3b9b87d8e5c24a4de5"
+      "bytes": 6426,
+      "sha256": "52998df3a59e4a4cd479e4a2cd4a638cdb1b49f845ae355bf3a005f01c5d07c8"
+    },
+    {
+      "path": "docs/FIRMWARE-SUPPORT.md",
+      "bytes": 3974,
+      "sha256": "12bcf5f7a35f3afe8382c8c933ff1361c199b91bc844b074d0b44da4b061419c"
+    },
+    {
+      "path": "docs/images/background-changing-demo.gif",
+      "bytes": 14122691,
+      "sha256": "d9b0ea8fdff3920f94a5e502daf5e24e1f4b20bf2a680d5f67cc276838a9b29a"
     },
     {
       "path": "docs/images/background-library.png",
@@ -282,6 +302,11 @@
       "path": "docs/images/firmware-installer.png",
       "bytes": 134068,
       "sha256": "e76c7917d42d835567fef91ebf84e3d96ffacdb1d35952566bb6208f7eb638a4"
+    },
+    {
+      "path": "docs/images/game-profile-switching-demo.gif",
+      "bytes": 15543904,
+      "sha256": "72dbdf7ef97687da764f7cf5aeb182c4925b56cdb3f5682083c0b3d532fcf379"
     },
     {
       "path": "docs/images/game-profiles.png",
@@ -424,6 +449,11 @@
       "sha256": "a2610081fafc66bec68a57b067c93c290385725dc0d7a0865eb96918a0ea265f"
     },
     {
+      "path": "host/ryuostudio/compatibility_report.py",
+      "bytes": 6918,
+      "sha256": "72b6d0784c2f2ca9573013dd064e9b900c495007a47681550a6aa39398a31f52"
+    },
+    {
       "path": "host/ryuostudio/device_config.py",
       "bytes": 3773,
       "sha256": "2fae5c1851ff944e40c3542720f21ad9768d43650ff4405630d7b8e47c4d94e2"
@@ -440,8 +470,8 @@
     },
     {
       "path": "host/ryuostudio/firmware.py",
-      "bytes": 26592,
-      "sha256": "3fa0f99c22629e0849a75e473b7de737dc78a5bb227121f3f87389a2b9e4c092"
+      "bytes": 27334,
+      "sha256": "fc1b499f20960f24e422487e50aaa0f5e783c9d4557d71a80a3c1c7614c0deee"
     },
     {
       "path": "host/ryuostudio/game_statistics.py",
@@ -465,8 +495,8 @@
     },
     {
       "path": "host/ryuostudio/linux_launcher.py",
-      "bytes": 6565,
-      "sha256": "176471697a1f35751658ba36eb67729bd5e2438ae1b1e23498624e1788a84467"
+      "bytes": 6674,
+      "sha256": "44d6d922facc905df0d53a3c2dc65c2e0e408e39200513525767d705df87c75a"
     },
     {
       "path": "host/ryuostudio/linux_nvml.py",
@@ -505,8 +535,8 @@
     },
     {
       "path": "host/ryuostudio/server.py",
-      "bytes": 24080,
-      "sha256": "ab34b31682d7b884ae7d9cbff308ef81e49087bd25aed9c040f1746b6015ee36"
+      "bytes": 24107,
+      "sha256": "943e2274e6630677b5b528177c48c7e072827c5c31c40a753b52d307ec08d4b7"
     },
     {
       "path": "host/ryuostudio/settings.py",
@@ -575,18 +605,18 @@
     },
     {
       "path": "studio/README-LINUX.md",
-      "bytes": 9631,
-      "sha256": "ba6e4107413502e1cbc67d53bd1d10fdb9338aaba898965ef5d675c4df3c3c6a"
+      "bytes": 10047,
+      "sha256": "c582baf045228ddaec28d0485dfaf944150110d9cd4bc4edb04de18411c6c8a5"
     },
     {
       "path": "studio/README-RELEASE.md",
-      "bytes": 2220,
-      "sha256": "1aaccfa9209cce0f775daa29c73adcc19055b6edde14c3a3af27c2618dee5fda"
+      "bytes": 2623,
+      "sha256": "771fb82703c218259e8ef64d4cb9dd340d5497448ba287ebe7ea7ac9c97d829c"
     },
     {
       "path": "studio/RELEASE-NOTES.md",
-      "bytes": 4170,
-      "sha256": "3cea597c9d6b805206e62ab60b6d85d887a08a242074015628289d3a8f56abc6"
+      "bytes": 5927,
+      "sha256": "8f73860bb9719c6dbd57f4b11b33c976f1c63323bcef3dbb0c74ae50b994930e"
     },
     {
       "path": "studio/STREAMED-BACKGROUNDS.md",
@@ -820,18 +850,18 @@
     },
     {
       "path": "studio/native/Program.cs",
-      "bytes": 14806,
-      "sha256": "597dba43571f0734dfe6a55401cb81270f9e51ec7c107e430e5fe77f61425eed"
+      "bytes": 15089,
+      "sha256": "25822e17c679ece6ee0cd91dab3868fa4a9a121ef1e58a5969147a7ac97cf83b"
     },
     {
       "path": "studio/package.py",
-      "bytes": 5095,
-      "sha256": "09c9f7b49bb4c50fcf6d1ce61444b9a84dc934c461faf72f95bf75e87db2ea3a"
+      "bytes": 5496,
+      "sha256": "0ae64e66986e49da14bf0dcae7f9bf70dfc448883a60811df165aee3b647b6af"
     },
     {
       "path": "studio/package_linux.py",
-      "bytes": 3724,
-      "sha256": "2f9107ddd19efc4987279d76e045d1c0099fe27a194b2f8b61357322f8d10ace"
+      "bytes": 3824,
+      "sha256": "eef10c070fb468e5d056ba20a9f44c00180e30609e4becc03119723b5eb1cf28"
     },
     {
       "path": "studio/release.py",
@@ -1049,6 +1079,11 @@
       "sha256": "577f8f42bbb5d3730193d7ce4fb6e0be5bd6e5ef840e8a05395bb76d7f8adb6b"
     },
     {
+      "path": "studio/ui/compatibility-report.mjs",
+      "bytes": 2922,
+      "sha256": "d2bac98640e108f6b88712bfa1014f90e1e0723f1ac5728d598af131d49c4fa8"
+    },
+    {
       "path": "studio/ui/display-model.js",
       "bytes": 2196,
       "sha256": "ae9bfa5393f64e55288d5b78aa0b044f8f73abf71ee8b93bd2cef1a21da6042d"
@@ -1065,13 +1100,13 @@
     },
     {
       "path": "studio/ui/firmware-controls.mjs",
-      "bytes": 5959,
-      "sha256": "a68cbc4a7c14c5b3b6bd136d5f68929c251386d763586be5259b418d6025b3b5"
+      "bytes": 7761,
+      "sha256": "3b927ca8e807fb908f72d57ecd49f9f2e231f0ca0d6a0deb007f2dff93f03fc8"
     },
     {
       "path": "studio/ui/firmware.css",
-      "bytes": 3408,
-      "sha256": "7532927fb4613a473823b7dfe146286a7783f6f85c40764951ebc65a15ae4eb1"
+      "bytes": 4508,
+      "sha256": "f641edff964fb94c5346f48d508f036fe4e2b2fd8d081ebaad3ad46e0209c948"
     },
     {
       "path": "studio/ui/firmware/dashboard.apk",
@@ -1115,8 +1150,8 @@
     },
     {
       "path": "studio/ui/index.html",
-      "bytes": 20923,
-      "sha256": "761a15d1764d9526c249afbb4ea84d3a5effc37aa58f5f25a9cca7002e40c59b"
+      "bytes": 23349,
+      "sha256": "05db0f8189878cbb2fc9639e567134534eef92027a3bc4c07f4567603da9a38e"
     },
     {
       "path": "studio/ui/layout-model.mjs",
@@ -1604,6 +1639,11 @@
       "sha256": "7af564e2468adc73889025898a9ad92a6353648a238f82a0bd83c1c20c36ab7d"
     },
     {
+      "path": "tests/compatibility-report.test.mjs",
+      "bytes": 2498,
+      "sha256": "89d574918829965f160f4bcfd9ff68c5fa8add81a30a9955d051dc54bafce32d"
+    },
+    {
       "path": "tests/firmware-controls.test.mjs",
       "bytes": 1543,
       "sha256": "b8d85e3f6467367af517d4bb896fc0c0a58b783d1dac9e5670a1c749f780b8b5"
@@ -1719,6 +1759,11 @@
       "sha256": "c35a235b9428269a43f0b5c984b6a6bb1d5ef9963fe4de30268d187fafed7656"
     },
     {
+      "path": "tests/test_compatibility_report.py",
+      "bytes": 9970,
+      "sha256": "5ac6c4cda2d6627fefbcc99d64273eb074b99c06f6f4d0917a12dc75a9d97b7f"
+    },
+    {
       "path": "tests/test_cooler_reboot.py",
       "bytes": 11086,
       "sha256": "d1ed59cdeb54ce1456dd58bb8f429b0f685dbf5aa7213dbbbaa96441a661b9f0"
@@ -1735,8 +1780,8 @@
     },
     {
       "path": "tests/test_firmware_routes.py",
-      "bytes": 3378,
-      "sha256": "4c35661e7018c78b2b7c81b141c115127f7427cbc06aca27dec2641ee2383bdd"
+      "bytes": 4602,
+      "sha256": "f5ad3567ab82838106c79311660e71c5c957e7367778b1d9a49502a82ca32cfe"
     },
     {
       "path": "tests/test_game_statistics.py",
@@ -1890,8 +1935,8 @@
     },
     {
       "path": "tests/test_valve_package.py",
-      "bytes": 5142,
-      "sha256": "062891798d9717b8984388da4d4c58cd47b2367129855139c1614a2afb9aeeea"
+      "bytes": 5260,
+      "sha256": "6a2c2564387fc19e2f095d5733ef7a8f15991b85d1eea5637b685a5a200a7fd2"
     },
     {
       "path": "tests/test_valve_scenes.py",

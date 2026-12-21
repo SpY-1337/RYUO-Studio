@@ -1,7 +1,8 @@
+import {compatibilityReportText,reportLabels} from './compatibility-report.mjs';
 export function firmwareActions(state={},confirmation=''){
  const idle=state.enabled===true&&!state.busy,prepared=['PREPARED','READY'].includes(state.state)&&typeof state.id==='string',changes=state.deviceChangesSupported!==false;
  return {
-  check:idle,prepare:idle&&['CHECKED','PREPARED','READY','COMPLETE'].includes(state.state),
+  report:idle,check:idle,prepare:idle&&['CHECKED','PREPARED','READY','COMPLETE'].includes(state.state),
   recovery:idle&&changes&&prepared,install:idle&&changes&&state.state==='READY'&&state.canInstall===true&&confirmation===state.serial,
   cancel:state.busy===true&&state.canCancel===true,configure:!state.busy,
   returnToAndroid:idle&&changes&&state.state==='ERROR'
@@ -10,12 +11,12 @@ export function firmwareActions(state={},confirmation=''){
 
 export function installFirmwareControls({client,notify}){
  const $=s=>document.querySelector(s),dialog=$('#firmware-dialog');
- let state={enabled:false,busy:false,state:'IDLE'},pending=false,reading=false,restart=false,timer=null;
+ let state={enabled:false,busy:false,state:'IDLE'},pending=false,reading=false,restart=false,timer=null,reportText='';
  const busy=()=>pending||state.busy===true;
  function sync(){
   client.firmwareBusy=busy();
   const controls=firmwareActions({...state,busy:busy(),enabled:state.enabled&&!restart},$('#fw-confirm').value);
-  for(const [id,key]of [['fw-check','check'],['fw-prepare','prepare'],['fw-recovery','recovery'],['fw-install','install'],['fw-cancel','cancel'],['fw-return','returnToAndroid'],['fw-scan','configure'],['fw-save-device','configure']])$('#'+id).disabled=!controls[key];
+  for(const [id,key]of [['fw-report','report'],['fw-check','check'],['fw-prepare','prepare'],['fw-recovery','recovery'],['fw-install','install'],['fw-cancel','cancel'],['fw-return','returnToAndroid'],['fw-scan','configure'],['fw-save-device','configure']])$('#'+id).disabled=!controls[key];
   $('#close-firmware').disabled=busy();
   $('#fw-mode').disabled=busy()||['PREPARED','READY'].includes(state.state);
   for(const id of ['fw-device','fw-adb','fw-fastboot'])$('#'+id).disabled=busy();
@@ -31,6 +32,13 @@ export function installFirmwareControls({client,notify}){
   $('#fw-install').textContent=state.alreadyInstalled?'Verify installed image':'Install verified image';
   const progress=$('#fw-progress');progress.hidden=!Number.isFinite(state.bytesTotal)||state.state!=='BACKING_UP';progress.max=state.bytesTotal||1;progress.value=state.bytesDone||0;
   for(const [index,phases]of [['1',['CHECKING','CHECKED']],['2',['BACKING_UP','PREPARED']],['3',['ENTERING_RECOVERY','RETURNING','READY']],['4',['WRITING','VERIFYING','COMPLETE']]])$('#fw-step-'+index).classList.toggle('active',phases.includes(state.state));
+  let next='';
+  try{if(state.compatibilityReport)next=compatibilityReportText(state.compatibilityReport);}catch{}
+  if(next!==reportText){reportText=next;$('#fw-report-reviewed').checked=false;}
+  $('#fw-report-preview').value=reportText||'Collect a report to review its complete contents here.';
+  $('#fw-report-summary').textContent=reportText?reportLabels[state.compatibilityReport.assessment]:'Model, build and partition sizes only. Full image and recovery checks are not run.';
+  $('#fw-report-reviewed').disabled=!reportText||busy();
+  for(const id of ['fw-report-copy','fw-report-download'])$('#'+id).disabled=!reportText||busy()||!$('#fw-report-reviewed').checked;
  }
  function schedule(){clearTimeout(timer);if(dialog.open||busy())timer=setTimeout(refresh,busy()?650:2500);}
  async function refresh(){
@@ -66,6 +74,16 @@ export function installFirmwareControls({client,notify}){
   catch(error){notify(error.message);}
  });
  $('#fw-check').addEventListener('click',()=>act('check'));
+ $('#fw-report').addEventListener('click',()=>act('report'));
+ $('#fw-report-reviewed').addEventListener('change',sync);
+ $('#fw-report-copy').addEventListener('click',async()=>{
+  if(!reportText||busy()||!$('#fw-report-reviewed').checked)return;
+  try{await navigator.clipboard.writeText(compatibilityReportText(state.compatibilityReport));notify('Redacted report copied. Review it again before posting publicly.');}catch{notify('Clipboard unavailable. Use Download JSON instead.');}
+ });
+ $('#fw-report-download').addEventListener('click',()=>{
+  if(!reportText||busy()||!$('#fw-report-reviewed').checked)return;
+  try{const text=compatibilityReportText(state.compatibilityReport),url=URL.createObjectURL(new Blob([text],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='ryuo-compatibility-report.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);notify('Download requested. Nothing has been sent to GitHub.');}catch(error){notify(error.message);}
+ });
  $('#fw-prepare').addEventListener('click',()=>act('prepare',{mode:$('#fw-mode').value}));
  $('#fw-recovery').addEventListener('click',()=>act('recovery',{id:state.id}));
  $('#fw-install').addEventListener('click',()=>act('install',{id:state.id,confirmation:$('#fw-confirm').value}));

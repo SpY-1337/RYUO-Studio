@@ -10,7 +10,7 @@ import tempfile
 import unittest
 
 def firmware_inputs(source,root):
-    names=['LICENSE','THIRD_PARTY.md','docs/FIRMWARE-INSTALLATION.md']+['studio/ui/firmware/'+name for name in ('manifest.json','dashboard.apk','dashboard.product.patch')]
+    names=['LICENSE','THIRD_PARTY.md','docs/FIRMWARE-INSTALLATION.md','docs/FIRMWARE-SUPPORT.md','docs/COMPATIBILITY-REPORT.md']+['studio/ui/firmware/'+name for name in ('manifest.json','dashboard.apk','dashboard.product.patch')]
     for name in names:
         target=root/name;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes((source/name).read_bytes())
 
@@ -30,7 +30,7 @@ class ValvePackageTests(unittest.TestCase):
             with contextlib.redirect_stdout(io.StringIO()):package.main()
             unpacked=root/'unpacked'
             with tarfile.open(next((root/'studio/dist').glob('*.tar.gz'))) as archive:archive.extractall(unpacked,filter='data')
-            result=subprocess.run([str(unpacked/'RYUO-Studio-0.8.0/start-studio'),'--help'],capture_output=True,text=True,timeout=5)
+            result=subprocess.run([str(unpacked/'RYUO-Studio-0.8.1/start-studio'),'--help'],capture_output=True,text=True,timeout=5)
             self.assertEqual(result.returncode,0,result.stderr);self.assertEqual(result.stdout.strip(),'PACKAGED_LAUNCH --help')
 
     def test_linux_archive_carries_the_same_animation_catalog(self):
@@ -52,8 +52,8 @@ class ValvePackageTests(unittest.TestCase):
                 self.assertIsNotNone(member,'Linux users need the same background catalog')
                 self.assertEqual(archive.extractfile(member).read(),(source/'studio/ui/valve-scenes.json').read_bytes())
                 movie_member=next(n for n in archive.getnames() if n.endswith('/'+movie));self.assertEqual(archive.extractfile(movie_member).read(),(source/movie).read_bytes())
-                manifest=json.load(archive.extractfile('RYUO-Studio-0.8.0/manifest.json'));records={e['path']:e for e in manifest['files']}
-                self.assertEqual(records[movie]['sha256'],hashlib.sha256((source/movie).read_bytes()).hexdigest());self.assertIn('studio/ui/backgrounds/manifest.json',records);self.assertEqual(archive.getmember('RYUO-Studio-0.8.0/start-studio').mode,0o755)
+                manifest=json.load(archive.extractfile('RYUO-Studio-0.8.1/manifest.json'));records={e['path']:e for e in manifest['files']}
+                self.assertEqual(records[movie]['sha256'],hashlib.sha256((source/movie).read_bytes()).hexdigest());self.assertIn('studio/ui/backgrounds/manifest.json',records);self.assertEqual(archive.getmember('RYUO-Studio-0.8.1/start-studio').mode,0o755)
                 self.assertEqual(records['studio/ui/firmware/dashboard.product.patch']['sha256'],hashlib.sha256((source/'studio/ui/firmware/dashboard.product.patch').read_bytes()).hexdigest())
 
 

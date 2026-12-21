@@ -18,6 +18,7 @@ import time
 import uuid
 from .device_config import valid_serial,tool_path
 from .product_patch import make_patch,apply_patch
+from .compatibility_report import collect_report,validate_report,MESSAGES as REPORT_MESSAGES
 
 PRODUCT='/dev/block/mapper/product'
 SUPER='/dev/block/by-name/super'
@@ -119,15 +120,16 @@ class FirmwareManager:
         self.operation_lock=operation_lock or threading.RLock();self.maintenance=maintenance or threading.Event();self.on_resume=on_resume
         self.enabled=enabled;self.lock=threading.Lock();self.cancel=threading.Event();self.worker=None;self.prepared=None
         self.allow_device_changes=allow_device_changes
+        self.compatibility_report=None
         self.marker=self.root.parent/'firmware-operation.json';self._operation_id=None
         self.state=dict(state='IDLE',busy=False,canInstall=False,canCancel=False,id=None,error=None,message='Check compatibility before preparing an installation.',backupFolder=None,readbackVerified=False)
     def snapshot(self):
-        with self.lock:return dict(self.state,serial=self.serial,enabled=self.enabled and self.serial is not None,deviceChangesSupported=self.allow_device_changes,model='ASUS ROG RYUO IV SLC 360 ARGB',testedBase='ASUS V1.0.11 / 20261114.100507',receiver='0.11.0')
+        with self.lock:return dict(self.state,serial=self.serial,enabled=self.enabled and self.serial is not None,deviceChangesSupported=self.allow_device_changes,model='ASUS ROG RYUO IV SLC 360 ARGB',testedBase='ASUS V1.0.11 / 20261114.100507',receiver='0.11.0',compatibilityReport=None if self.compatibility_report is None else validate_report(self.compatibility_report))
     def publish(self,state,message,**values):
         with self.lock:self.state.update(state=state,message=message,**values)
     def _reserve(self,action,params):
         require(self.enabled and self.transport is not None,'Select a cm16 cooler and restart Studio first. Firmware installation is disabled in desktop previews.')
-        expected={'check':set(),'prepare':{'mode'},'recovery':{'id'},'install':{'id','confirmation'},'return':set()}
+        expected={'report':set(),'check':set(),'prepare':{'mode'},'recovery':{'id'},'install':{'id','confirmation'},'return':set()}
         require(action in expected and set(params)==expected[action],'Invalid firmware request')
         if action in ('recovery','install','return'):require(self.allow_device_changes,'Native Linux device changes are not enabled until this platform has verified hardware acceptance. Use the tested Windows installer.')
         if action=='prepare':require(params['mode'] in ('dashboard','stock'),'Choose dashboard installation or exact stock restore')
@@ -139,9 +141,10 @@ class FirmwareManager:
                 require(self.prepared.get('recoveryTested') is True and time.monotonic()-self.prepared.get('testedAt',0)<600,'Complete the recovery test again before installing')
                 require(params['confirmation']==self.serial,'Type the selected cooler serial to confirm this installation')
             self._claim_marker()
-            if action in ('prepare','check'):
+            if action in ('prepare','check','report'):
                 self.prepared=None;self.state.update(id=None,backupFolder=None,canTestRecovery=False)
-            self.state.update(busy=True,canInstall=False,canCancel=action in ('check','prepare'),error=None,readbackVerified=False)
+            if action=='report':self.compatibility_report=None
+            self.state.update(busy=True,canInstall=False,canCancel=action in ('check','prepare','report'),error=None,readbackVerified=False)
         self.cancel.clear();self.maintenance.set()
     def action(self,value):
         require(type(value) is dict and isinstance(value.get('action'),str),'Choose a firmware action')
@@ -157,7 +160,12 @@ class FirmwareManager:
     def _work(self,action,params):
         try:
             with self.operation_lock:
-                if action=='check':
+                if action=='report':
+                    self.publish('REPORTING','Reading model, build and partition sizes. No recovery, firmware hashing or writes.')
+                    report=collect_report(self.transport,self.release,self.cancel)
+                    with self.lock:self.compatibility_report=report
+                    self.publish('REPORTED',REPORT_MESSAGES[report['assessment']])
+                elif action=='check':
                     self.publish('CHECKING','Reading firmware identity, partition hashes and layout. No device writes.');self._probe();self.publish('CHECKED','Exact tested ASUS base verified. Prepare backups next.')
                 elif action=='prepare':self._prepare(params['mode'])
                 elif action=='recovery':self._recovery()

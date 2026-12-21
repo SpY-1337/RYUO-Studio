@@ -137,7 +137,7 @@ namespace RyuoStudio
                 Uri deviceAddress;
                 if (!HostPolicy.TryEndpoints(await ready, bridge.Id, out appAddress, out deviceAddress)) throw new InvalidDataException("Local service did not provide valid owned desktop and read-only device addresses.");
                 if (closing) return;
-                string active = new JavaScriptSerializer().Serialize(new { url = appAddress.AbsoluteUri, deviceUrl = deviceAddress.AbsoluteUri, deviceReadOnly = true, bridgePid = bridge.Id, appPid = Process.GetCurrentProcess().Id, version = "0.8.0", loginLaunch = loginLaunch });
+                string active = new JavaScriptSerializer().Serialize(new { url = appAddress.AbsoluteUri, deviceUrl = deviceAddress.AbsoluteUri, deviceReadOnly = true, bridgePid = bridge.Id, appPid = Process.GetCurrentProcess().Id, version = "0.8.1", loginLaunch = loginLaunch });
                 File.WriteAllText(Path.Combine(dataDirectory, "active.json"), active);
                 Task webview = InitializeWebView();
                 if (await Task.WhenAny(webview, Task.Delay(20000)) != webview) throw new TimeoutException("WebView2 did not initialize within 20 seconds.");
