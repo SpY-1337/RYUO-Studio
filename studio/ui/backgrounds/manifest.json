@@ -1,0 +1,550 @@
+{
+  "format": "ryuo-background-library",
+  "version": 1,
+  "clips": [
+    {
+      "scene": "valve-half-life",
+      "familyScene": "valve-half-life",
+      "appId": 70,
+      "title": "Half-Life",
+      "character": "Gordon Freeman",
+      "file": "valve-half-life.webm",
+      "sha256": "daf8c2a30d2b8b455eeb357ab8d7dc60ef052dcc56000270caa5335951c85d8a",
+      "bytes": 5605269,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "native",
+      "animation": "Gordon Freeman: walk + ref_aim_crowbar armed upper body; original armed poses and held weapons",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-opposing-force",
+      "familyScene": "valve-half-life",
+      "appId": 50,
+      "title": "Half-Life: Opposing Force",
+      "character": "Adrian Shephard",
+      "file": "valve-opposing-force.webm",
+      "sha256": "f4e434ea424ea10ee6ed5a42d563566dbfe793088ab255e2f597a24bab3394ae",
+      "bytes": 4386170,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Adrian Shephard: walk + ref_aim_mp5 armed upper body; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored",
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-blue-shift",
+      "familyScene": "valve-half-life",
+      "appId": 130,
+      "title": "Half-Life: Blue Shift",
+      "character": "Barney Calhoun",
+      "file": "valve-blue-shift.webm",
+      "sha256": "4a911e9ea7a833a146c6025fc7d47d921958f9e9727137bb624403f1c59d8d0a",
+      "bytes": 3458525,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "native",
+      "animation": "Barney Calhoun: walk; original armed poses and held weapons",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-half-life-source",
+      "familyScene": "valve-half-life",
+      "appId": 280,
+      "title": "Half-Life: Source",
+      "character": "HECU marine",
+      "file": "valve-half-life-source.webm",
+      "sha256": "4c586876cf59a294b49ce3d682e7cfc211c53b6b8d9c9262497bf5d05bc34b43",
+      "bytes": 4362995,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "HECU marine: authored full-body action; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-half-life-deathmatch-source",
+      "familyScene": "valve-half-life",
+      "appId": 360,
+      "title": "Half-Life Deathmatch: Source",
+      "character": "Gordon Freeman",
+      "file": "valve-half-life-deathmatch-source.webm",
+      "sha256": "b969f0bc60260f9575f09a1202a446a0ae28fbb7ced0a5f1c468d86051183f0c",
+      "bytes": 4229805,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Gordon Freeman: authored full-body action; original armed poses and held weapons",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-half-life-2",
+      "familyScene": "valve-half-life2",
+      "appId": 220,
+      "title": "Half-Life 2",
+      "character": "Combine soldier",
+      "file": "valve-half-life-2.webm",
+      "sha256": "ecdd72ba0c0b7cac84e17b6924aa24b690664125134e3dca3df595be4b8b4307",
+      "bytes": 5051058,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Combine soldier: authored full-body action; original armed poses and held weapons",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-episode-one",
+      "familyScene": "valve-half-life2",
+      "appId": 380,
+      "title": "Half-Life 2: Episode One",
+      "character": "Alyx Vance",
+      "file": "valve-episode-one.webm",
+      "sha256": "02aba79712d2a5b252f514a589e8a1597f1052718d8a9f743b8e3fe630ddaa2e",
+      "bytes": 4254248,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Alyx Vance: authored full-body action; original armed poses and held weapons",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-episode-two",
+      "familyScene": "valve-half-life2",
+      "appId": 420,
+      "title": "Half-Life 2: Episode Two",
+      "character": "Combine Hunter",
+      "file": "valve-episode-two.webm",
+      "sha256": "ed6051946213cdd07c7b4234820f69316dcc8531d13db2b1d688990b78bc3d29",
+      "bytes": 4827003,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "native",
+      "animation": "Combine Hunter: @walkN",
+      "artworkRevision": "2026-12-19-action-ensemble",
+      "motionTypes": [
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-lost-coast",
+      "familyScene": "valve-half-life2",
+      "appId": 340,
+      "title": "Half-Life 2: Lost Coast",
+      "character": "The Fisherman",
+      "file": "valve-lost-coast.webm",
+      "sha256": "94ba689795d5b8e4c9857a6392167993ab84aad789b01e69d89d985679ba312b",
+      "bytes": 2717209,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "The Fisherman: authored full-body action",
+      "artworkRevision": "2026-12-19-action-ensemble",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-half-life-2-deathmatch",
+      "familyScene": "valve-half-life2",
+      "appId": 320,
+      "title": "Half-Life 2: Deathmatch",
+      "character": "Civil Protection",
+      "file": "valve-half-life-2-deathmatch.webm",
+      "sha256": "b90b5e10cc1845795c7789917c016fc1fdeec162415ed05d7eb5894d610fcca0",
+      "bytes": 3755991,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Civil Protection: authored full-body action; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-counter-strike",
+      "familyScene": "valve-counter-strike",
+      "appId": 10,
+      "title": "Counter-Strike",
+      "character": "SAS counter-terrorist / Elite terrorist",
+      "file": "valve-counter-strike.webm",
+      "sha256": "cfce304dc67b607b585db4f8ba7101f50eab1d3d782ec99a467fb2d2b90a21aa",
+      "bytes": 9237131,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "SAS counter-terrorist: walk + ref_aim_rifle armed upper body; Elite terrorist: walk + ref_aim_ak47 armed upper body; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored",
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-condition-zero",
+      "familyScene": "valve-counter-strike",
+      "appId": 80,
+      "title": "Counter-Strike: Condition Zero",
+      "character": "Spetsnaz counter-terrorist / Phoenix terrorist",
+      "file": "valve-condition-zero.webm",
+      "sha256": "3007d8c9358c897676dfda8f1aecf9c71757993ba929db1a09a106505f3d3a6c",
+      "bytes": 11551374,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Spetsnaz counter-terrorist: walk + ref_aim_rifle armed upper body; Phoenix terrorist: walk + ref_aim_ak47 armed upper body; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored",
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-deleted-scenes",
+      "familyScene": "valve-counter-strike",
+      "appId": 100,
+      "title": "Condition Zero: Deleted Scenes",
+      "character": "SEAL operator",
+      "file": "valve-deleted-scenes.webm",
+      "sha256": "abf4d7908455a6fa7341c80cfe0c2828005f9674a3cf920323775d6c0bebb66d",
+      "bytes": 5080308,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "native",
+      "animation": "SEAL operator: walk + idle armed upper body; original armed poses and held weapons",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-counter-strike-source",
+      "familyScene": "valve-counter-strike",
+      "appId": 240,
+      "title": "Counter-Strike: Source",
+      "character": "SEAL Team 6 / Phoenix terrorist",
+      "file": "valve-counter-strike-source.webm",
+      "sha256": "334268ed1802f01cfb08a1ec6076ee707804d2c8ddc2642547526214662c0e73",
+      "bytes": 7353760,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "SEAL Team 6: a_WalkN; Phoenix terrorist: a_WalkN; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored",
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-counter-strike-2",
+      "familyScene": "valve-counter-strike",
+      "appId": 730,
+      "title": "Counter-Strike 2",
+      "character": "SAS agent / Phoenix terrorist",
+      "file": "valve-counter-strike-2.webm",
+      "sha256": "7dd1ef6ebb78ace7c14338f95dce90ef1740011b67dcf53acc028955a921d341",
+      "bytes": 7675251,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "SAS agent: authored full-body action; Phoenix terrorist: authored full-body action; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-team-fortress-classic",
+      "familyScene": "valve-team-fortress",
+      "appId": 20,
+      "title": "Team Fortress Classic",
+      "character": "Soldier",
+      "file": "valve-team-fortress-classic.webm",
+      "sha256": "0459499aa9b6842819577866bdacab7ca2a214bc3d06e62f89f86b83a8b16155",
+      "bytes": 4653314,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Soldier: authored full-body action; original armed poses and held weapons",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-team-fortress-2",
+      "familyScene": "valve-team-fortress",
+      "appId": 440,
+      "title": "Team Fortress 2",
+      "character": "Heavy / BLU Soldier",
+      "file": "valve-team-fortress-2.webm",
+      "sha256": "be9e589569b6d83222715b667e16e4b84b961c29f134a79eb422fb478d00a360",
+      "bytes": 6465146,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Heavy: authored full-body action; BLU Soldier: authored full-body action; original armed poses and held weapons",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-day-of-defeat",
+      "familyScene": "valve-day-of-defeat",
+      "appId": 30,
+      "title": "Day of Defeat",
+      "character": "US infantry / Axis infantry",
+      "file": "valve-day-of-defeat.webm",
+      "sha256": "468d58d54fdeb7d25d867eb47510b9322d6cc59b266be79e90cdc8120e9251aa",
+      "bytes": 7354495,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "US infantry: walk + look_idle armed upper body; Axis infantry: walk + look_idle armed upper body; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored",
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-day-of-defeat-source",
+      "familyScene": "valve-day-of-defeat",
+      "appId": 300,
+      "title": "Day of Defeat: Source",
+      "character": "US rifleman / German rifleman",
+      "file": "valve-day-of-defeat-source.webm",
+      "sha256": "7fb3ac02cca39e741786387e5e43411741a87db2aa453faa6040b904dfae5c39",
+      "bytes": 5303841,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "US rifleman: a_walkN; German rifleman: a_walkN; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored",
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-portal",
+      "familyScene": "valve-portal",
+      "appId": 400,
+      "title": "Portal",
+      "character": "Chell",
+      "file": "valve-portal.webm",
+      "sha256": "dc6c75c0d40075aad3550d6778d6978aa2ef22bfeb078e4cf11229804ef04ba1",
+      "bytes": 4386483,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Chell: authored full-body action; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-portal-2",
+      "familyScene": "valve-portal",
+      "appId": 620,
+      "title": "Portal 2",
+      "character": "Wheatley",
+      "file": "valve-portal-2.webm",
+      "sha256": "65e6067b0e565933df29447f0df5edd6fe02012d4df09e994c75dcd8f5e443e0",
+      "bytes": 5186671,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Authored articulated scan/gesture or core hover, eye tracking and eyelids",
+      "artworkRevision": "2026-12-19-motion"
+    },
+    {
+      "scene": "valve-aperture-desk-job",
+      "familyScene": "valve-portal",
+      "appId": 1902490,
+      "title": "Aperture Desk Job",
+      "character": "Grady",
+      "file": "valve-aperture-desk-job.webm",
+      "sha256": "fa88a5414bd83e24b47cd0af74259f6c0eecb1b144f5f5bc68d7adebcef3abc9",
+      "bytes": 5635723,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Grady: authored full-body action",
+      "artworkRevision": "2026-12-19-action-ensemble",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-left-4-dead",
+      "familyScene": "valve-left4dead",
+      "appId": 500,
+      "title": "Left 4 Dead",
+      "character": "Bill / Zoey / Common infected / Hunter",
+      "file": "valve-left-4-dead.webm",
+      "sha256": "99a58c37630a63c31bebf21c3b5fb4a95682468ee526adfee13b14a9425259f6",
+      "bytes": 7115256,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Bill: authored full-body action; Zoey: authored full-body action; Common infected: authored full-body action; Hunter: authored full-body action; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-left-4-dead-2",
+      "familyScene": "valve-left4dead",
+      "appId": 550,
+      "title": "Left 4 Dead 2",
+      "character": "Nick / Rochelle / Common infected / Hunter",
+      "file": "valve-left-4-dead-2.webm",
+      "sha256": "ee22f0dfb14809afef1da983014337f4a52f8047fcb4003b20148eba3be969a7",
+      "bytes": 7103001,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Nick: authored full-body action; Rochelle: authored full-body action; Common infected: authored full-body action; Hunter: authored full-body action; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-dota-2",
+      "familyScene": "valve-dota",
+      "appId": 570,
+      "title": "Dota 2",
+      "character": "Axe",
+      "file": "valve-dota-2.webm",
+      "sha256": "ed057c47dd6b9b02dfe5d464fa99627b2dbf2dd4e64dd98993c54233e6d11c49",
+      "bytes": 3746595,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Axe: authored full-body action; original armed poses and held weapons",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored"
+      ]
+    },
+    {
+      "scene": "valve-ricochet",
+      "familyScene": "valve-ricochet",
+      "appId": 60,
+      "title": "Ricochet",
+      "character": "Ricochet male competitor",
+      "file": "valve-ricochet.webm",
+      "sha256": "b1d00c97179c859b5d9fece0e0345fcc0f260ad9876624c4fc2563ea9d6adf2a",
+      "bytes": 4510825,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "native",
+      "animation": "Ricochet male competitor: base_walk; original armed poses and held weapons",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "native"
+      ]
+    },
+    {
+      "scene": "valve-deathmatch-classic",
+      "familyScene": "valve-deathmatch",
+      "appId": 40,
+      "title": "Deathmatch Classic",
+      "character": "Shared Half-Life player / Gordon",
+      "file": "valve-deathmatch-classic.webm",
+      "sha256": "7d80972a7e4adf3ce99481eabeba62a2599f4ffaf481e56b62ecf7d1f49b9da6",
+      "bytes": 4780448,
+      "width": 2240,
+      "height": 1080,
+      "fps": 30,
+      "durationSeconds": 12,
+      "motion": "authored",
+      "animation": "Shared Half-Life player / Gordon: walk + ref_aim_shotgun armed upper body; authored weapon grips",
+      "artworkRevision": "2026-12-19-equipped-v3",
+      "motionTypes": [
+        "authored",
+        "native"
+      ]
+    }
+  ]
+}

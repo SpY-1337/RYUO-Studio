@@ -1,0 +1,1937 @@
+{
+  "product": "RYUO Studio",
+  "version": "0.8.0",
+  "developmentSourceRevision": "cc4b0d5e3fb004e0dd4d627d0687c7ae9a1f1243",
+  "privateHistoryIncluded": false,
+  "personalDataIncluded": false,
+  "fullAsusFirmwareIncluded": false,
+  "posixShellNormalizations": [],
+  "snapshotGitAttributes": "exact bytes; POSIX shell LF",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 89,
+      "sha256": "404c57419fcae17a0dffeee4c9b4fdb0b4f5c725a838bff5929122de6a235398"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 316,
+      "sha256": "e08ef9be94b3ab2180b84d53e7f32ab583e97ade8a621445ec2833514960ddf2"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1094,
+      "sha256": "20bbffcdba1aff4d1eba30ed56d34223dca3997de91abcca2e85bfade45a8aa7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7517,
+      "sha256": "d9116e18314669143b905681481e04f6617c20348203d0acbe1b31aebcca535b"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 3133,
+      "sha256": "aff88ffec696ca7992b70b8391f17cb833699c69909352f9c3b29894a1b34feb"
+    },
+    {
+      "path": "android/app/build.gradle",
+      "bytes": 1134,
+      "sha256": "13ec486ea37d04423049e0020ee26e70c66029c37f278154876cab67c7df2c03"
+    },
+    {
+      "path": "android/app/src/main/AndroidManifest.xml",
+      "bytes": 762,
+      "sha256": "2e5e7621cdcba5326769a6877fb97839ac576c6a92027e4acb4c243c7591cf46"
+    },
+    {
+      "path": "android/app/src/main/assets/calibration.json",
+      "bytes": 834,
+      "sha256": "f05034c9dd1bd2a58062f05f9725a5d0b95e712e643a4459391954377c680b36"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/DashboardView.java",
+      "bytes": 21274,
+      "sha256": "b68e7848ed2fcd85b4f743c4b80f3bf3d4267c5b442cb183ff30c2b80088ab9f"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/GameFrame.java",
+      "bytes": 2595,
+      "sha256": "1f9b212f30543469b9fb80b44e6a9376df275e05bf8a977432383402b3cddebb"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/GaugeMotion.java",
+      "bytes": 951,
+      "sha256": "61b1fb2606fae1bf9c11a718227c128c8b394339cc53041751093b548934958f"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/GpuHistory.java",
+      "bytes": 1932,
+      "sha256": "0606c3aa40355c8a03fea187a2b579aca6c5cba309f79609c9cf34443f094fb9"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/HostFrame.java",
+      "bytes": 4844,
+      "sha256": "1958f55fa57136726d2bef2c9176e2d1afbd770b27c8768c192e46af416710de"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/MainActivity.java",
+      "bytes": 9670,
+      "sha256": "47498cdd8c3904e59b53896ab8843375d5f892fd3293c0408f08b6a54577337f"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/PinGroupPainter.java",
+      "bytes": 7020,
+      "sha256": "004343d8175e22c276e30cb0efdbdc471d030ee612aa072bab1f11bdb8801dee"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/PollEpoch.java",
+      "bytes": 433,
+      "sha256": "bfeabba2c80f74127c2bd6b92fa341aef1aebc14180936ccf3da7dc39dfb346d"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/SceneProfile.java",
+      "bytes": 5101,
+      "sha256": "f72936a6b53c1f4965f7d59195ba8a48b5405c0010fe736c6d477cde87e73799"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/SensorCatalog.java",
+      "bytes": 2318,
+      "sha256": "5f1c0940c1db4e6a736d3caa43457a4a679b605b67eb00f94658cb91bfe3deec"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/Snapshot.java",
+      "bytes": 5511,
+      "sha256": "9317f690c2f60f009e9b5643421e4756cb7d514180c3f0807fcb1afe9b7dc031"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/StandaloneCache.java",
+      "bytes": 3229,
+      "sha256": "3e9a07e2efb9e98911bb567d0def71bf4f80a313dac378dc84f4ec7a4f48da91"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/StandaloneClock.java",
+      "bytes": 778,
+      "sha256": "50699dd4f1e6e134f78b601a90cf5b1c0bb24f0e695eab0455b0e5243f5619c2"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/StandaloneConfig.java",
+      "bytes": 3210,
+      "sha256": "95e84e7c772f7807bd82900e5f394ff3501cc7bab3505bb3edf67df8cf8deaf0"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/StandaloneConnection.java",
+      "bytes": 280,
+      "sha256": "c0cc309f5298cd1e02fbcec1adbf9c40991d44b98d11218cf53eea1290d03f58"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/StandaloneView.java",
+      "bytes": 4734,
+      "sha256": "feb76829e804b7b4cdb469ccdbff9a7eb9f3b51b4a2a2256d1f905214a7881a8"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/StreamBackdrop.java",
+      "bytes": 5695,
+      "sha256": "f8d969de7866bdd6ac8f00851d269a4835828dcfdab56f93bf3db507fb3f27b8"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/StreamClip.java",
+      "bytes": 2875,
+      "sha256": "79ae4ae2e206e63cbbad02b7a0548349468bb64680bcb4313adee0a1ac1caefa"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/TelemetryPolling.java",
+      "bytes": 758,
+      "sha256": "1ed3049287ffdeb77931f5cad4dfa3bd350c8866d0f83c49f6e820797ec77d4c"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/ValveBackdrop.java",
+      "bytes": 3662,
+      "sha256": "71db0f7174c34df027a54379b6390a39488729645e85144ee452df5be088a5e8"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/ValveSceneCatalog.java",
+      "bytes": 4083,
+      "sha256": "d75938bb34015e71488db3a10a49f1232158a6ab094a00b8ae757ffbab17ba13"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/WeatherEffects.java",
+      "bytes": 8020,
+      "sha256": "93237cb1835513181ab5b2011a50c07cf61bce3af48dbe079428d5a007670ff4"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/WeatherFrame.java",
+      "bytes": 8705,
+      "sha256": "dd613ccce0571c0d514bb8bd26e817d87263477fbbf5403975b21f255ae876bf"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/WidgetLayout.java",
+      "bytes": 6216,
+      "sha256": "7f188debcb6c11deae570c85907b10b95ac99c1f0a0fcfa3e04092e5f8a08832"
+    },
+    {
+      "path": "android/app/src/main/java/local/ryuo/pinmon/WidgetPainter.java",
+      "bytes": 15422,
+      "sha256": "d5b01a218bbe8b41628d1f31716601c79199cf353ea15efa11276ebcc73fd497"
+    },
+    {
+      "path": "android/app/src/main/res/xml/network_security_config.xml",
+      "bytes": 310,
+      "sha256": "fc71b1911f1a8810fe56e199b2182be4d47665f71f297c5653f9dbd8d911d92e"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/GameFrameTest.java",
+      "bytes": 1260,
+      "sha256": "e281dd622ccbe2de1bdae74f54d6b219752e5553290759590c92b05098961746"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/GaugeMotionTest.java",
+      "bytes": 641,
+      "sha256": "57b4b4c4a88a086ba2258557267892dc3268f031ad2b9abd46dc99636ad99c91"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/NativeSceneTest.java",
+      "bytes": 8555,
+      "sha256": "4275882fdfc6012c6da9877534d9e954403b9d759d617943265d511086496d0c"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/SensorCatalogTest.java",
+      "bytes": 1567,
+      "sha256": "173432a7b35c7ff49de55d0ccb146b475bf49c892a63f05132a1c1b19077fe18"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/SnapshotTest.java",
+      "bytes": 5290,
+      "sha256": "51e105a24477d61c1723af75519bc3f0b3193017cd496324069ff7c45b8dff66"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/StandaloneTest.java",
+      "bytes": 3407,
+      "sha256": "c1ef4036197c0f67095243436005fab2e792de74549eecdd5282e278eb0837e9"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/StreamClipTest.java",
+      "bytes": 2468,
+      "sha256": "6559ee2014c8df77431e3ceebf8c206f8323bbc5fffe69dc0c49e4790dcf1077"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/TelemetryPollingTest.java",
+      "bytes": 1276,
+      "sha256": "1b947eedf55ff736e916615689930bacee4b25e9ae5b47cc6363d2c2a3a0b5c4"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/ValveSceneTest.java",
+      "bytes": 1937,
+      "sha256": "7fdcbc524fc164b1c2dc5a7f4a2b52aabddf7d3afa19c1495b15bcb451a63729"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/WeatherEffectsTest.java",
+      "bytes": 521,
+      "sha256": "24d13ab672f44bdb6d283478c0672b65b39ba1f98cc27b740a23ab1d9fd3a9e4"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/WeatherFrameTest.java",
+      "bytes": 9268,
+      "sha256": "29b88c1e83e0ac120bea28dd76e82ac0a8e666a1bf6dad1cc387d8e14fed7cd9"
+    },
+    {
+      "path": "android/app/src/test/java/local/ryuo/pinmon/WidgetLayoutTest.java",
+      "bytes": 3622,
+      "sha256": "b1735eeafc2a4348baff87a980c934a9376252c1dde3e57715fe375e757dac77"
+    },
+    {
+      "path": "android/build.gradle",
+      "bytes": 70,
+      "sha256": "2016719561fffdf59d07163a3cb10c437ff909ea978202c64645fbc52ac48c2d"
+    },
+    {
+      "path": "android/gradle.properties",
+      "bytes": 105,
+      "sha256": "fe12720094692acc6167b282c2c9bee0c6970124a54b354fd767858d46c5c61b"
+    },
+    {
+      "path": "android/settings.gradle",
+      "bytes": 279,
+      "sha256": "bec934c6b5db7fea0a760f8d0e7310d3e290e63854271a26a21d3d375e505b95"
+    },
+    {
+      "path": "build.ps1",
+      "bytes": 2161,
+      "sha256": "4e4dde42676b5b4d90a1916838c1dfff43d5bcbd8f8533d2f33d3e96e2a3a116"
+    },
+    {
+      "path": "docs/BUILDING.md",
+      "bytes": 3084,
+      "sha256": "7666257fc7c98afd502f4c62f6762933abbd2b9c7d8729d0e0e5df1ce5fbb3f0"
+    },
+    {
+      "path": "docs/COMMUNITY-README.md",
+      "bytes": 7499,
+      "sha256": "d9fb0f8960e1fd63e00ca796d4ffb11b533b7d6308e0f2b21eff26e651c7a74a"
+    },
+    {
+      "path": "docs/FIRMWARE-INSTALLATION.md",
+      "bytes": 5970,
+      "sha256": "d3fe92ad67aca1cdf9fb81a13b86fee606eaa1d58f266a3b9b87d8e5c24a4de5"
+    },
+    {
+      "path": "docs/images/background-library.png",
+      "bytes": 154700,
+      "sha256": "9e9d18f427b11c125970b2697c831f84cb7ec8996c9e7835f4f71c5062716824"
+    },
+    {
+      "path": "docs/images/firmware-installer.png",
+      "bytes": 134068,
+      "sha256": "e76c7917d42d835567fef91ebf84e3d96ffacdb1d35952566bb6208f7eb638a4"
+    },
+    {
+      "path": "docs/images/game-profiles.png",
+      "bytes": 109546,
+      "sha256": "d45b5d8e895d6ecec8c7d98c75d05c86a409a5bc0e39090289fe04dd89bdf492"
+    },
+    {
+      "path": "docs/images/studio-overview.png",
+      "bytes": 130955,
+      "sha256": "9346c6327fbcea52f606b4f8feaaf5e4934d7e68d6664abd2a3630ad40098de2"
+    },
+    {
+      "path": "firmware/build_background_library_product.py",
+      "bytes": 1107,
+      "sha256": "9e8ef2683f90f348e33e58e0a726e93b2d1edbee99272fed6f52eed2b06a8b5b"
+    },
+    {
+      "path": "firmware/build_delta.py",
+      "bytes": 1937,
+      "sha256": "8c7c186313a2e48e0cea16610a3e84e57974b9b63756753660e6ca86242ee50f"
+    },
+    {
+      "path": "firmware/build_product.py",
+      "bytes": 24728,
+      "sha256": "3ff3159f5a89fd740f69cb6790905d921a6238747d3283617168fc312da9f2a6"
+    },
+    {
+      "path": "firmware/tests/test_build_product.py",
+      "bytes": 23606,
+      "sha256": "31fb3018ba6a2a326805f5433176a6b3f75bdd393eba58f5b8331aa0f6bf8b70"
+    },
+    {
+      "path": "host/native_acceptance.py",
+      "bytes": 5405,
+      "sha256": "b8ad853e572a9921685105263734f9ccad06cb86c620248d1c8ec312a7877461"
+    },
+    {
+      "path": "host/pinmon/__init__.py",
+      "bytes": 72,
+      "sha256": "7b27f8366329148163732bc8b3a3133956d99f6fa689ed93a47403b1f381d745"
+    },
+    {
+      "path": "host/pinmon/__main__.py",
+      "bytes": 7349,
+      "sha256": "f49cd8c81f178dd0388054d6eed1750b5b170cd8f0fe192047286f6e05ef4e6f"
+    },
+    {
+      "path": "host/pinmon/adb.py",
+      "bytes": 2305,
+      "sha256": "a317141c9f68166a710a9a004d609fde5c1637abb1136dca6b66e22955d1e044"
+    },
+    {
+      "path": "host/pinmon/conventional_cache.py",
+      "bytes": 2233,
+      "sha256": "2e00ee8bb8f5fa3a76d49a7c151a340b57fd601238542ab452b43a22506e1f88"
+    },
+    {
+      "path": "host/pinmon/gpu.py",
+      "bytes": 4369,
+      "sha256": "251b742bac42e0eafd470bceab9033b29b38f82b2d8844e2c2a7a5fa3627446b"
+    },
+    {
+      "path": "host/pinmon/linux.py",
+      "bytes": 8731,
+      "sha256": "b1e748205e2960a4188575ad6726edeabab0fbf4a67f1679bcebf8babd2aec45"
+    },
+    {
+      "path": "host/pinmon/linux_collector.py",
+      "bytes": 5129,
+      "sha256": "3b226a55fb092f84a504519425f060fea92b51b61f51571e1698148b07f13651"
+    },
+    {
+      "path": "host/pinmon/linux_i2c.py",
+      "bytes": 3135,
+      "sha256": "b7d1a066fccaa3ea3abffc7bdbae6a640b99dcba8840b0dda490adc5de8b674b"
+    },
+    {
+      "path": "host/pinmon/monitor.py",
+      "bytes": 4952,
+      "sha256": "99c9c2146c9e85a470ef7098499d59bb0fdc7732e8a92d4e7f65cc99a29be4fd"
+    },
+    {
+      "path": "host/pinmon/nvapi.py",
+      "bytes": 6275,
+      "sha256": "b9feac787ec87f87aac2fb82cc1ac61f76484253bcf9a87e92efbf207ece0649"
+    },
+    {
+      "path": "host/pinmon/peaks.py",
+      "bytes": 6239,
+      "sha256": "a593460553be91ae38a46e24e557bf39029842c26ee5820aecc127ecdc2861ad"
+    },
+    {
+      "path": "host/pinmon/server.py",
+      "bytes": 1262,
+      "sha256": "e1490540c190d090276eac4fe1a5fdd4862fa16aa83f020c31851150cb962f99"
+    },
+    {
+      "path": "host/run_collector.py",
+      "bytes": 76,
+      "sha256": "08e64d61fc822aa6f07ba16b59aa44ecc87ff488819ec4093b9c35c16b58a704"
+    },
+    {
+      "path": "host/run_linux_collector.py",
+      "bytes": 188,
+      "sha256": "45487b29b5d60ae8f9996e650c4c0efaf870788d37bfb73e708bd0f5835a86c3"
+    },
+    {
+      "path": "host/run_studio.py",
+      "bytes": 337,
+      "sha256": "628794a75060af5edcd0a55cf673ca8ceccf6c76c39e904f4f8457ece71d52a3"
+    },
+    {
+      "path": "host/ryuostudio/__init__.py",
+      "bytes": 92,
+      "sha256": "f0f31ecf70aae0a3b1f8d5574b340d83e3c0a37f90028d668cf8d611f101d47b"
+    },
+    {
+      "path": "host/ryuostudio/__main__.py",
+      "bytes": 10263,
+      "sha256": "a66247a852920fe83db4c46f35b8a3330c0ea45ff08400fafacfddd02e61f342"
+    },
+    {
+      "path": "host/ryuostudio/android_boot.py",
+      "bytes": 1587,
+      "sha256": "fb4f0bbb032e84e95816d5c2333d115aa97ffa65c083f4341bcf2dbde6bf9693"
+    },
+    {
+      "path": "host/ryuostudio/background_routes.py",
+      "bytes": 1352,
+      "sha256": "679afb63f300ecdb28fd9dcc2f6651f2bc19dd328a12fd52d9c2d5052b1d0184"
+    },
+    {
+      "path": "host/ryuostudio/backgrounds.py",
+      "bytes": 6213,
+      "sha256": "4b8556d2381becb6e5692b7e3941c72b33c6c14a4cdfc5f1e4bde2c2f8833f6a"
+    },
+    {
+      "path": "host/ryuostudio/collector_lifecycle.py",
+      "bytes": 2970,
+      "sha256": "a2610081fafc66bec68a57b067c93c290385725dc0d7a0865eb96918a0ea265f"
+    },
+    {
+      "path": "host/ryuostudio/device_config.py",
+      "bytes": 3773,
+      "sha256": "2fae5c1851ff944e40c3542720f21ad9768d43650ff4405630d7b8e47c4d94e2"
+    },
+    {
+      "path": "host/ryuostudio/device_link.py",
+      "bytes": 11945,
+      "sha256": "a58bfe04d0d0baef345b65a11c21044e4c53bea9fc3b6fed11ab6a1fa521280d"
+    },
+    {
+      "path": "host/ryuostudio/display.py",
+      "bytes": 8962,
+      "sha256": "c34f51b1755fc57fe73d76f9ed3e1fb142b83f0a9465abcbf3ea1ceecdab0346"
+    },
+    {
+      "path": "host/ryuostudio/firmware.py",
+      "bytes": 26592,
+      "sha256": "3fa0f99c22629e0849a75e473b7de737dc78a5bb227121f3f87389a2b9e4c092"
+    },
+    {
+      "path": "host/ryuostudio/game_statistics.py",
+      "bytes": 15105,
+      "sha256": "2c7f253795e79a6a193e0915b2bcdd02d1379dd737f8828afe8a983ef2284593"
+    },
+    {
+      "path": "host/ryuostudio/games.py",
+      "bytes": 15413,
+      "sha256": "6679da9b362ec90c3bfe8492ec86c8228eb11c93d2589ca993a7081329c09995"
+    },
+    {
+      "path": "host/ryuostudio/layout.py",
+      "bytes": 3877,
+      "sha256": "a3a0b2440640d153b4888fdfe164aa68c3a72b04d3c7e53251a07d8e1cbc70e4"
+    },
+    {
+      "path": "host/ryuostudio/linux_collector.py",
+      "bytes": 3445,
+      "sha256": "97e3916af2596cdda403970b7fd272c534096cabe432e6aee7e201d18a101a9b"
+    },
+    {
+      "path": "host/ryuostudio/linux_launcher.py",
+      "bytes": 6565,
+      "sha256": "176471697a1f35751658ba36eb67729bd5e2438ae1b1e23498624e1788a84467"
+    },
+    {
+      "path": "host/ryuostudio/linux_nvml.py",
+      "bytes": 2830,
+      "sha256": "f375021201f64854857a7d54dba5d796f5d4dcf04dd0a83d6ada6aa5c4f0edc8"
+    },
+    {
+      "path": "host/ryuostudio/linux_sources.py",
+      "bytes": 7753,
+      "sha256": "845019636e69d1833f769a1704ebb1b7c54f3566fd823533ae96bb08afb00443"
+    },
+    {
+      "path": "host/ryuostudio/media_budget.py",
+      "bytes": 5837,
+      "sha256": "556625edd3a308627d7ecf952f624771ad03d63af560f420ce7e2ca3ca6967af"
+    },
+    {
+      "path": "host/ryuostudio/media_library.py",
+      "bytes": 12358,
+      "sha256": "c41ac8db1116eca2765aa2aff48a66a384c92f280522a20687e666ff00fe461c"
+    },
+    {
+      "path": "host/ryuostudio/photo_library.py",
+      "bytes": 8014,
+      "sha256": "14f90a05416867f23be83c3af7615b190a84f874c4f36e28b63af2289ed1c985"
+    },
+    {
+      "path": "host/ryuostudio/preset_library.py",
+      "bytes": 5138,
+      "sha256": "64f654ad7fdffe6f407240907949e38f96cf88a6e574b46d0d5524db70b6ed83"
+    },
+    {
+      "path": "host/ryuostudio/product_patch.py",
+      "bytes": 2398,
+      "sha256": "88f287ca23e4a38201ffe1bcc35d6ff9e03a22fdcb06b5f618ceb86923d4abfb"
+    },
+    {
+      "path": "host/ryuostudio/server.py",
+      "bytes": 24080,
+      "sha256": "ab34b31682d7b884ae7d9cbff308ef81e49087bd25aed9c040f1746b6015ee36"
+    },
+    {
+      "path": "host/ryuostudio/settings.py",
+      "bytes": 10603,
+      "sha256": "d18857eea1114afb6035747a7a2ea83733248930f1ab7823dbb632c9b14d4d2d"
+    },
+    {
+      "path": "host/ryuostudio/show_backgrounds.py",
+      "bytes": 1487,
+      "sha256": "cce294b8b10e1513c8b6f4d904b6c3d97a053804d9b3408a13a98d0bb35873b9"
+    },
+    {
+      "path": "host/ryuostudio/show_composer.py",
+      "bytes": 16353,
+      "sha256": "e97c74a08ac25c216687d4aaf8e265823aa2172fffea181a3adfe20c1d270308"
+    },
+    {
+      "path": "host/ryuostudio/shows.py",
+      "bytes": 6909,
+      "sha256": "2fe8f56533739fb3023e5dc8d6dd19ba06f614c1481c970fac0649715ad5395e"
+    },
+    {
+      "path": "host/ryuostudio/source_games.py",
+      "bytes": 4043,
+      "sha256": "600fc8174399645d1c6dc28181f805ce1450b5615e5056d46eb74164b3795af1"
+    },
+    {
+      "path": "host/ryuostudio/sources.py",
+      "bytes": 14592,
+      "sha256": "a05ca7709e03b81eb12ff2b7e6d8b891f46c567555a90ad1c826558b9db3842e"
+    },
+    {
+      "path": "host/ryuostudio/standalone.py",
+      "bytes": 4960,
+      "sha256": "a36a7eca42600fa62f87443c8489ec17fd1e85de16722fe55991e738359eebab"
+    },
+    {
+      "path": "host/ryuostudio/startup.py",
+      "bytes": 3851,
+      "sha256": "fc009853b3f31fde103330a4e7ba1f2690cd5506d02c65ade5229acf645f1707"
+    },
+    {
+      "path": "host/ryuostudio/weather.py",
+      "bytes": 11833,
+      "sha256": "7942bfe6539f97796f1e577a7fed382ffe4bb3555e2f6123fb7a9bd7f0af0936"
+    },
+    {
+      "path": "studio/AFTER-HOURS.md",
+      "bytes": 4134,
+      "sha256": "202587a0f176122f3e5bb243404da5c6cc79f9b9cdc0877cc99322ae77b8deac"
+    },
+    {
+      "path": "studio/BACKGROUND-LIBRARY.md",
+      "bytes": 4457,
+      "sha256": "854836eab1be50df46ee1d094616a29fc28fc5c86751bfc5bad197d6babbc8d5"
+    },
+    {
+      "path": "studio/GAME-PROFILES.md",
+      "bytes": 6510,
+      "sha256": "524c72013c9529fabb966ca9aa1694f1f150cf5e23d133f36063948850680874"
+    },
+    {
+      "path": "studio/INSTALL-WINDOWS.md",
+      "bytes": 2585,
+      "sha256": "b816b7f5239d8fab8e039dd632e36732ace3d5a7bf157b7c7c2573bb53fef191"
+    },
+    {
+      "path": "studio/README-LINUX.md",
+      "bytes": 9631,
+      "sha256": "ba6e4107413502e1cbc67d53bd1d10fdb9338aaba898965ef5d675c4df3c3c6a"
+    },
+    {
+      "path": "studio/README-RELEASE.md",
+      "bytes": 2220,
+      "sha256": "1aaccfa9209cce0f775daa29c73adcc19055b6edde14c3a3af27c2618dee5fda"
+    },
+    {
+      "path": "studio/RELEASE-NOTES.md",
+      "bytes": 4170,
+      "sha256": "3cea597c9d6b805206e62ab60b6d85d887a08a242074015628289d3a8f56abc6"
+    },
+    {
+      "path": "studio/STREAMED-BACKGROUNDS.md",
+      "bytes": 6685,
+      "sha256": "ec0f38c19fb62ff1ddbd29c17edb96978bbb79897430b2d9edcfc93f5623f8f6"
+    },
+    {
+      "path": "studio/artwork/HARDWARE-ACCEPTANCE.md",
+      "bytes": 3657,
+      "sha256": "b7876e73c901288807c75186fed6f08146a35c89b45d0525143dfc9b37b0e5c9"
+    },
+    {
+      "path": "studio/artwork/README.md",
+      "bytes": 7981,
+      "sha256": "1edd31e7f21cc085f7b850cf223e3468a0424cc792ae1d9bc09fd0c767e75a40"
+    },
+    {
+      "path": "studio/artwork/batch_character_movies.py",
+      "bytes": 2151,
+      "sha256": "989edd70f9b77fad6c2dba738511006fe3d652653c02af8a002954bccd58d0ce"
+    },
+    {
+      "path": "studio/artwork/build_characters.py",
+      "bytes": 9097,
+      "sha256": "06cef250df93b679872e729b48de0b3fa53ce5ea3241862c8530c51158d57af9"
+    },
+    {
+      "path": "studio/artwork/character-hud.mjs",
+      "bytes": 1896,
+      "sha256": "4e9bf9a98bd15c81a3e0c62739aabcac318d86856e7a792c3e14313c7d36bbfa"
+    },
+    {
+      "path": "studio/artwork/character_action_rig.py",
+      "bytes": 6116,
+      "sha256": "a1a1533e307f8348563086dd64816443f2f59dca1704562913be59c15c26eeb6"
+    },
+    {
+      "path": "studio/artwork/character_actions.py",
+      "bytes": 1340,
+      "sha256": "85b061f5dd0d08758559de776a725cfd40dea87d9638724292a86c4a509b904c"
+    },
+    {
+      "path": "studio/artwork/character_build_state.py",
+      "bytes": 3791,
+      "sha256": "68c72037b52fed4e07538f7d4d539703065a1652600cb7832e2e6736a91f9f55"
+    },
+    {
+      "path": "studio/artwork/character_equipment.py",
+      "bytes": 7201,
+      "sha256": "68b78433edb024f1971c559ddb2ee5d7d87c70b1a9dbd4a74b68e3a4e053e28c"
+    },
+    {
+      "path": "studio/artwork/character_equipment_review.py",
+      "bytes": 4711,
+      "sha256": "730f442c82db6a249b203333619c354eeafafe133cfef7a919ff823562dd7c4a"
+    },
+    {
+      "path": "studio/artwork/character_grip_pose.py",
+      "bytes": 5707,
+      "sha256": "fbb1f1f7dddb9cea45645224b7fc2e2ae0e678e164d228f73a140f2adb14dbb6"
+    },
+    {
+      "path": "studio/artwork/character_motion.py",
+      "bytes": 1761,
+      "sha256": "b3704b3e175a745620286876ca78fcc6c4903976e3eddd704de6a830e4cf8067"
+    },
+    {
+      "path": "studio/artwork/character_projection.py",
+      "bytes": 3624,
+      "sha256": "ea0bee277fd40ea98202f5704939dc95ae212a9c34cfd21d911c21ba3d246320"
+    },
+    {
+      "path": "studio/artwork/character_rig_motion.py",
+      "bytes": 3939,
+      "sha256": "43c4084d55d7cf539d3f0e1bbded32959257672887e3b8c952cf2df5e3985ce2"
+    },
+    {
+      "path": "studio/artwork/character_scene.py",
+      "bytes": 10716,
+      "sha256": "0f0a79ae14e12faf83478b24ea2479f30f48df07e692aa11cc43ac10ce07d668"
+    },
+    {
+      "path": "studio/artwork/characters.json",
+      "bytes": 23674,
+      "sha256": "758a328f877a43ed652e0792ce6b038e144800efe753e940b294b8e97d831234"
+    },
+    {
+      "path": "studio/artwork/characters.py",
+      "bytes": 5870,
+      "sha256": "d9a6e116e6d10417d64fdeb6120488fa9072d0d8a4ef25570e7f3c6f8ec6aec4"
+    },
+    {
+      "path": "studio/artwork/cinematic.frag",
+      "bytes": 12316,
+      "sha256": "4ef033d2638f6095ff20f350fc1fb42727c833da1bcdc9722ffa1f61a5de4ce1"
+    },
+    {
+      "path": "studio/artwork/fetch_earth_texture.py",
+      "bytes": 1174,
+      "sha256": "921eea9aa9b7dd5246921755ccaf4aecea07dc1f68ad6961b2a681e591908739"
+    },
+    {
+      "path": "studio/artwork/generate_valve_scenes.py",
+      "bytes": 10923,
+      "sha256": "853da20774490d81e8a54f151eb9536598beaa5c4839bf6a227fe053bc1dfcfc"
+    },
+    {
+      "path": "studio/artwork/presets.frag",
+      "bytes": 17293,
+      "sha256": "dcbad34b70115d9cc0eb962be666463c306961c8ad43b77464cd7c94588ad6aa"
+    },
+    {
+      "path": "studio/artwork/preview_gallery.py",
+      "bytes": 6427,
+      "sha256": "c62c3cfe9ae7fea586443d9c9f1e0569f5200f5872d60d1da2dc170c652bbc16"
+    },
+    {
+      "path": "studio/artwork/render_characters.py",
+      "bytes": 31665,
+      "sha256": "8c6d10b32651ac9ae58a0adb170f2ffe69e5bd8874bd3bc011b4aa442143aa0b"
+    },
+    {
+      "path": "studio/artwork/render_cinematics.py",
+      "bytes": 4312,
+      "sha256": "9d4fdbf4c77a189466a8e40ea349f8d7c2219e37520b5a9862520813d0195651"
+    },
+    {
+      "path": "studio/artwork/render_presets.py",
+      "bytes": 5310,
+      "sha256": "db3f3086752a236f6b292a67dc1908d21c27a1c2ea8b3d00987f936e1b3c6826"
+    },
+    {
+      "path": "studio/artwork/review-gallery.css",
+      "bytes": 3685,
+      "sha256": "d9026d164c50dcafb7789021ee7acd3ec992f1b6dc16721ed6fedcbbad4ec554"
+    },
+    {
+      "path": "studio/artwork/review-gallery.html",
+      "bytes": 2499,
+      "sha256": "fa57e262320c62e3102af44d74f1209d0ccb2128a9089d8262ca4d26f6489181"
+    },
+    {
+      "path": "studio/artwork/review-gallery.mjs",
+      "bytes": 5923,
+      "sha256": "8c3e906fa76bfbf1cbe8b9f895425ff05c6bf3cf46f05839e05a261ff9431d5a"
+    },
+    {
+      "path": "studio/artwork/textures/SOURCES.json",
+      "bytes": 415,
+      "sha256": "2eae4e2bea76b5fec0ce3b9647c1c8deae29cf360ea19b279f3487acb578e5c8"
+    },
+    {
+      "path": "studio/artwork/textures/earth.png",
+      "bytes": 1511379,
+      "sha256": "ae6214b078ed0864c96f74bcb10ae3021f6eb116f8059797efe0fa9ea8b89d35"
+    },
+    {
+      "path": "studio/build.ps1",
+      "bytes": 4852,
+      "sha256": "623acad3ca3a284be361c9191e74dc00b78cd0cbcdb3762ee4ee16964ac6590e"
+    },
+    {
+      "path": "studio/dependencies.json",
+      "bytes": 418,
+      "sha256": "aeda1daff2a3ff266d5fb906f9a757542fc46b976e9eae14b5a9c2c9ff1670ed"
+    },
+    {
+      "path": "studio/design-preview/README.md",
+      "bytes": 3281,
+      "sha256": "9e1a13bf68b12a40e7f306e5c92cf30c7ecdd1066b49480746c9d8b8b8d7c9b0"
+    },
+    {
+      "path": "studio/design-preview/VERIFICATION.md",
+      "bytes": 3328,
+      "sha256": "450e1d26e1ad97df62b6c2189e2ab5d341835993ad6e40dcd00b5f61e23a2226"
+    },
+    {
+      "path": "studio/design-preview/app.mjs",
+      "bytes": 29235,
+      "sha256": "1baa451f6491b3c03d38595f077f3d8a06b1c3fea9b397de9ec4807fb8619c5e"
+    },
+    {
+      "path": "studio/design-preview/fold-renderer.mjs",
+      "bytes": 4560,
+      "sha256": "b4e9a1bb9d300a850023d0fb40608fb4a53e6f1ea603fcf0be28225ad3ab65c3"
+    },
+    {
+      "path": "studio/design-preview/index.html",
+      "bytes": 10363,
+      "sha256": "1ad3e6f642a190f87dad06ae895b560e5437e9d6131852820680a0efbc2a90bf"
+    },
+    {
+      "path": "studio/design-preview/layout-model.mjs",
+      "bytes": 5890,
+      "sha256": "0339afed1e3745133e5124177998e5dd5fa8f712e13b81ce663bd26503ce1d54"
+    },
+    {
+      "path": "studio/design-preview/layout-model.test.mjs",
+      "bytes": 2719,
+      "sha256": "a4ebd070224cf45b5f347f8cc064c938beb79cc19102c0584d80531b1749ee3a"
+    },
+    {
+      "path": "studio/design-preview/serve.py",
+      "bytes": 8273,
+      "sha256": "bdd51f68b5acb682596e18d6b17e96c789a4493c9e016c43f9cb6583c691a498"
+    },
+    {
+      "path": "studio/design-preview/studio.css",
+      "bytes": 24914,
+      "sha256": "444cc45fd68a9b241e674e4ee730677a40d5e92940e7a13f2edf6af41b197979"
+    },
+    {
+      "path": "studio/design-preview/test_preview.py",
+      "bytes": 2707,
+      "sha256": "f783b8306e39c26638e95c0cb0443c31ea63480c245052e60ede9a1637588509"
+    },
+    {
+      "path": "studio/linux.py",
+      "bytes": 283,
+      "sha256": "5d3744c75ccfe8923d0c74f692a23d086e4d5bd06c851810f349e5004f977c4c"
+    },
+    {
+      "path": "studio/native/DraftStore.cs",
+      "bytes": 3378,
+      "sha256": "5a005e06848c8e9e099e0be50a7ee7174af0c1e5e8c882eff39c759ef8e3260d"
+    },
+    {
+      "path": "studio/native/HostPolicy.cs",
+      "bytes": 5079,
+      "sha256": "70011a47410fceada9e36163818fbf324f7cf6f101529d7eb710012ddce44c0f"
+    },
+    {
+      "path": "studio/native/Program.cs",
+      "bytes": 14806,
+      "sha256": "597dba43571f0734dfe6a55401cb81270f9e51ec7c107e430e5fe77f61425eed"
+    },
+    {
+      "path": "studio/package.py",
+      "bytes": 5095,
+      "sha256": "09c9f7b49bb4c50fcf6d1ce61444b9a84dc934c461faf72f95bf75e87db2ea3a"
+    },
+    {
+      "path": "studio/package_linux.py",
+      "bytes": 3724,
+      "sha256": "2f9107ddd19efc4987279d76e045d1c0099fe27a194b2f8b61357322f8d10ace"
+    },
+    {
+      "path": "studio/release.py",
+      "bytes": 5664,
+      "sha256": "69a553af487427fd31ca8f7dd50d63f69cd7c12ff8ac2d04d543e271eeb3f5b9"
+    },
+    {
+      "path": "studio/start-studio.sh",
+      "bytes": 127,
+      "sha256": "0dcc7e4f96388dc523d7aa403acf2a31748d2c5a530d1ba2baf16cca606803d2"
+    },
+    {
+      "path": "studio/tests/HostPolicyTests.cs",
+      "bytes": 5840,
+      "sha256": "f2e3c99dd915bacf25b9d5b9528cca93b28a4c261998a388be4cc3a5599710e1"
+    },
+    {
+      "path": "studio/tests/PublicPreview.cs",
+      "bytes": 2054,
+      "sha256": "e7372f2dd88c51f1e903969c41c5c0704ea1cf1f5ee782738e31a904a52dbb94"
+    },
+    {
+      "path": "studio/tests/display-model.test.js",
+      "bytes": 2691,
+      "sha256": "cef58ca98dd08f9ac43e009f63432a5b46d40da09d93247444bc252f16164eca"
+    },
+    {
+      "path": "studio/tests/editor-session.test.js",
+      "bytes": 3891,
+      "sha256": "c05db11cccf2fa69a7bf78879450b4b22a39115a7cf8b344dcb53375b14b5e79"
+    },
+    {
+      "path": "studio/tests/live-model.test.js",
+      "bytes": 7307,
+      "sha256": "bed1813e8ff9a86042c1d8d3dad871fc1a98e8b4805da96c5e83a2c306e1a41a"
+    },
+    {
+      "path": "studio/tests/public_preview.py",
+      "bytes": 6800,
+      "sha256": "47b62933c5c67b51abe53fe1750fd8007e5cbe437a2bf7b26e7576dbb00babf0"
+    },
+    {
+      "path": "studio/tests/smoke_runtime.py",
+      "bytes": 522,
+      "sha256": "e08ea16416d93c5dfa180e6027c4dab62d798941a069357f45dc1ad9404bbbe3"
+    },
+    {
+      "path": "studio/tests/weather-effects.test.js",
+      "bytes": 835,
+      "sha256": "f08530fec9729d5131294a7965f773fb3e358bc938b156247c7dff44a349637e"
+    },
+    {
+      "path": "studio/tests/weather-model.test.js",
+      "bytes": 3632,
+      "sha256": "27259bb40228d1ff3890d555d5930c36a8e465b1000790346f8b19c6866d8514"
+    },
+    {
+      "path": "studio/ui/app.mjs",
+      "bytes": 37227,
+      "sha256": "803ddacfba9bc7f70cc61e3ac6c4d0f5d30c95c2fca7260ddcb4b0221213026a"
+    },
+    {
+      "path": "studio/ui/background-library.css",
+      "bytes": 6931,
+      "sha256": "33c042846db4956033e47d28184e0146193c8931ca777eb75dc6ed4e4762bca4"
+    },
+    {
+      "path": "studio/ui/background-library.mjs",
+      "bytes": 27671,
+      "sha256": "7c1285555d7304dbbc81629d529f90109a0ebea10ecf0d8868db161bec57439e"
+    },
+    {
+      "path": "studio/ui/backgrounds/manifest.json",
+      "bytes": 18763,
+      "sha256": "c4f93551a121a8508dd13a3d9a949e0d1aa6cd5749f394a6523812cef216bf2d"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-aperture-desk-job.webm",
+      "bytes": 5635723,
+      "sha256": "fa88a5414bd83e24b47cd0af74259f6c0eecb1b144f5f5bc68d7adebcef3abc9"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-blue-shift.webm",
+      "bytes": 3458525,
+      "sha256": "4a911e9ea7a833a146c6025fc7d47d921958f9e9727137bb624403f1c59d8d0a"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-condition-zero.webm",
+      "bytes": 11551374,
+      "sha256": "3007d8c9358c897676dfda8f1aecf9c71757993ba929db1a09a106505f3d3a6c"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-counter-strike-2.webm",
+      "bytes": 7675251,
+      "sha256": "7dd1ef6ebb78ace7c14338f95dce90ef1740011b67dcf53acc028955a921d341"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-counter-strike-source.webm",
+      "bytes": 7353760,
+      "sha256": "334268ed1802f01cfb08a1ec6076ee707804d2c8ddc2642547526214662c0e73"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-counter-strike.webm",
+      "bytes": 9237131,
+      "sha256": "cfce304dc67b607b585db4f8ba7101f50eab1d3d782ec99a467fb2d2b90a21aa"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-day-of-defeat-source.webm",
+      "bytes": 5303841,
+      "sha256": "7fb3ac02cca39e741786387e5e43411741a87db2aa453faa6040b904dfae5c39"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-day-of-defeat.webm",
+      "bytes": 7354495,
+      "sha256": "468d58d54fdeb7d25d867eb47510b9322d6cc59b266be79e90cdc8120e9251aa"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-deathmatch-classic.webm",
+      "bytes": 4780448,
+      "sha256": "7d80972a7e4adf3ce99481eabeba62a2599f4ffaf481e56b62ecf7d1f49b9da6"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-deleted-scenes.webm",
+      "bytes": 5080308,
+      "sha256": "abf4d7908455a6fa7341c80cfe0c2828005f9674a3cf920323775d6c0bebb66d"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-dota-2.webm",
+      "bytes": 3746595,
+      "sha256": "ed057c47dd6b9b02dfe5d464fa99627b2dbf2dd4e64dd98993c54233e6d11c49"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-episode-one.webm",
+      "bytes": 4254248,
+      "sha256": "02aba79712d2a5b252f514a589e8a1597f1052718d8a9f743b8e3fe630ddaa2e"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-episode-two.webm",
+      "bytes": 4827003,
+      "sha256": "ed6051946213cdd07c7b4234820f69316dcc8531d13db2b1d688990b78bc3d29"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-half-life-2-deathmatch.webm",
+      "bytes": 3755991,
+      "sha256": "b90b5e10cc1845795c7789917c016fc1fdeec162415ed05d7eb5894d610fcca0"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-half-life-2.webm",
+      "bytes": 5051058,
+      "sha256": "ecdd72ba0c0b7cac84e17b6924aa24b690664125134e3dca3df595be4b8b4307"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-half-life-deathmatch-source.webm",
+      "bytes": 4229805,
+      "sha256": "b969f0bc60260f9575f09a1202a446a0ae28fbb7ced0a5f1c468d86051183f0c"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-half-life-source.webm",
+      "bytes": 4362995,
+      "sha256": "4c586876cf59a294b49ce3d682e7cfc211c53b6b8d9c9262497bf5d05bc34b43"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-half-life.webm",
+      "bytes": 5605269,
+      "sha256": "daf8c2a30d2b8b455eeb357ab8d7dc60ef052dcc56000270caa5335951c85d8a"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-left-4-dead-2.webm",
+      "bytes": 7103001,
+      "sha256": "ee22f0dfb14809afef1da983014337f4a52f8047fcb4003b20148eba3be969a7"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-left-4-dead.webm",
+      "bytes": 7115256,
+      "sha256": "99a58c37630a63c31bebf21c3b5fb4a95682468ee526adfee13b14a9425259f6"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-lost-coast.webm",
+      "bytes": 2717209,
+      "sha256": "94ba689795d5b8e4c9857a6392167993ab84aad789b01e69d89d985679ba312b"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-opposing-force.webm",
+      "bytes": 4386170,
+      "sha256": "f4e434ea424ea10ee6ed5a42d563566dbfe793088ab255e2f597a24bab3394ae"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-portal-2.webm",
+      "bytes": 5186671,
+      "sha256": "65e6067b0e565933df29447f0df5edd6fe02012d4df09e994c75dcd8f5e443e0"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-portal.webm",
+      "bytes": 4386483,
+      "sha256": "dc6c75c0d40075aad3550d6778d6978aa2ef22bfeb078e4cf11229804ef04ba1"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-ricochet.webm",
+      "bytes": 4510825,
+      "sha256": "b1d00c97179c859b5d9fece0e0345fcc0f260ad9876624c4fc2563ea9d6adf2a"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-team-fortress-2.webm",
+      "bytes": 6465146,
+      "sha256": "be9e589569b6d83222715b667e16e4b84b961c29f134a79eb422fb478d00a360"
+    },
+    {
+      "path": "studio/ui/backgrounds/valve-team-fortress-classic.webm",
+      "bytes": 4653314,
+      "sha256": "0459499aa9b6842819577866bdacab7ca2a214bc3d06e62f89f86b83a8b16155"
+    },
+    {
+      "path": "studio/ui/companion-painter.mjs",
+      "bytes": 4655,
+      "sha256": "577f8f42bbb5d3730193d7ce4fb6e0be5bd6e5ef840e8a05395bb76d7f8adb6b"
+    },
+    {
+      "path": "studio/ui/display-model.js",
+      "bytes": 2196,
+      "sha256": "ae9bfa5393f64e55288d5b78aa0b044f8f73abf71ee8b93bd2cef1a21da6042d"
+    },
+    {
+      "path": "studio/ui/editor-session.js",
+      "bytes": 2913,
+      "sha256": "e2fe45ef38b74f018d39bba379187a7b91fd37c3cc10c006610e811960ab42e8"
+    },
+    {
+      "path": "studio/ui/favicon.svg",
+      "bytes": 213,
+      "sha256": "b5b249f5206d2267f761020261fae8f7a3c3ae8c8f160aa921d054d91074325e"
+    },
+    {
+      "path": "studio/ui/firmware-controls.mjs",
+      "bytes": 5959,
+      "sha256": "a68cbc4a7c14c5b3b6bd136d5f68929c251386d763586be5259b418d6025b3b5"
+    },
+    {
+      "path": "studio/ui/firmware.css",
+      "bytes": 3408,
+      "sha256": "7532927fb4613a473823b7dfe146286a7783f6f85c40764951ebc65a15ae4eb1"
+    },
+    {
+      "path": "studio/ui/firmware/dashboard.apk",
+      "bytes": 57861,
+      "sha256": "f51411f406d38fabe7991ce7e259a3d01e6454c4fcf20362794b40b818e826bf"
+    },
+    {
+      "path": "studio/ui/firmware/dashboard.product.patch",
+      "bytes": 107974,
+      "sha256": "d82bfc32fce4e2e94571c175d8ad59e3d484766bdfd991adb67327c5bb6b9472"
+    },
+    {
+      "path": "studio/ui/firmware/manifest.json",
+      "bytes": 840,
+      "sha256": "658c7b61d72a5adb6b6294b6ba213a7b726c40754a4127171a8a5006ff515081"
+    },
+    {
+      "path": "studio/ui/fold-renderer.mjs",
+      "bytes": 4771,
+      "sha256": "9b085d54f0773ee55ee84210db555345001a256a5cbb13f0ef796765aa748c82"
+    },
+    {
+      "path": "studio/ui/game-profiles.css",
+      "bytes": 4823,
+      "sha256": "235dd053f4878f2848709adb123fe96648ff2c38b247756924fd2219c9bc49a9"
+    },
+    {
+      "path": "studio/ui/game-profiles.mjs",
+      "bytes": 19278,
+      "sha256": "efe0d3627cb43757136a612eb800fdc154f2617148f27ca1e48d32f40c322d5d"
+    },
+    {
+      "path": "studio/ui/game-statistics.mjs",
+      "bytes": 3915,
+      "sha256": "b7f594e5da7bfa9285a00b7ea3969bcda00392f812003a321ac4282d3757946c"
+    },
+    {
+      "path": "studio/ui/gauge-motion.mjs",
+      "bytes": 807,
+      "sha256": "0774c905f106510f985282d69575ba0e873c59382061768210c275e08304658b"
+    },
+    {
+      "path": "studio/ui/index.html",
+      "bytes": 20923,
+      "sha256": "761a15d1764d9526c249afbb4ea84d3a5effc37aa58f5f25a9cca7002e40c59b"
+    },
+    {
+      "path": "studio/ui/layout-model.mjs",
+      "bytes": 8329,
+      "sha256": "e7121ff710f4778db2716a5320da5fac245ef23700593d0d5bc257619dc12aed"
+    },
+    {
+      "path": "studio/ui/legacy-painter.mjs",
+      "bytes": 14425,
+      "sha256": "2182359e9b401e40ae6bb83bd8ca4f94c9a356204da845bea513c569ff1fde93"
+    },
+    {
+      "path": "studio/ui/live-model.js",
+      "bytes": 12062,
+      "sha256": "043c40470fb1a434dd8420761d59fd48092779bddb3971e1c38771db13f23166"
+    },
+    {
+      "path": "studio/ui/personal-profiles.css",
+      "bytes": 2879,
+      "sha256": "32a13a523949b30ea8538aed6641ccad1ad9e7d871876a351fc9cd61d797945f"
+    },
+    {
+      "path": "studio/ui/personal-profiles.mjs",
+      "bytes": 11581,
+      "sha256": "6cf9338f83c56852fd407018dbe1c7f7c87bcb5857e8953bd3f4ef30fc0930cb"
+    },
+    {
+      "path": "studio/ui/pin-group-model.mjs",
+      "bytes": 2076,
+      "sha256": "a8f90cc45c5fd01b294ded933ac121585a7d582ee21c977ac0b557c162961863"
+    },
+    {
+      "path": "studio/ui/pin-group-painter.mjs",
+      "bytes": 6497,
+      "sha256": "bd703b103e073167e44c44975a0c0854bd1ae51151b2a385db6ec01d50ac76d9"
+    },
+    {
+      "path": "studio/ui/pin-styles.mjs",
+      "bytes": 642,
+      "sha256": "49e87fa83b69c25d1b5adbfc43e9d8171e204d8ea574898721212dd83c13f9f4"
+    },
+    {
+      "path": "studio/ui/presets/CREDITS.txt",
+      "bytes": 682,
+      "sha256": "a937274e92bc3df8ea2e6edda022bcfd285a85d9f66e064b33354fd79ec830a7"
+    },
+    {
+      "path": "studio/ui/presets/aurora-valley.jpg",
+      "bytes": 9892,
+      "sha256": "e0c886c6c1b9a33cc9dafbfcc484a1252142c23aba306f2950d5d3772a130603"
+    },
+    {
+      "path": "studio/ui/presets/aurora-valley.webm",
+      "bytes": 865217,
+      "sha256": "5117994a9369f49e4efbd0a7f8f98a25ab09f85a2b8f56761b8aa57bc40f5794"
+    },
+    {
+      "path": "studio/ui/presets/catalog.json",
+      "bytes": 7619,
+      "sha256": "8bb13edf1e9dfedfecf4e12be9673f61e3b28d5707b5c56c82909cfde83a759e"
+    },
+    {
+      "path": "studio/ui/presets/cyberpunk-rooftop.jpg",
+      "bytes": 49132,
+      "sha256": "848e1176cfac7b9d82c2a1cb6ae54fb85e9e3edf148ca41633286f091a1f0a41"
+    },
+    {
+      "path": "studio/ui/presets/cyberpunk-rooftop.webm",
+      "bytes": 15106025,
+      "sha256": "d72c1addc973c4fcac8d051c3b71c28c8f3ff0a7b3beaf7adfa5484ecdf62364"
+    },
+    {
+      "path": "studio/ui/presets/data-ocean.jpg",
+      "bytes": 38552,
+      "sha256": "78550976c269a56e5ab83773f42f2cfbf6ca0aa73f968f5b4adb447dc75979b9"
+    },
+    {
+      "path": "studio/ui/presets/data-ocean.webm",
+      "bytes": 2108929,
+      "sha256": "3ebb01819f1fd883dd418794aa4711e85fa26d051f4b1342643fdb7470576deb"
+    },
+    {
+      "path": "studio/ui/presets/deep-ocean.jpg",
+      "bytes": 10984,
+      "sha256": "07efc7134727b923d94663685a91f1fa652af1320f379ffe6655c2108b01ee06"
+    },
+    {
+      "path": "studio/ui/presets/deep-ocean.webm",
+      "bytes": 714379,
+      "sha256": "2ee1a13f72104a1fc3c506856b4c32c664b85cd6df6506c08688eebaf84ca083"
+    },
+    {
+      "path": "studio/ui/presets/dimensional-gateways.jpg",
+      "bytes": 7439,
+      "sha256": "3f798b4a0fc75da19d28849f84222aa6e66f96aef7409e887a9ea19b7abe1fa2"
+    },
+    {
+      "path": "studio/ui/presets/dimensional-gateways.webm",
+      "bytes": 509093,
+      "sha256": "388f495132a6db28292d4e4bad89ec68855c3aebff090d4e2f963911b9a72d4a"
+    },
+    {
+      "path": "studio/ui/presets/dungeon-forge.jpg",
+      "bytes": 6392,
+      "sha256": "db814e57f10b6c3092e18984fe88e22ebc962d35f9c2ca6a7dc8919a9a918d14"
+    },
+    {
+      "path": "studio/ui/presets/dungeon-forge.webm",
+      "bytes": 220474,
+      "sha256": "cb05add0d1343292f665845065de0994b5a3d1751b605031db8160dbd4e1506c"
+    },
+    {
+      "path": "studio/ui/presets/electron-run.jpg",
+      "bytes": 21601,
+      "sha256": "9514d5ecce479b96f2f503c85fd6fd220d37dbbb20a8f34eca1942bd0790a872"
+    },
+    {
+      "path": "studio/ui/presets/electron-run.webm",
+      "bytes": 2131763,
+      "sha256": "8841366f57ee8af6b9bb9623ab94eba926bf010ae91904cd1fa4df20aa3289a7"
+    },
+    {
+      "path": "studio/ui/presets/event-horizon.jpg",
+      "bytes": 15688,
+      "sha256": "8d4b50710670f7e7e9fe8c582f5016c714a9ed500f717e414a18c2ecf4ea2b36"
+    },
+    {
+      "path": "studio/ui/presets/event-horizon.webm",
+      "bytes": 1604064,
+      "sha256": "0459577200de2257eed1f2208e09e2075edd3fae1b865bb0273cf81990b9a06f"
+    },
+    {
+      "path": "studio/ui/presets/fusion-chamber.jpg",
+      "bytes": 12647,
+      "sha256": "f4a026e710286203eba5ade8441cc1822b15e2456a9c024b00731eda3aaa9b9c"
+    },
+    {
+      "path": "studio/ui/presets/fusion-chamber.webm",
+      "bytes": 2794655,
+      "sha256": "71be49313494f14e39c04ca53774fb0a316f4ac3f3f25f11297bbf04a26a6281"
+    },
+    {
+      "path": "studio/ui/presets/hologram-foundry.jpg",
+      "bytes": 7035,
+      "sha256": "de890116006c4770ee15aab92b9d27ca9fc3fc9b3abd8962f4cca86161d8065a"
+    },
+    {
+      "path": "studio/ui/presets/hologram-foundry.webm",
+      "bytes": 1770294,
+      "sha256": "d2d05141db5f2b15e1b857ecc9bbdedaf92c233788db9c1fe6594d04affd63bf"
+    },
+    {
+      "path": "studio/ui/presets/impossible-room.jpg",
+      "bytes": 6192,
+      "sha256": "8979e2fc16ac473d19c8d70f4f8494a9ddd35438f215b56624fcb4e96bb204a0"
+    },
+    {
+      "path": "studio/ui/presets/impossible-room.webm",
+      "bytes": 647716,
+      "sha256": "e1c64f7ac5cf164af65ad715a7b92f30285165e7854b9bbe9a7e9235f2494a02"
+    },
+    {
+      "path": "studio/ui/presets/lava-cavern.jpg",
+      "bytes": 56245,
+      "sha256": "3d9f71f0d719a81c010f55f76e20e5a79933c1a5113a161f82318be9b624dbeb"
+    },
+    {
+      "path": "studio/ui/presets/lava-cavern.webm",
+      "bytes": 8002933,
+      "sha256": "4e428187b135acc721414bde1a4ef93b2f1b25c022649fc869af0e3f035934ff"
+    },
+    {
+      "path": "studio/ui/presets/liquid-chrome.jpg",
+      "bytes": 10468,
+      "sha256": "4b314b5678fc1fee399207ae74a901560fbb6deb101c0fa893a1a91f95a0a26e"
+    },
+    {
+      "path": "studio/ui/presets/liquid-chrome.webm",
+      "bytes": 1745025,
+      "sha256": "c2d9ace2efedaa7b14a290c3e80261cee683b2f2b91b360fddf5a754ad51de9c"
+    },
+    {
+      "path": "studio/ui/presets/magnetic-field.jpg",
+      "bytes": 7326,
+      "sha256": "a00fc0375dc8e2a6814fd321627befbc84c712260babf0fdc3b00c24564347a0"
+    },
+    {
+      "path": "studio/ui/presets/magnetic-field.webm",
+      "bytes": 445275,
+      "sha256": "67d73da6d35628481e8b3996d80ee5a2f2baded9a7b17c7420f8fecdb4eb4bd3"
+    },
+    {
+      "path": "studio/ui/presets/manifest.json",
+      "bytes": 15469,
+      "sha256": "47f7bcbecc095d69fe6cf233c94af9c7e8198dd655ee9d76b6ce2dad0fda498e"
+    },
+    {
+      "path": "studio/ui/presets/mech-workshop.jpg",
+      "bytes": 6726,
+      "sha256": "6289df6fec62c35fb7f0395872fe7f2d7ed8eb34d93941557091234c7b46bd8c"
+    },
+    {
+      "path": "studio/ui/presets/mech-workshop.webm",
+      "bytes": 494860,
+      "sha256": "9069fd510acb39e7bb842f130951de670d9b5247b873989771e7a317ea7c9e3f"
+    },
+    {
+      "path": "studio/ui/presets/neon-race-tunnel.jpg",
+      "bytes": 19525,
+      "sha256": "8381517892627cf11c03312b4cc29055861f2117516e6b4bf46cbbf155d2fdbd"
+    },
+    {
+      "path": "studio/ui/presets/neon-race-tunnel.webm",
+      "bytes": 2981293,
+      "sha256": "d78a53331b844fc138c7e6494ae69f5d087cd0d3a78b4e12688e63f6f6857b64"
+    },
+    {
+      "path": "studio/ui/presets/neural-pathways.jpg",
+      "bytes": 17414,
+      "sha256": "da3e810574e24df27451457405fe6c8d1149c743ae94dc763de5357f1e503e63"
+    },
+    {
+      "path": "studio/ui/presets/neural-pathways.webm",
+      "bytes": 705056,
+      "sha256": "37b1c5a3b88b32c9ab915bf0e48db5dcf8876a559ee3fe13aad85be0ed355c55"
+    },
+    {
+      "path": "studio/ui/presets/orbital-dock.jpg",
+      "bytes": 15044,
+      "sha256": "f535652a0f56536d7de6501f64e3acb2185cbc6917d589880f657f614b36e770"
+    },
+    {
+      "path": "studio/ui/presets/orbital-dock.webm",
+      "bytes": 3424318,
+      "sha256": "f04d9d75f14ffa1f3af41a1b6a4c6788955e4f40ec67c57e2c2a48f3fb8a66fc"
+    },
+    {
+      "path": "studio/ui/presets/orbital-earth.jpg",
+      "bytes": 24381,
+      "sha256": "97932947ad3eabea0aa09450ee7f3ff217605c0fa2b93e06008d4b797b71a1fe"
+    },
+    {
+      "path": "studio/ui/presets/orbital-earth.webm",
+      "bytes": 3949141,
+      "sha256": "b48e90eb95dc1929b8248f47d91c7143712b6f1ed9d02419661f8001fe616d7d"
+    },
+    {
+      "path": "studio/ui/presets/prism-tunnel.jpg",
+      "bytes": 45397,
+      "sha256": "3658e20c6b59c3ed8b730077c3100c19d1b382662cbef0c8f79ad8c9ffec4765"
+    },
+    {
+      "path": "studio/ui/presets/prism-tunnel.webm",
+      "bytes": 19829705,
+      "sha256": "5ffab7a002a9a6fc975e19f932ebfbee97118848d7499249724bcfa5cc13769d"
+    },
+    {
+      "path": "studio/ui/presets/quantum-core.jpg",
+      "bytes": 12572,
+      "sha256": "a9910714fd1a421db6dfd32ce9b8f47bb9eb10ae96f740d1735a82305a8aa468"
+    },
+    {
+      "path": "studio/ui/presets/quantum-core.webm",
+      "bytes": 2771540,
+      "sha256": "de8e48fb9aeda17528b7aa76a04fb181dfc180bd7bc7124c3aae9b118e79f7c3"
+    },
+    {
+      "path": "studio/ui/presets/retro-arcade-skyline.jpg",
+      "bytes": 20038,
+      "sha256": "ac97b9f8c196e75942aa4c75df4f07d4491cffefac9e4508054738a0b5aa70c9"
+    },
+    {
+      "path": "studio/ui/presets/retro-arcade-skyline.webm",
+      "bytes": 1085724,
+      "sha256": "162d98ce54db24601efc68455508300a6fc0b0adb38ad1ed29e622ce352555cc"
+    },
+    {
+      "path": "studio/ui/presets/silicon-city.jpg",
+      "bytes": 34137,
+      "sha256": "8ccefed1d9550ec1b3ef0b916444cbf401789de3d4c30f594792374d77b12feb"
+    },
+    {
+      "path": "studio/ui/presets/silicon-city.webm",
+      "bytes": 8565236,
+      "sha256": "22c016860bfcf3a007887fda8a852b9f7929b60572885ae3909cee79a27db491"
+    },
+    {
+      "path": "studio/ui/presets/silk-current.jpg",
+      "bytes": 12606,
+      "sha256": "9da3056c88ae204bda0b4e8e89aa105e53877539f2de09919196b1dff5e7c98d"
+    },
+    {
+      "path": "studio/ui/presets/silk-current.webm",
+      "bytes": 741902,
+      "sha256": "435bfddb816f016f76affa8c7fd859b236244fd220a05ff6c75c202884e38c40"
+    },
+    {
+      "path": "studio/ui/presets/solar-observatory.jpg",
+      "bytes": 18348,
+      "sha256": "e3eecaf2028eda873fb6b13ecc17b0452397877c8775d263a964ea2f5b5b64a6"
+    },
+    {
+      "path": "studio/ui/presets/solar-observatory.webm",
+      "bytes": 1087581,
+      "sha256": "a1d2628302e69113d62ee0085053da9f9cc84127a8c0df928930e8e7935332c6"
+    },
+    {
+      "path": "studio/ui/presets/stellar-nursery.jpg",
+      "bytes": 21664,
+      "sha256": "3e5196c474587e4b44fb7fea483ed2c959e674a2b0024482f49517b8acaed4bf"
+    },
+    {
+      "path": "studio/ui/presets/stellar-nursery.webm",
+      "bytes": 2190037,
+      "sha256": "4aac62dd2275c79ad838979158524f1ac5f345acc6b406bbbc3ade84b63e5aff"
+    },
+    {
+      "path": "studio/ui/presets/storm-front.jpg",
+      "bytes": 12171,
+      "sha256": "87c5137df374582c0bd35a95b1a4d69dca91c03759a6c60980e38a636de2ec6c"
+    },
+    {
+      "path": "studio/ui/presets/storm-front.webm",
+      "bytes": 5160932,
+      "sha256": "396979c6c7a13633d0eeea77ebd9e6edee7aca06587592f27a5490a6b13abd81"
+    },
+    {
+      "path": "studio/ui/presets/voxel-expedition.jpg",
+      "bytes": 12785,
+      "sha256": "88181db5e201efc7eec3d5dc9943726a8c9cfdd97c114fc8552f1a5e3ba3900d"
+    },
+    {
+      "path": "studio/ui/presets/voxel-expedition.webm",
+      "bytes": 1253903,
+      "sha256": "9a624ce52c652dd84c954c10b99e07f9d6cc9ad6ffc0fd6526f288003280e68a"
+    },
+    {
+      "path": "studio/ui/presets/warp-corridor.jpg",
+      "bytes": 21869,
+      "sha256": "712f87a5819ac4ebac51d71efa4f5750f8c0fbf904c7440cd6f849dffea44a36"
+    },
+    {
+      "path": "studio/ui/presets/warp-corridor.webm",
+      "bytes": 2767850,
+      "sha256": "a3bfe54b02881c0bbc081962ef474fbb421541e7bca9d3d34f9f0f456372edd6"
+    },
+    {
+      "path": "studio/ui/presets/winter-forest.jpg",
+      "bytes": 26167,
+      "sha256": "c856753aeb45cab57eb298f0beb6a996d86e44d2afef938c3ce70edfa4d10a9d"
+    },
+    {
+      "path": "studio/ui/presets/winter-forest.webm",
+      "bytes": 2619595,
+      "sha256": "c98e44defe00ffe8ee9df795de32226ef16127639e6a61c48b4012dd5a426f63"
+    },
+    {
+      "path": "studio/ui/renderer.js",
+      "bytes": 9032,
+      "sha256": "559b343d673fad2dd51f3621c856c9f33f9d7c73e140dccf047dba89eb9ae37e"
+    },
+    {
+      "path": "studio/ui/sensor-catalog.mjs",
+      "bytes": 2571,
+      "sha256": "4d316e54484f0b539b9b1eeed2b117d9b125a86c8b1fab6a473472e8da305792"
+    },
+    {
+      "path": "studio/ui/settings-controls.mjs",
+      "bytes": 6003,
+      "sha256": "e24543760fbb08a6138bfff52ff512a1ed8ff07ce4685ff077c64bd773fa4696"
+    },
+    {
+      "path": "studio/ui/show-model.mjs",
+      "bytes": 8956,
+      "sha256": "96dc7b49fe4fbdbf55821f3fa0ecf69b003336a3e47fe0a601d4e60f150f8f49"
+    },
+    {
+      "path": "studio/ui/standalone.mjs",
+      "bytes": 11078,
+      "sha256": "5e557e4346cf9d670c39408c543a827887e865dbd14d4dae452d3292e3c491e4"
+    },
+    {
+      "path": "studio/ui/studio-client.mjs",
+      "bytes": 5061,
+      "sha256": "a7edb8a4a58a15c826b420cd820079132574a1f1d96720a4f510075e63513154"
+    },
+    {
+      "path": "studio/ui/studio.css",
+      "bytes": 27391,
+      "sha256": "59ccc352c6e0454b69006c014a6dc6f51d1f29d2bfedb92d8827303210f27528"
+    },
+    {
+      "path": "studio/ui/studio.js",
+      "bytes": 21330,
+      "sha256": "9ed3a9ebfcd25060f28792dc02b12a6c7955969d50d8aeb34b9ffb381e4da326"
+    },
+    {
+      "path": "studio/ui/valve-scenes.json",
+      "bytes": 66904,
+      "sha256": "718cf5db41150904093c6d83f7c7f027ba895d8f07a20f30cca194bc872bb332"
+    },
+    {
+      "path": "studio/ui/valve-scenes.mjs",
+      "bytes": 4620,
+      "sha256": "3a6043e74f7138e2beb6b0ec796f0be46540ecb7d604195ec596409d826e33c9"
+    },
+    {
+      "path": "studio/ui/video-backgrounds.mjs",
+      "bytes": 7845,
+      "sha256": "85bcf82e5d2790f7b463753a90affdfe666ce8c80eed7df353d2934dca2c0b25"
+    },
+    {
+      "path": "studio/ui/weather-effects.js",
+      "bytes": 6358,
+      "sha256": "834644dc41e59e8b20773ebc8180f83ab4222d7a7106b65a7a0d6ccde0e38418"
+    },
+    {
+      "path": "studio/ui/weather-model.js",
+      "bytes": 4487,
+      "sha256": "a35bc0068beb83289815bc1afc02e8260d9e5cf47d257daeaaabd43d26421978"
+    },
+    {
+      "path": "studio/ui/weather-ui.js",
+      "bytes": 5237,
+      "sha256": "ed85dae3025cc541657d4e82e973f081f6befd5830ed577c7fbf7163d1e659f8"
+    },
+    {
+      "path": "studio/ui/weather.css",
+      "bytes": 2550,
+      "sha256": "3e0db0c34792d614ec25c3027c6286ea236a42621018c7af977301e51cdaefef"
+    },
+    {
+      "path": "studio/ui/widget-painter.mjs",
+      "bytes": 6972,
+      "sha256": "b957853435f145695135bdece1219a8daf1794d4264369828b1aa68c02f7a04c"
+    },
+    {
+      "path": "studio/ui/widgets.js",
+      "bytes": 9871,
+      "sha256": "e6020dccc00970385452ef32d8846415b3599aea32dfd2fd2dee3c45c3692907"
+    },
+    {
+      "path": "studio/ui/window-layout.css",
+      "bytes": 4761,
+      "sha256": "918c7ec98b6ae39e8b00b85c69e7a5d4d4c93f693a98fe37dd277a89209daeae"
+    },
+    {
+      "path": "studio/widget-preview/capture.py",
+      "bytes": 15107,
+      "sha256": "740949c5a5da90a17d26983d6996377b4496cf959e1bc0a568dbe5c33c90d10c"
+    },
+    {
+      "path": "studio/widget-preview/serve.py",
+      "bytes": 3883,
+      "sha256": "f6d7e36ea5961bec5c802414f53459b0c7ccf13a9e7d23fcafb3c897d3f86314"
+    },
+    {
+      "path": "studio/widget-preview/styles.css",
+      "bytes": 1005,
+      "sha256": "ddde6223bb2a36652659be8922c3fd6c17b93e02a45006aeb6816568e04f04a1"
+    },
+    {
+      "path": "studio/widget-preview/styles.html",
+      "bytes": 843,
+      "sha256": "1cd94004b9abba202160fae75b3a944e7bf4f44b4124ad25bc8ba33011f887f0"
+    },
+    {
+      "path": "studio/widget-preview/styles.mjs",
+      "bytes": 1097,
+      "sha256": "594342ae2e5627ec0e35b6a65e02e614f1de8e7390a045da02ae83666691afd7"
+    },
+    {
+      "path": "tests/background-library.test.mjs",
+      "bytes": 12148,
+      "sha256": "367d56fec6c741d80b7fcd09f6c50d4bcabf4fdbcdb2081b9dc85e7ab9518e85"
+    },
+    {
+      "path": "tests/character-hud.test.mjs",
+      "bytes": 2165,
+      "sha256": "157eb8b8bdca391c8979b1a2402e94a7f8b50cf651581f779a2a23dde53a8245"
+    },
+    {
+      "path": "tests/companion-painter.test.mjs",
+      "bytes": 2042,
+      "sha256": "7af564e2468adc73889025898a9ad92a6353648a238f82a0bd83c1c20c36ab7d"
+    },
+    {
+      "path": "tests/firmware-controls.test.mjs",
+      "bytes": 1543,
+      "sha256": "b8d85e3f6467367af517d4bb896fc0c0a58b783d1dac9e5670a1c749f780b8b5"
+    },
+    {
+      "path": "tests/game-profiles.test.mjs",
+      "bytes": 6616,
+      "sha256": "d42f497adbab68fb7ed898eacb0b3b4469158e21e26b00fca67e52380d87a2e3"
+    },
+    {
+      "path": "tests/game-statistics.test.mjs",
+      "bytes": 1554,
+      "sha256": "41f80155772699ab1f280ca2c9cc218383da181c1600082b33df627a43353091"
+    },
+    {
+      "path": "tests/layout-model.test.mjs",
+      "bytes": 2983,
+      "sha256": "e9354ef8aad71fd8556aea26e2adf56ba0fc9cb0ce1798acecebcd58dee2d27c"
+    },
+    {
+      "path": "tests/linux-telemetry.test.mjs",
+      "bytes": 3142,
+      "sha256": "8707bd7e0e08e81bbcaa73f03277fae61b8340d8c8e41745ad65e555c751dcbd"
+    },
+    {
+      "path": "tests/personal-profiles.test.mjs",
+      "bytes": 4048,
+      "sha256": "5c9780254daa027d8a1b1df1194968d4581adb81869d23c5df27d2868c68ac2f"
+    },
+    {
+      "path": "tests/pin-group.test.mjs",
+      "bytes": 4338,
+      "sha256": "41c9a8be024f046fb41ce96c9edd9f3382342774a0bc4fb38cc713412c4d98da"
+    },
+    {
+      "path": "tests/pump-selection.test.mjs",
+      "bytes": 695,
+      "sha256": "1ab673743cd27aaa855de76993f1fef92d2e89f6e8cb33cf24cc588cfa3d8182"
+    },
+    {
+      "path": "tests/sensor-catalog.test.mjs",
+      "bytes": 2095,
+      "sha256": "643135d97e561453b89ac986a8dfe63e43baeb1c5d491be059f69003672e715c"
+    },
+    {
+      "path": "tests/studio-client.test.mjs",
+      "bytes": 6896,
+      "sha256": "72df4f7f86e366791e3cf6b2f0c70be9d001562cb7db5e92077115bca6cc30b7"
+    },
+    {
+      "path": "tests/test_adb.py",
+      "bytes": 1934,
+      "sha256": "b0bbdb8e9952d54ace700d5511470a9718a37215bd9f9ce31aaee318d6dae15a"
+    },
+    {
+      "path": "tests/test_background_review.py",
+      "bytes": 11128,
+      "sha256": "8d5f7a91cc4ef599dbdd95433658c93d34528da98db02752ec46580fa888b108"
+    },
+    {
+      "path": "tests/test_backgrounds.py",
+      "bytes": 6042,
+      "sha256": "1e09cce042141d2123afb2e8c9632eac14022ac8da262b0c6293979027040d79"
+    },
+    {
+      "path": "tests/test_character_actions.py",
+      "bytes": 2008,
+      "sha256": "7cdf26228ab7dbf6773191810e85ea619e436876521cd8be5a85947f9d19a378"
+    },
+    {
+      "path": "tests/test_character_artwork.py",
+      "bytes": 2617,
+      "sha256": "6019b445505d4f89d1fec04b4bc295272dba15608861c0141f2f414f3d7423ec"
+    },
+    {
+      "path": "tests/test_character_build_state.py",
+      "bytes": 3501,
+      "sha256": "ab0151c023c5b5ee9a5bfe50f3b31de43673f6759a72b6d9a320b72943873832"
+    },
+    {
+      "path": "tests/test_character_equipment.py",
+      "bytes": 2171,
+      "sha256": "267285ca6fe61e51100883e992bdf31a8a2ad19f0a02b968def3cdc99861fe7c"
+    },
+    {
+      "path": "tests/test_character_motion.py",
+      "bytes": 1605,
+      "sha256": "8fe46094b8315e04cef841a375255442c3a01addc38e7f0805bacc06062fdcbc"
+    },
+    {
+      "path": "tests/test_character_preview.py",
+      "bytes": 3266,
+      "sha256": "8c506ba41125ad000980ec1616bd9b3a7168a316ed85c2fc6fc99ffcf2be2039"
+    },
+    {
+      "path": "tests/test_character_projection.py",
+      "bytes": 3300,
+      "sha256": "b40c48cd8ce4fdb5d0e7a83ff31a369c052c779785fe38d59df1f15c8a7fba50"
+    },
+    {
+      "path": "tests/test_character_routing.py",
+      "bytes": 8741,
+      "sha256": "d0a22d962d8e3fcec29a3b4175d685b047a8efd72fd16fb559bf1a1c58424aee"
+    },
+    {
+      "path": "tests/test_collector_lifecycle.py",
+      "bytes": 4477,
+      "sha256": "c803286634f9475e179a8e1a53bda54cc5cd12ca906b9952feffcecbd6f9afec"
+    },
+    {
+      "path": "tests/test_community_firmware.py",
+      "bytes": 17900,
+      "sha256": "c35a235b9428269a43f0b5c984b6a6bb1d5ef9963fe4de30268d187fafed7656"
+    },
+    {
+      "path": "tests/test_cooler_reboot.py",
+      "bytes": 11086,
+      "sha256": "d1ed59cdeb54ce1456dd58bb8f429b0f685dbf5aa7213dbbbaa96441a661b9f0"
+    },
+    {
+      "path": "tests/test_device_link.py",
+      "bytes": 11179,
+      "sha256": "9e569162bc3b46d7eb27b231942f095d2030110a1bda04b5573352d42aec27c1"
+    },
+    {
+      "path": "tests/test_display.py",
+      "bytes": 11838,
+      "sha256": "71129e25048130986c73ab25a275026efce39444f9159fa80a3c34bf3e3bec14"
+    },
+    {
+      "path": "tests/test_firmware_routes.py",
+      "bytes": 3378,
+      "sha256": "4c35661e7018c78b2b7c81b141c115127f7427cbc06aca27dec2641ee2383bdd"
+    },
+    {
+      "path": "tests/test_game_statistics.py",
+      "bytes": 8669,
+      "sha256": "e711af2fdaddc5d25754db0caf64e1d60906b94de436e972864a1b6b1dc61cb3"
+    },
+    {
+      "path": "tests/test_games.py",
+      "bytes": 14366,
+      "sha256": "421d0eebfe2a72b4846ca34ada67af95f3cc48138946e07eecb5a469d409154b"
+    },
+    {
+      "path": "tests/test_games_api.py",
+      "bytes": 5066,
+      "sha256": "e50af63679cd79b005d468019d9334c0ef2a74250a93c8ba034f05a75520bc9e"
+    },
+    {
+      "path": "tests/test_hardware.py",
+      "bytes": 835,
+      "sha256": "fa3d740dd2b74d2c6f76ea09edc4e40b9aada54fb4fdbc278569bec00f982e34"
+    },
+    {
+      "path": "tests/test_infohub_cache.py",
+      "bytes": 2856,
+      "sha256": "7fe00d9a1b5bfbe408dd4e8073aeb1c6ce232a5b535df2797ed6b227265a473e"
+    },
+    {
+      "path": "tests/test_infohub_rotation.py",
+      "bytes": 4661,
+      "sha256": "835048b5959d0698662ebcff6accbf7dc5754d80f2b7cbbc752d45539387b81d"
+    },
+    {
+      "path": "tests/test_layout.py",
+      "bytes": 5027,
+      "sha256": "f92e1018b74cbb6fb9078e6ef2e3539e42422c1b784c64ba0edd9ce1f21d6d45"
+    },
+    {
+      "path": "tests/test_linux_collector.py",
+      "bytes": 3515,
+      "sha256": "1c3dc5068114f06a7bb119a618faae823ddde828430e8a7863683b0423bc62f8"
+    },
+    {
+      "path": "tests/test_linux_collector_shutdown.py",
+      "bytes": 2787,
+      "sha256": "e25c600685d0de784bf9547045defd9a7618a8e36ba14cdfe8f2fadbdb4cd36c"
+    },
+    {
+      "path": "tests/test_linux_gpu_feed.py",
+      "bytes": 2450,
+      "sha256": "07fbdc18cc14fe75c6967bfca2da2d63b350c05fa3f246e3df2f7d5c340c1d30"
+    },
+    {
+      "path": "tests/test_linux_launcher.py",
+      "bytes": 2103,
+      "sha256": "4e69584d4d436273ed88f5b0cfac049832bb8461b65adec6be6ce3e5f34aec9e"
+    },
+    {
+      "path": "tests/test_linux_nvml.py",
+      "bytes": 2424,
+      "sha256": "7bc42a9ff1ec34be1a3afd728685c27d290d74c5faff4ed9339b3524a1f9e74d"
+    },
+    {
+      "path": "tests/test_linux_pins.py",
+      "bytes": 9194,
+      "sha256": "6501f21f8e6ca6cd14171ce4d57012bdac3c4a3e4e9993793c6d0e82a9521e00"
+    },
+    {
+      "path": "tests/test_linux_sources.py",
+      "bytes": 4109,
+      "sha256": "1df4e8af84aac95f425d9382c43ff47e3cf172a182c7470969bda3d539f703a4"
+    },
+    {
+      "path": "tests/test_media_library.py",
+      "bytes": 4764,
+      "sha256": "652180a0c6936c99d05c4a50aa90cd3ee30d5b7ff9460d7dbd11830f22c763df"
+    },
+    {
+      "path": "tests/test_missing_media_repair.py",
+      "bytes": 3260,
+      "sha256": "fa2b2f339e447e24dba6e8eaf8642750e9de56f41badd052ba0ac55dfdada437"
+    },
+    {
+      "path": "tests/test_monitor.py",
+      "bytes": 11107,
+      "sha256": "66626b7fb1c0318fe1995cc869e7f9e204ed5c0ffdadf5c242b70b4b59a67d86"
+    },
+    {
+      "path": "tests/test_native_acceptance.py",
+      "bytes": 2719,
+      "sha256": "d0e633ebe7adfa82c5762a393c2495ddf48437249abccde5f67833096603de75"
+    },
+    {
+      "path": "tests/test_nvapi.py",
+      "bytes": 2434,
+      "sha256": "e81b00871fef96870057592d3dbebac54237717fa31973fc34d18c8001ca4126"
+    },
+    {
+      "path": "tests/test_peak_archive.py",
+      "bytes": 6172,
+      "sha256": "320b3c355f10ab3740603e74ad019f4999ec3aa6413021947ea625571a085b2d"
+    },
+    {
+      "path": "tests/test_photo_library.py",
+      "bytes": 3236,
+      "sha256": "a27c7aec1d2bb6a95ddaa51227b2e6b3b1de2b7b3e857d625ded1f36102c9c9a"
+    },
+    {
+      "path": "tests/test_presets.py",
+      "bytes": 3553,
+      "sha256": "5a49926629f1036d4f237431a44e287ee9e5af651f8ce67402c554399a5d9fef"
+    },
+    {
+      "path": "tests/test_release_packages.py",
+      "bytes": 4017,
+      "sha256": "3978cffbded3d17049ca82b3267199f44bbce1a26c40fce5b96a813a43c6ab78"
+    },
+    {
+      "path": "tests/test_server.py",
+      "bytes": 1712,
+      "sha256": "400ee0a66c9e8701b4f6f12495704b16f1397703ac0a11feb9366f919a3d22e8"
+    },
+    {
+      "path": "tests/test_show_api.py",
+      "bytes": 2225,
+      "sha256": "f58296173bb4f0ed9b9a73237aabdf771e98150da1a18ddd1c5b2cc9d6fec855"
+    },
+    {
+      "path": "tests/test_show_composer.py",
+      "bytes": 7200,
+      "sha256": "64d07875366215895cb04fc94d78ffa3ce994c20b725cba329ecc1f8b3b80a4c"
+    },
+    {
+      "path": "tests/test_shows.py",
+      "bytes": 4018,
+      "sha256": "53564fb84a320eb96b1c046a6338d541517d0750850808e6be2e354193b4847f"
+    },
+    {
+      "path": "tests/test_source_games.py",
+      "bytes": 3469,
+      "sha256": "e07055bde81d7c8a277c66d75c81c65fe94d0da0f1d0d5d84bc72d27950f01d1"
+    },
+    {
+      "path": "tests/test_standalone.py",
+      "bytes": 5585,
+      "sha256": "e0a64904b5788ddf4c417bda4739386a45800961e2b8daa2a4b8230addf2d9fa"
+    },
+    {
+      "path": "tests/test_studio.py",
+      "bytes": 25149,
+      "sha256": "f90ac515cd5387222ba8ab33282284962684f7583ab5108e5fe3be4879f82efa"
+    },
+    {
+      "path": "tests/test_valve_package.py",
+      "bytes": 5142,
+      "sha256": "062891798d9717b8984388da4d4c58cd47b2367129855139c1614a2afb9aeeea"
+    },
+    {
+      "path": "tests/test_valve_scenes.py",
+      "bytes": 1027,
+      "sha256": "d381535ae1171faf2bf1e7df13ee46922c8e3d0b6f141f150272dbeafc2c4bf4"
+    },
+    {
+      "path": "tests/test_weather.py",
+      "bytes": 15017,
+      "sha256": "a4932dd86022149bac0496e2420e4dcfe405158269ddc1fa1bc529a22d687a9d"
+    },
+    {
+      "path": "tests/test_widget_preview.py",
+      "bytes": 1395,
+      "sha256": "2a09b048ba4b365e2cfcbb465806db4b9e172092d65a6accda496ba35e751ac3"
+    },
+    {
+      "path": "tests/test_windows_process_memory.py",
+      "bytes": 1124,
+      "sha256": "2db65710b009d470e5b7eb214df4b16f2aa3efb1ac78d59b4794b47350376d43"
+    },
+    {
+      "path": "tests/test_windows_startup.py",
+      "bytes": 6540,
+      "sha256": "4b366ba67da8431913c2eeb162627774b8d269b8769d0c3e01f76be8a6b6c9a6"
+    },
+    {
+      "path": "tests/test_windows_telemetry_scheduling.py",
+      "bytes": 8958,
+      "sha256": "422432838e190296e672f26fe8b2465ca687fb0e0619fa7904ea43afbec9898e"
+    },
+    {
+      "path": "tests/valve-scenes.test.mjs",
+      "bytes": 2861,
+      "sha256": "df4ed1c9e13ab1cfd1c6c3c365b0418328a5e94f9a21b9bcc09a86cc56d66d3e"
+    },
+    {
+      "path": "tests/video-backgrounds.test.mjs",
+      "bytes": 9441,
+      "sha256": "3e4c0f0d300588d2f22e97e784a9f2eb36b27edc2b608f6d2b7eecd95576fd00"
+    }
+  ]
+}

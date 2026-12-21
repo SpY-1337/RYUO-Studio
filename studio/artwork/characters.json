@@ -1,0 +1,972 @@
+[
+  {
+    "appId": 70,
+    "slug": "half-life",
+    "title": "Half-Life",
+    "game": "Half-Life/valve",
+    "engine": "goldsrc",
+    "model": "models/player/gordon/gordon.mdl",
+    "character": "Gordon Freeman",
+    "family": "blackmesa",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/player/gordon/gordon.mdl",
+        "name": "Gordon Freeman",
+        "role": "hero",
+        "action": "ref_aim_crowbar",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0,
+        "weapon": "models/p_crowbar.mdl",
+        "grip": "one-hand"
+      }
+    ]
+  },
+  {
+    "appId": 50,
+    "slug": "opposing-force",
+    "title": "Half-Life: Opposing Force",
+    "game": "Half-Life/gearbox",
+    "engine": "goldsrc",
+    "model": "models/player/shephard/shephard.mdl",
+    "character": "Adrian Shephard",
+    "family": "opfor",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/player/shephard/shephard.mdl",
+        "name": "Adrian Shephard",
+        "role": "hero",
+        "action": "ref_aim_mp5",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": -0.58,
+        "weapon": "models/p_9mmAR.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      }
+    ]
+  },
+  {
+    "appId": 130,
+    "slug": "blue-shift",
+    "title": "Half-Life: Blue Shift",
+    "game": "Half-Life/bshift",
+    "engine": "goldsrc",
+    "model": "models/barney.mdl",
+    "character": "Barney Calhoun",
+    "family": "security",
+    "sequence": "idle1",
+    "cast": [
+      {
+        "model": "models/barney.mdl",
+        "name": "Barney Calhoun",
+        "role": "hero",
+        "action": "walk",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0,
+        "weapon": "models/p_9mmhandgun.mdl",
+        "grip": "one-hand"
+      }
+    ]
+  },
+  {
+    "appId": 280,
+    "slug": "half-life-source",
+    "title": "Half-Life: Source",
+    "game": "Half-Life 2/hl1",
+    "engine": "source1",
+    "model": "models/hgrunt.mdl",
+    "character": "HECU marine",
+    "family": "blackmesa",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/hgrunt.mdl",
+        "name": "HECU marine",
+        "role": "hero",
+        "action": "combatidle",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": -0.58,
+        "weapon": "models/w_9mmAR.mdl",
+        "grip": "two-hand",
+        "weaponGripBone": "Line02",
+        "poseEquipment": true
+      }
+    ]
+  },
+  {
+    "appId": 360,
+    "slug": "half-life-deathmatch-source",
+    "title": "Half-Life Deathmatch: Source",
+    "game": "Half-Life 1 Source Deathmatch/hl1mp",
+    "engine": "source1",
+    "model": "models/player.mdl",
+    "character": "Gordon Freeman",
+    "family": "xen",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/player.mdl",
+        "name": "Gordon Freeman",
+        "role": "hero",
+        "action": "ref_aim_crowbar",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0,
+        "weapon": "models/weapons/w_crowbar.mdl",
+        "grip": "one-hand"
+      }
+    ]
+  },
+  {
+    "appId": 220,
+    "slug": "half-life-2",
+    "title": "Half-Life 2",
+    "game": "Half-Life 2/hl2",
+    "engine": "source1",
+    "model": "models/combine_soldier.mdl",
+    "character": "Combine soldier",
+    "family": "city17",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/combine_soldier.mdl",
+        "name": "Combine soldier",
+        "role": "hero",
+        "action": "CombatIdle1",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0,
+        "weapon": "models/weapons/w_irifle.mdl",
+        "grip": "two-hand"
+      }
+    ]
+  },
+  {
+    "appId": 380,
+    "slug": "episode-one",
+    "title": "Half-Life 2: Episode One",
+    "game": "Half-Life 2/episodic",
+    "engine": "source1",
+    "model": "models/alyx.mdl",
+    "character": "Alyx Vance",
+    "family": "citadel",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/alyx.mdl",
+        "name": "Alyx Vance",
+        "role": "hero",
+        "action": "Pistol_idle",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0,
+        "weapon": "models/weapons/w_alyx_gun.mdl",
+        "grip": "two-hand"
+      }
+    ]
+  },
+  {
+    "appId": 420,
+    "slug": "episode-two",
+    "title": "Half-Life 2: Episode Two",
+    "game": "Half-Life 2/ep2",
+    "engine": "source1",
+    "model": "models/hunter.mdl",
+    "character": "Combine Hunter",
+    "family": "forest",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/hunter.mdl",
+        "name": "Combine Hunter",
+        "role": "hero",
+        "action": "walkN",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0
+      }
+    ]
+  },
+  {
+    "appId": 340,
+    "slug": "lost-coast",
+    "title": "Half-Life 2: Lost Coast",
+    "game": "Half-Life 2/lostcoast",
+    "engine": "source1",
+    "model": "models/lostcoast/fisherman/fisherman.mdl",
+    "character": "The Fisherman",
+    "family": "coast",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/lostcoast/fisherman/fisherman.mdl",
+        "name": "The Fisherman",
+        "role": "hero",
+        "action": "walkN",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0,
+        "forceAuthored": true
+      }
+    ]
+  },
+  {
+    "appId": 320,
+    "slug": "half-life-2-deathmatch",
+    "title": "Half-Life 2: Deathmatch",
+    "game": "Half-Life 2 Deathmatch/hl2mp",
+    "engine": "source1",
+    "model": "models/police.mdl",
+    "character": "Civil Protection",
+    "family": "city17",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/police.mdl",
+        "name": "Civil Protection",
+        "role": "hero",
+        "action": "walkN",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": -0.58,
+        "weapon": "models/weapons/w_smg1.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      }
+    ]
+  },
+  {
+    "appId": 10,
+    "slug": "counter-strike",
+    "title": "Counter-Strike",
+    "game": "Half-Life/cstrike",
+    "engine": "goldsrc",
+    "model": "models/player/sas/sas.mdl",
+    "character": "SAS counter-terrorist",
+    "family": "dust",
+    "sequence": "idle1",
+    "cast": [
+      {
+        "model": "models/player/sas/sas.mdl",
+        "name": "SAS counter-terrorist",
+        "role": "hero",
+        "action": "ref_aim_rifle",
+        "stage": [
+          0.9,
+          0,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": -0.58,
+        "weapon": "models/p_m4a1.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      },
+      {
+        "model": "models/player/leet/leet.mdl",
+        "name": "Elite terrorist",
+        "role": "opponent",
+        "action": "ref_aim_ak47",
+        "stage": [
+          2.55,
+          0.8,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": 0.58,
+        "weapon": "models/p_ak47.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      }
+    ]
+  },
+  {
+    "appId": 80,
+    "slug": "condition-zero",
+    "title": "Counter-Strike: Condition Zero",
+    "game": "Half-Life/czero",
+    "engine": "goldsrc",
+    "model": "models/player/spetsnaz/spetsnaz.mdl",
+    "character": "Spetsnaz counter-terrorist",
+    "family": "tactical",
+    "sequence": "idle1",
+    "cast": [
+      {
+        "model": "models/player/spetsnaz/spetsnaz.mdl",
+        "name": "Spetsnaz counter-terrorist",
+        "role": "hero",
+        "action": "ref_aim_rifle",
+        "stage": [
+          0.9,
+          0,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": -0.58,
+        "weapon": "models/p_m4a1.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      },
+      {
+        "model": "models/player/terror/terror.mdl",
+        "name": "Phoenix terrorist",
+        "role": "opponent",
+        "action": "ref_aim_ak47",
+        "stage": [
+          2.55,
+          0.8,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": 0.58,
+        "weapon": "models/p_ak47.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      }
+    ]
+  },
+  {
+    "appId": 100,
+    "slug": "deleted-scenes",
+    "title": "Condition Zero: Deleted Scenes",
+    "game": "Half-Life/czeror",
+    "engine": "goldsrc",
+    "model": "models/player/m1-seal.mdl",
+    "character": "SEAL operator",
+    "family": "jungle",
+    "sequence": "idle1",
+    "cast": [
+      {
+        "model": "models/player/m1-seal.mdl",
+        "name": "SEAL operator",
+        "role": "hero",
+        "action": "ref_aim_rifle",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0,
+        "weapon": "models/p_m4a1.mdl",
+        "grip": "two-hand"
+      }
+    ]
+  },
+  {
+    "appId": 240,
+    "slug": "counter-strike-source",
+    "title": "Counter-Strike: Source",
+    "game": "Counter-Strike Source/cstrike",
+    "engine": "source1",
+    "model": "models/player/ct_urban.mdl",
+    "character": "SEAL Team 6",
+    "family": "courtyard",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/player/ct_urban.mdl",
+        "name": "SEAL Team 6",
+        "role": "hero",
+        "action": "walkN",
+        "stage": [
+          0.9,
+          0,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": -0.58,
+        "weapon": "models/weapons/w_rif_m4a1.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      },
+      {
+        "model": "models/player/t_phoenix.mdl",
+        "name": "Phoenix terrorist",
+        "role": "opponent",
+        "action": "walkN",
+        "stage": [
+          2.55,
+          0.8,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": 0.58,
+        "weapon": "models/weapons/w_rif_ak47.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      }
+    ]
+  },
+  {
+    "appId": 730,
+    "slug": "counter-strike-2",
+    "title": "Counter-Strike 2",
+    "game": "Counter-Strike Global Offensive/game/csgo",
+    "engine": "source2",
+    "model": "agents/models/ctm_sas/ctm_sas_variantf.vmdl_c",
+    "character": "SAS agent",
+    "family": "dust2",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "agents/models/ctm_sas/ctm_sas_variantf.vmdl_c",
+        "name": "SAS agent",
+        "role": "hero",
+        "action": "walkN",
+        "stage": [
+          0.9,
+          0,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": -0.58,
+        "weapon": "weapons/models/m4a1_silencer/weapon_rif_m4a1_silencer.vmdl_c",
+        "grip": "two-hand",
+        "weaponGripBone": "ag1_hand_r",
+        "poseEquipment": true
+      },
+      {
+        "model": "agents/models/tm_phoenix/tm_phoenix.vmdl_c",
+        "name": "Phoenix terrorist",
+        "role": "opponent",
+        "action": "walkN",
+        "stage": [
+          2.55,
+          0.8,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": 0.58,
+        "extras": [],
+        "weapon": "weapons/models/ak47/weapon_rif_ak47.vmdl_c",
+        "grip": "two-hand",
+        "weaponGripBone": "ag1_hand_r",
+        "poseEquipment": true
+      }
+    ]
+  },
+  {
+    "appId": 20,
+    "slug": "team-fortress-classic",
+    "title": "Team Fortress Classic",
+    "game": "Half-Life/tfc",
+    "engine": "goldsrc",
+    "model": "models/player/soldier/soldier.mdl",
+    "character": "Soldier",
+    "family": "fortress",
+    "sequence": "idle1",
+    "cast": [
+      {
+        "model": "models/player/soldier/soldier.mdl",
+        "name": "Soldier",
+        "role": "hero",
+        "action": "ref_aim_rpg",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0,
+        "weapon": "models/p_rpg.mdl",
+        "grip": "two-hand"
+      }
+    ]
+  },
+  {
+    "appId": 440,
+    "slug": "team-fortress-2",
+    "title": "Team Fortress 2",
+    "game": "Team Fortress 2/tf",
+    "engine": "source1",
+    "model": "models/player/heavy.mdl",
+    "character": "Heavy",
+    "family": "badlands",
+    "sequence": "stand",
+    "cast": [
+      {
+        "model": "models/player/heavy.mdl",
+        "name": "Heavy",
+        "role": "hero",
+        "action": "stand_PRIMARY",
+        "stage": [
+          0.9,
+          0,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": -0.25,
+        "skin": "0",
+        "weapon": "models/weapons/w_models/w_minigun.mdl",
+        "grip": "two-hand"
+      },
+      {
+        "model": "models/player/soldier.mdl",
+        "name": "BLU Soldier",
+        "role": "opponent",
+        "action": "stand_PRIMARY",
+        "stage": [
+          2.55,
+          0.8,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": 0.2,
+        "skin": "1",
+        "weapon": "models/weapons/w_models/w_rocketlauncher.mdl",
+        "grip": "two-hand"
+      }
+    ]
+  },
+  {
+    "appId": 30,
+    "slug": "day-of-defeat",
+    "title": "Day of Defeat",
+    "game": "Half-Life/dod",
+    "engine": "goldsrc",
+    "model": "models/player/us-inf/us-inf.mdl",
+    "character": "US infantry",
+    "family": "normandy",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/player/us-inf/us-inf.mdl",
+        "name": "US infantry",
+        "role": "hero",
+        "action": "ref_aim_rifle",
+        "stage": [
+          0.9,
+          0,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": -0.58,
+        "weapon": "models/p_garand.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      },
+      {
+        "model": "models/player/axis-inf/axis-inf.mdl",
+        "name": "Axis infantry",
+        "role": "opponent",
+        "action": "ref_aim_rifle",
+        "stage": [
+          2.55,
+          0.8,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": 0.58,
+        "weapon": "models/p_k98.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      }
+    ]
+  },
+  {
+    "appId": 300,
+    "slug": "day-of-defeat-source",
+    "title": "Day of Defeat: Source",
+    "game": "Day of Defeat Source/dod",
+    "engine": "source1",
+    "model": "models/player/american_rifleman.mdl",
+    "character": "US rifleman",
+    "family": "village",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/player/american_rifleman.mdl",
+        "name": "US rifleman",
+        "role": "hero",
+        "action": "walkN",
+        "stage": [
+          0.9,
+          0,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": -0.58,
+        "weapon": "models/weapons/w_garand.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true,
+        "weaponGripBone": "ValveBiped.weapon_bone_left"
+      },
+      {
+        "model": "models/player/german_rifleman.mdl",
+        "name": "German rifleman",
+        "role": "opponent",
+        "action": "walkN",
+        "stage": [
+          2.55,
+          0.8,
+          0.1
+        ],
+        "height": 2.95,
+        "heading": 0.58,
+        "weapon": "models/weapons/w_k98.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true,
+        "weaponGripBone": "ValveBiped.weapon_bone_left"
+      }
+    ]
+  },
+  {
+    "appId": 400,
+    "slug": "portal",
+    "title": "Portal",
+    "game": "Portal/portal",
+    "engine": "source1",
+    "model": "models/player/chell.mdl",
+    "character": "Chell",
+    "family": "portal",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/player/chell.mdl",
+        "name": "Chell",
+        "role": "hero",
+        "action": "portal_aimmatrix_mid_center",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": -0.58,
+        "weapon": "models/weapons/w_portalgun.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      }
+    ]
+  },
+  {
+    "appId": 620,
+    "slug": "portal-2",
+    "title": "Portal 2",
+    "game": "Portal 2/portal2",
+    "engine": "source1",
+    "model": "models/npcs/personality_sphere/personality_sphere.mdl",
+    "character": "Wheatley",
+    "family": "portal2",
+    "sequence": "idle",
+    "skin": "1",
+    "orientation": [
+      90,
+      0,
+      -90
+    ]
+  },
+  {
+    "appId": 1902490,
+    "slug": "aperture-desk-job",
+    "title": "Aperture Desk Job",
+    "game": "Aperture Desk Job/game/steampal",
+    "engine": "source2",
+    "model": "models/cores/training_core/training_core_sphere.vmdl_c",
+    "extras": [
+      "models/cores/training_core/moustache.vmdl_c"
+    ],
+    "character": "Grady",
+    "family": "deskjob",
+    "sequence": "idle",
+    "orientation": [
+      0,
+      0,
+      0
+    ],
+    "cast": [
+      {
+        "model": "models/cores/training_core/training_core_sphere.vmdl_c",
+        "name": "Grady",
+        "role": "hero",
+        "action": "idle",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 2.35,
+        "heading": 0
+      }
+    ]
+  },
+  {
+    "appId": 500,
+    "slug": "left-4-dead",
+    "title": "Left 4 Dead",
+    "game": "left 4 dead/left4dead",
+    "engine": "source1",
+    "model": "models/survivors/survivor_namvet.mdl",
+    "character": "Bill",
+    "family": "mercy",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/survivors/survivor_namvet.mdl",
+        "name": "Bill",
+        "role": "hero",
+        "action": "Idle_Standing_rifle",
+        "stage": [
+          0.8,
+          -0.25,
+          0.1
+        ],
+        "height": 2.8,
+        "heading": -0.58,
+        "weapon": "models/w_models/weapons/w_rifle_m16a2.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      },
+      {
+        "model": "models/survivors/survivor_teenangst.mdl",
+        "name": "Zoey",
+        "role": "ally",
+        "action": "Idle_Standing_rifle",
+        "stage": [
+          2.55,
+          -0.1,
+          0.1
+        ],
+        "height": 2.8,
+        "heading": 0.58,
+        "weapon": "models/w_models/weapons/w_smg_uzi.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      },
+      {
+        "model": "models/infected/common_male01.mdl",
+        "name": "Common infected",
+        "role": "infected",
+        "action": "walkN",
+        "stage": [
+          1.3,
+          2.3,
+          0.1
+        ],
+        "height": 2.65,
+        "heading": 0.5
+      },
+      {
+        "model": "models/infected/hunter.mdl",
+        "name": "Hunter",
+        "role": "infected",
+        "action": "walkN",
+        "stage": [
+          2.5,
+          2.6,
+          0.1
+        ],
+        "height": 2.6,
+        "heading": -0.6
+      }
+    ]
+  },
+  {
+    "appId": 550,
+    "slug": "left-4-dead-2",
+    "title": "Left 4 Dead 2",
+    "game": "Left 4 Dead 2/left4dead2",
+    "engine": "source1",
+    "model": "models/survivors/survivor_gambler.mdl",
+    "character": "Nick",
+    "family": "carnival",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/survivors/survivor_gambler.mdl",
+        "name": "Nick",
+        "role": "hero",
+        "action": "Idle_Standing_rifle",
+        "stage": [
+          0.8,
+          -0.25,
+          0.1
+        ],
+        "height": 2.8,
+        "heading": -0.58,
+        "weapon": "models/w_models/weapons/w_rifle_ak47.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      },
+      {
+        "model": "models/survivors/survivor_producer.mdl",
+        "name": "Rochelle",
+        "role": "ally",
+        "action": "Idle_Standing_rifle",
+        "stage": [
+          2.55,
+          -0.1,
+          0.1
+        ],
+        "height": 2.8,
+        "heading": 0.58,
+        "weapon": "models/w_models/weapons/w_smg_uzi.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      },
+      {
+        "model": "models/infected/common_male01.mdl",
+        "name": "Common infected",
+        "role": "infected",
+        "action": "walkN",
+        "stage": [
+          1.3,
+          2.3,
+          0.1
+        ],
+        "height": 2.65,
+        "heading": 0.5
+      },
+      {
+        "model": "models/infected/hunter.mdl",
+        "name": "Hunter",
+        "role": "infected",
+        "action": "walkN",
+        "stage": [
+          2.5,
+          2.6,
+          0.1
+        ],
+        "height": 2.6,
+        "heading": -0.6
+      }
+    ]
+  },
+  {
+    "appId": 570,
+    "slug": "dota-2",
+    "title": "Dota 2",
+    "game": "dota 2 beta/game/dota",
+    "engine": "source2",
+    "model": "models/heroes/axe/axe.vmdl_c",
+    "extras": [
+      "models/heroes/axe/axe_armor.vmdl_c",
+      "models/heroes/axe/axe_belt.vmdl_c",
+      "models/heroes/axe/axe_hair.vmdl_c"
+    ],
+    "character": "Axe",
+    "family": "ancients",
+    "sequence": "axe_idle",
+    "cast": [
+      {
+        "model": "models/heroes/axe/axe.vmdl_c",
+        "name": "Axe",
+        "role": "hero",
+        "action": "axe_idle",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0,
+        "weapon": "models/heroes/axe/axe_weapon.vmdl_c",
+        "grip": "one-hand",
+        "weaponBindBone": "axe_1"
+      }
+    ]
+  },
+  {
+    "appId": 60,
+    "slug": "ricochet",
+    "title": "Ricochet",
+    "game": "Half-Life/ricochet",
+    "engine": "goldsrc",
+    "model": "models/player/male/male.mdl",
+    "character": "Ricochet male competitor",
+    "family": "ricochet",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/player/male/male.mdl",
+        "name": "Ricochet male competitor",
+        "role": "hero",
+        "action": "base_walk",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": 0,
+        "weapon": "models/p_disc.mdl",
+        "grip": "one-hand"
+      }
+    ]
+  },
+  {
+    "appId": 40,
+    "slug": "deathmatch-classic",
+    "title": "Deathmatch Classic",
+    "game": "Half-Life/dmc",
+    "engine": "goldsrc",
+    "model": "models/player.mdl",
+    "character": "Shared Half-Life player / Gordon",
+    "family": "keep",
+    "sequence": "idle",
+    "cast": [
+      {
+        "model": "models/player.mdl",
+        "name": "Shared Half-Life player / Gordon",
+        "role": "hero",
+        "action": "ref_aim_shotgun",
+        "stage": [
+          2,
+          0,
+          0.1
+        ],
+        "height": 3.1,
+        "heading": -0.58,
+        "weapon": "models/p_shotgun.mdl",
+        "grip": "two-hand",
+        "poseEquipment": true
+      }
+    ]
+  }
+]

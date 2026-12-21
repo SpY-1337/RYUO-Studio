@@ -1,0 +1,39 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'local.ryuo.pinmon'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'local.ryuo.pinmon'
+        minSdk 26
+        targetSdk 33
+        versionCode 11
+        versionName '0.11.0'
+    }
+    signingConfigs {
+        debug {
+            storeFile file('../../tools/debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            signingConfig signingConfigs.debug
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    sourceSets {
+        test.resources.srcDir('../../studio/ui')
+    }
+}
+
+// PC artwork remains a test resource; Android uses streamed video and local Orbit.
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+}

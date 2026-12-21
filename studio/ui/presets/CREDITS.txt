@@ -1,0 +1,10 @@
+RYUO Studio original background collection
+
+Thirty procedural animations authored for this project. Movies are rendered on the PC at2240x1080/30fps; source shaders and build scripts are in studio/artwork.
+
+Orbital Earth surface texture: NASA Blue Marble, courtesy of Reto Stockli (NASA/GSFC), NASA Earth Observatory.
+Source: https://science.nasa.gov/svs/blue-marble-a-seamless-image-mosaic-of-the-earth-wms/
+Build-source image and its exact hash are recorded in studio/artwork/textures/SOURCES.json.
+No NASA endorsement is implied.
+
+Game-inspired scenes use original procedural artwork. Existing owner-installed Valve character backgrounds retain their separate provenance records.

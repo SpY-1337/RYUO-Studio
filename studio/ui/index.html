@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>RYUO Studio</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/studio.css">
+  <link rel="stylesheet" href="/firmware.css">
+  <link rel="stylesheet" href="/game-profiles.css">
+  <link rel="stylesheet" href="/personal-profiles.css">
+  <link rel="stylesheet" href="/background-library.css">
+</head>
+<body>
+<div class="app">
+  <header class="titlebar">
+    <div class="brand" aria-label="RYUO Studio"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><strong>RYUO <span>Studio</span></strong></div>
+    <span class="build-label">v0.8.0</span>
+    <button class="button game-button" id="open-games">Game profiles<small id="games-state">Default</small></button>
+    <button class="button" id="open-standalone">After hours</button>
+    <button class="button" id="open-backgrounds">Backgrounds</button>
+    <button class="quiet settings-button" id="open-settings" aria-label="Display settings"><span class="icon" data-icon="settings"></span></button>
+    <button class="quiet help" id="help" aria-label="Keyboard shortcuts"><span class="icon" data-icon="help"></span></button>
+  </header>
+
+  <div class="page-heading">
+    <div><div class="device-eyebrow">ROG RYUO IV <span>/</span> Curved AMOLED</div><h1>Display studio<span class="heading-slashes" aria-hidden="true">///</span></h1></div>
+    <div class="heading-actions"><span class="feed-state" id="feed-state"><i></i><span>Connecting sensors</span></span><span class="heading-divider"></span><button id="reset" class="button"><span class="icon" data-icon="reset"></span>Restore default</button><button id="save" class="button primary"><span class="icon" data-icon="save"></span>Apply changes</button></div>
+  </div>
+
+  <div class="notice-banner" id="notice-banner" hidden role="status"><span id="notice-text"></span><button class="button small" id="recover-draft" hidden>Restore draft</button><button class="button small" id="discard-draft" hidden>Keep saved settings</button><button class="button small" id="reload-settings" hidden>Reload saved settings</button></div>
+  <div class="simulation-banner" id="simulation-banner" hidden role="status">SIMULATION · recorded Windows frames · physical Linux GPU verification pending · cooler controls disabled.</div>
+  <div class="game-preview-banner" id="game-preview-banner" hidden role="status"><span id="game-preview-label"></span><button class="button small" id="save-preview-image">Save preview image</button><button class="button small" id="game-preview-end">Return to saved layout</button></div>
+  <main class="workspace">
+    <section class="screen-section" aria-label="Display layout editor">
+      <div class="section-top"><div class="layout-name"><span class="red-tick"></span><h2 id="layout-title">Confirmed default</h2><span id="draft-state">Loading settings</span></div><div class="history"><button id="undo" class="quiet" disabled title="Undo (Ctrl+Z)" aria-label="Undo"><span class="icon" data-icon="undo"></span></button><button id="redo" class="quiet" disabled title="Redo (Ctrl+Shift+Z)" aria-label="Redo"><span class="icon" data-icon="redo"></span></button></div></div>
+      <div class="editor-frame">
+        <aside class="view-rail" aria-label="Display view">
+          <div class="view-buttons"><button class="view-button active" data-view="flat" aria-pressed="true"><span class="icon" data-icon="layout"></span><span>Arrange</span></button><button class="view-button" data-view="folded" aria-pressed="false"><span class="icon" data-icon="fold"></span><span>Folded view</span></button></div>
+          <button id="show-guides" class="rail-option active" aria-pressed="true"><span class="icon" data-icon="guides"></span><span>Fold guides</span></button>
+          <div class="brightness"><label for="brightness"><span class="icon" data-icon="sun"></span><span id="brightness-value">85%</span></label><input id="brightness" type="range" min="5" max="100" value="85" aria-label="Screen brightness" disabled><small>Screen brightness</small><small id="brightness-status">Waiting for cooler</small></div>
+        </aside>
+        <div class="preview-area">
+          <div class="canvas-toolbar"><span id="mode-instruction">Drag a widget to move it. Pull its corner to resize.</span><label class="snap-control"><input id="snap" type="checkbox" checked><span>Snap to grid</span></label></div>
+          <div class="stage" id="stage">
+            <div id="flat-fit">
+              <div class="surface-labels" aria-hidden="true"><span>Front · critical readings</span><span>Bend</span><span>Right face</span></div>
+              <div class="flat-surface" id="flat-surface">
+                <canvas id="screen-texture" width="2240" height="1080" aria-label="Screen texture with current sensors"></canvas>
+                <div id="grid" class="grid" aria-hidden="true"></div>
+                <div class="fold-guide front-guide" aria-hidden="true"><span>Front boundary</span></div><div class="fold-guide bend-guide" aria-hidden="true"></div>
+                <div id="widget-targets" aria-label="Movable screen widgets"></div>
+              </div>
+              <div class="surface-ruler" aria-hidden="true"><span>0</span><span>1344</span><span>1837</span><span>2240 px</span></div>
+            </div>
+            <canvas id="folded-canvas" aria-label="Calibrated folded screen preview" hidden></canvas>
+            <div class="folded-note" id="folded-note" hidden><span class="icon" data-icon="seat"></span><div><strong>Your seated view</strong><span>Right fold · 56° view · 30° elevation</span></div><button id="return-arrange" class="button small">Arrange widgets</button></div>
+          </div>
+          <div class="canvas-footer"><span class="resolution">2240 <span>×</span> 1080 <i></i> Continuous screen</span><span class="calibrated"><span class="icon" data-icon="check"></span><span id="calibration-status">Loading calibration</span></span></div>
+        </div>
+      </div>
+      <div class="placement-status" id="placement-status" role="status"><span class="icon" data-icon="check"></span><span>All six pin readings stay on the front.</span><span class="subtle">Front 60% · bend 22%</span></div>
+
+      <section class="scene-section" aria-labelledby="scenes-heading">
+        <div class="section-top"><div class="layout-name"><span class="red-tick"></span><h2 id="scenes-heading">Background Library</h2><button id="browse-backgrounds" class="button small">Browse30 presets &amp; your media</button></div><button id="motion" class="quiet motion" aria-pressed="false"><span class="icon" data-icon="pause"></span><span>Pause motion</span></button></div>
+        <div class="scene-list">
+          <button class="scene-card active" data-scene="orbit" aria-pressed="true"><span class="scene-art orbit-art"><i></i><i></i><i></i><b></b></span><span class="scene-details"><strong>Observatory</strong><small>Orbital motion</small></span><span class="scene-selection icon" data-icon="check"></span></button>
+          <button class="scene-card" data-scene="crimson" aria-pressed="false"><span class="scene-art crimson-art"><i></i><i></i><i></i></span><span class="scene-details"><strong>Crimson flow</strong><small>Ribbon depth</small></span><span class="scene-selection icon" data-icon="check"></span></button>
+          <button class="scene-card" data-scene="weather" aria-pressed="false"><span class="scene-art weather-art"><i></i><i></i><b></b></span><span class="scene-details"><strong>Weather room</strong><small>Follows local weather</small></span><span class="scene-selection icon" data-icon="check"></span></button>
+        </div>
+      </section>
+    </section>
+
+    <aside class="properties" aria-label="Widget controls">
+      <div class="property-tabs" role="tablist" aria-label="Widget controls"><button id="inspector-tab" role="tab" aria-selected="true" aria-controls="inspector" class="active">Selected widget</button><button id="library-tab" role="tab" aria-selected="false" aria-controls="library" tabindex="-1">Add widgets<span class="icon" data-icon="plus"></span></button></div>
+      <section id="inspector" role="tabpanel" aria-labelledby="inspector-tab">
+        <div class="selected-heading"><span class="selected-glyph icon" data-icon="pins"></span><div><h2 id="selected-name">Pin 1</h2><span id="selected-source">GPU connector current</span></div><button id="delete" class="quiet" title="Remove selected widget" aria-label="Remove selected widget"><span class="icon" data-icon="trash"></span></button></div>
+        <div class="inspector-content" id="inspector-content">
+          <label class="field title-field">Widget title<input id="widget-title" type="text" maxlength="45" value="Pin 1"></label>
+          <label class="field title-field" id="pin-style-field" hidden>Connector style<select id="pin-style"><option value="confirmed" disabled>Confirmed cards · original positions</option></select><small id="pin-style-note"></small></label>
+          <label class="field title-field" id="sensor-choice-field" hidden>Sensor<select id="sensor-choice"></select></label>
+          <label class="field title-field" id="fan-channel-field" hidden>Motherboard channel<select id="fan-channel"></select><small>Uses this exact reported name. Missing or ambiguous channels show a dash.</small></label>
+          <div class="property-group"><h3>Position <span>px</span></h3><div class="numeric-grid"><label><span>X</span><input id="widget-x" type="number" min="0" step="1"></label><label><span>Y</span><input id="widget-y" type="number" min="0" step="1"></label></div></div>
+          <div class="property-group"><h3>Size <span>px</span></h3><div class="numeric-grid"><label><span>W</span><input id="widget-w" type="number" min="1" step="1"></label><label><span>H</span><input id="widget-h" type="number" min="1" step="1"></label></div></div>
+          <div class="property-group text-scale"><label for="text-scale">Text size <output id="text-scale-value">100%</output></label><input id="text-scale" type="range" min="70" max="160" value="100"></div>
+          <div class="widget-reading"><div><span>Current reading</span><span id="reading-status" class="live-label">Live</span></div><strong id="selected-reading">— <small>A</small></strong><span id="reading-detail">Waiting for the sensor feed</span></div>
+          <div class="position-advice" id="position-advice"><span class="icon" data-icon="shield"></span><div><strong>On the front face</strong><p>Critical readings remain visible from your seat.</p></div></div>
+          <p class="edit-tip"><span class="icon" data-icon="move"></span><span>Arrow keys move a selected widget.<br>Hold Shift for 10 px steps.</span></p>
+        </div>
+        <div id="empty-selection" hidden><span class="icon" data-icon="layout"></span><h3>Choose a widget</h3><p>Select one on the canvas, or add a widget from the library.</p><button id="open-library" class="button">Add widgets</button></div>
+      </section>
+      <section id="library" role="tabpanel" aria-labelledby="library-tab" hidden>
+        <div class="library-intro"><h2>Make it your screen.</h2><p>Add a widget, then place it anywhere on the canvas.</p></div>
+        <div id="library-items"></div>
+        <div class="library-note"><span class="icon" data-icon="info"></span><p>Unavailable channels show a dash. All six measured pin currents move and resize together.</p></div>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="app-footer"><span><i></i><span id="save-note">Settings stored on this computer</span></span><button id="platform-info" class="footer-button"><span class="icon" data-icon="desktop"></span>Windows + Ubuntu / Linux Mint</button></footer>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<dialog id="settings-dialog" class="settings-dialog">
+ <div class="dialog-heading"><h2>Display settings</h2><button id="close-settings" class="quiet" aria-label="Close display settings"><span class="icon" data-icon="close"></span></button></div>
+ <section class="settings-geometry"><h3>Cooler connection & firmware</h3><p class="settings-hint">Select your cooler, check the exact ASUS firmware, and prepare a verified backup before installing the community dashboard.</p><button id="open-firmware" class="button" type="button">Open firmware installer</button></section>
+ <section class="settings-geometry"><h3>Startup</h3><label class="check-field"><input id="login-startup" type="checkbox" disabled>Start with Windows</label><p id="startup-status" class="settings-hint" role="status">Open settings to check login startup.</p><p class="settings-hint">Changes apply immediately. Studio starts minimized and reconnects the cooler after Windows resumes.</p></section>
+ <div class="settings-grid">
+  <section><h3>Appearance</h3><label class="field">Scene<select id="scene-choice"><option value="orbit">Observatory</option><option value="crimson">Crimson flow</option><option value="weather">Weather room</option><option value="rain">Rain room</option><option value="race">Trackside</option></select></label><label class="field">Screen accent<select id="screen-accent"><option value="mint">Mint</option><option value="blue">Blue</option><option value="amber">Amber</option></select></label><label class="field">Background contrast<input type="range" id="screen-contrast" min="35" max="95" value="76"></label><label class="field">Motion intensity<input type="range" id="motion-intensity" min="0" max="100" value="35"></label><p class="settings-hint">Widget positions are saved when you apply changes. Restore default changes the layout only.</p></section>
+  <section><h3>Local weather</h3><p id="weather-selected" class="settings-hint">Loading location</p><form id="weather-search"><label class="field">Town, city or UK postcode<input type="search" id="weather-query" maxlength="100" placeholder="Town, city or postcode"></label><button class="button small" type="submit" id="weather-find">Find location</button></form><div id="weather-results"></div><p id="weather-search-status" class="settings-hint" role="status"></p><div class="settings-pair"><label class="field">Units<select id="weather-units"><option value="celsius">Celsius</option><option value="fahrenheit">Fahrenheit</option></select></label><button id="weather-refresh" type="button" class="button small">Refresh weather</button></div><label class="check-field"><input id="weather-effects" type="checkbox" checked>Animate weather effects</label><p class="settings-hint" id="weather-status">Waiting for weather</p><small class="settings-hint">Weather data by Open-Meteo.com</small></section>
+ </div>
+ <details class="calibration-settings"><summary>Fold calibration <span id="geometry-state"></span></summary><div class="calibration-fields"><label class="field">Front %<input id="cal-front" type="number" min="52" max="76" step="0.1"></label><label class="field">Bend %<input id="cal-bend" type="number" min="4" max="24" step="0.1"></label><label class="field">View angle °<input id="cal-angle" type="number" min="0" max="75" step="1"></label><label class="field">Elevation °<input id="cal-pitch" type="number" min="0" max="45" step="1"></label><label class="field">Fold side<select id="cal-fold"><option value="right">Right</option><option value="left">Left</option></select></label></div><p class="settings-hint">Changing geometry clears confirmation. Apply the view, check the cooler from your seat, then confirm it. Custom widget coordinates remain where you put them.</p><button id="confirm-calibration" class="button small" type="button">Confirm calibration</button></details>
+ <div class="settings-dialog-actions"><span>Edits stay in the preview until applied.</span><button id="export-settings" class="button" type="button">Export saved profile</button><button id="apply-settings" class="button primary" type="button">Apply changes</button></div>
+</dialog>
+<dialog id="firmware-dialog" class="firmware-dialog">
+ <div class="dialog-heading"><h2>Cooler firmware installer</h2><button id="close-firmware" class="quiet" aria-label="Close firmware installer">✕</button></div>
+ <p class="firmware-intro">Install the community dashboard on the <strong>ASUS ROG RYUO IV SLC 360 ARGB</strong>. Studio reconstructs the reviewed image locally from your own firmware and saves a verified restore copy.</p>
+ <div class="firmware-support"><strong>Experimental · exact firmware match required</strong><span>ASUS V1.0.11 · build 20261114.100507 · cm16</span><span>Older, newer or modified firmware is refused. There is no automatic ASUS upgrade.</span></div>
+ <div class="firmware-steps">
+  <div class="firmware-step" id="fw-step-1"><b>1</b><div><strong>Check compatibility</strong><small>Read firmware identity, hashes and partition layout.</small></div></div>
+  <div class="firmware-step" id="fw-step-2"><b>2</b><div><strong>Back up & prepare</strong><small>Save verified product and full-super backups on this computer.</small></div></div>
+  <div class="firmware-step" id="fw-step-3"><b>3</b><div><strong>Test recovery</strong><small>Reboot the cooler into fastbootd and return without flashing.</small></div></div>
+  <div class="firmware-step" id="fw-step-4"><b>4</b><div><strong>Install & verify</strong><small>Confirm the device, write product and verify complete readback.</small></div></div>
+ </div>
+ <details class="firmware-connection"><summary>Connection & platform tools</summary><div class="firmware-fields"><label class="field">Selected cm16 cooler<select id="fw-device"><option value="">Select a cooler</option></select></label><label class="field">ADB executable<input id="fw-adb" type="text" value="adb" spellcheck="false"></label><label class="field">Fastboot executable<input id="fw-fastboot" type="text" value="fastboot" spellcheck="false"></label></div><div class="firmware-connection-actions"><button id="fw-scan" class="button small">Scan USB</button><button id="fw-save-device" class="button small">Save connection</button></div><p class="firmware-hint" id="fw-connection-note">Use Google's official platform tools. Windows also needs the signed USB driver for fastbootd. Connection changes take effect after reopening Studio.</p></details>
+ <div class="firmware-toolbar"><label class="field">Installation target<select id="fw-mode"><option value="dashboard">Community dashboard · Android 0.11.0</option><option value="stock">Restore exact ASUS stock product</option></select></label><button id="fw-check" class="button">Check compatibility</button><button id="fw-prepare" class="button">Back up & prepare</button><button id="fw-recovery" class="button">Test recovery</button></div>
+ <div class="firmware-status" role="status" aria-live="polite"><strong id="fw-state">IDLE</strong><p id="fw-message">Check compatibility before preparing an installation.</p><p id="fw-error" class="firmware-error" hidden></p><progress id="fw-progress" hidden></progress></div>
+ <dl class="firmware-review"><div><dt>Selected cooler</dt><dd id="fw-device-label">No cooler selected</dd></div><div><dt>Target</dt><dd id="fw-target">RYUO Studio Android receiver 0.11.0</dd></div><div class="wide"><dt>Private backup folder · keep this for recovery</dt><dd><code id="fw-backup-folder">Created during preparation</code></dd></div><div class="wide"><dt>Verified installation image SHA-256</dt><dd><code id="fw-image-hash">Created after compatibility and backup verification</code></dd></div></dl>
+ <p class="firmware-hint">Keep power and USB connected during recovery and installation. Only the reviewed logical product is written. Existing layout and brightness stay saved on this computer. Interrupted-write or cold-unbrick recovery has not been verified; this is an experimental community release. Native Ubuntu/Mint hardware acceptance remains pending.</p>
+ <div class="firmware-actions"><label class="field"><span id="fw-confirm-label">Type the cooler serial to confirm</span><input id="fw-confirm" type="text" autocomplete="off" spellcheck="false"></label><button id="fw-return" class="button">Return to Android</button><button id="fw-cancel" class="button">Cancel backup</button><button id="fw-install" class="button primary">Install verified image</button></div>
+</dialog>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="dialog-title"></h2><button id="close-dialog" class="quiet" aria-label="Close"><span class="icon" data-icon="close"></span></button></div><div id="dialog-content"></div><button id="dialog-done" class="button primary">Got it</button></dialog>
+<script src="/live-model.js"></script>
+<script src="/editor-session.js"></script>
+<script src="/display-model.js"></script>
+<script src="/weather-model.js"></script>
+<script src="/weather-effects.js"></script>
+<script type="module" src="/app.mjs"></script>
+</body>
+</html>

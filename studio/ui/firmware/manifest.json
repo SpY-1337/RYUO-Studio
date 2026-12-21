@@ -1,0 +1,25 @@
+{
+  "format": "ryuo-firmware-delta",
+  "version": 1,
+  "receiverVersion": "0.11.0",
+  "model": "ASUS ROG RYUO IV SLC 360 ARGB",
+  "testedAsusVersion": "V1.0.11",
+  "testedBuild": "20261114.100507",
+  "stockProductSha256": "5bf01f21125e8fd75f3dc456967fcf966a9481cbc0bd5c085a785d2d67997ee4",
+  "customProductSha256": "4adfa5d0606f94700a0e6d0e759ccd170e0a617907e4c392f758aff976bb38fe",
+  "productBytes": 19738624,
+  "files": [
+    {
+      "file": "dashboard.apk",
+      "bytes": 57861,
+      "sha256": "f51411f406d38fabe7991ce7e259a3d01e6454c4fcf20362794b40b818e826bf"
+    },
+    {
+      "file": "dashboard.product.patch",
+      "bytes": 107974,
+      "sha256": "d82bfc32fce4e2e94571c175d8ad59e3d484766bdfd991adb67327c5bb6b9472"
+    }
+  ],
+  "vendorFullFirmwareIncluded": false,
+  "privateSigningKeyIncluded": false
+}

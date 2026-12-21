@@ -1,0 +1,3 @@
+# Preserve reviewed source bytes; shell launchers remain POSIX.
+* -text
+*.sh text eol=lf

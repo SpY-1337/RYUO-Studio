@@ -1,0 +1,40 @@
+{
+  "format": "ryuo-studio",
+  "version": 1,
+  "settings": {
+    "accent": "mint",
+    "angle": 56,
+    "bend": 22,
+    "calibrationConfirmed": true,
+    "contrast": 76,
+    "fold": "right",
+    "front": 60,
+    "guides": true,
+    "motion": 35,
+    "paused": false,
+    "scene": "rain",
+    "side": "weather",
+    "view": "front",
+    "widgets": {
+      "board": true,
+      "cpu": true,
+      "gpu": true,
+      "pins": true,
+      "side": true
+    },
+    "pitch": 30,
+    "brightness": 85,
+    "weather": {
+      "location": {
+        "name": "Bromsgrove",
+        "region": "England",
+        "country": "United Kingdom",
+        "latitude": 52.365839,
+        "longitude": -2.063775,
+        "timezone": "Europe/London"
+      },
+      "units": "celsius",
+      "effects": true
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# Game profiles
+
+Open **Game profiles** in the shared Windows/Ubuntu/Linux Mint interface. Add a game, enter up to four exact process names, choose an animated scene/accent, and optionally capture the current widget layout. **Refresh processes** helps select a name. Controls save automatically; failures retain the previous profile and display an error. Export/import works across platforms; import merges by ID, preserves other games and retains the automatic-switching preference.
+
+**Preview on folded screen** changes only the PC preview and locks editing until **Return to saved layout**. It preserves the cooler, brightness, calibration and saved settings. **Use for this session** activates a profile manually; **Use default** returns immediately to the saved appearance. **Automatic** resumes detection. Manual choices reset when Studio closes.
+
+Automatic switching starts **off**. Enable it after configuring process names. The first enabled match wins; Move up/down sets priority. Entry waits2seconds, exit waits5seconds. Failed or stale scans restore the default. Windows names are case insensitive; native Linux names are case sensitive, while Proton/Wine`.exe` names are case insensitive. Match the actual game executable, not a generic Steam process. Empty process names make a manual-only profile.
+
+Profiles change scene/accent and optionally widgets. They cannot change brightness, weather location or fold calibration. The default settings file/revision remain unchanged during transitions. Studio0.5.0 streams the approved Valve character movies to Android0.6.0 and0.7.0; Android0.5.0 retains procedural artwork. Streaming is deployed on this cooler. The read-only feed and sensor acquisition stay separate. See [streamed backgrounds](STREAMED-BACKGROUNDS.md).
+
+The scene menu includes animated backgrounds for Half-Life, City17, Counter-Strike, Portal/Aperture, Team Fortress, Left4Dead, Day of Defeat, Dota, Alien Swarm, Ricochet and Deathmatch Classic. The approved character movies use the owner's installed game models/textures, with local provenance records; procedural family scenes remain available as fallbacks. Motion stays behind the readings; Pause motion and Motion intensity apply to these scenes too. Movies stream locally from the PC.
+
+For shared engines such as `hl.exe` and `hl2.exe`, enter **Shared engine game folders** to distinguish games: for example `valve, gearbox, bshift` for classic Half-Life, `cstrike, czero, czeror` for classic Counter-Strike, or `hl2, hl2_complete, episodic, ep2, lostcoast` for Half-Life2. Up to eight lowercase folders are supported. GoldSrc's readable base launch without `-game` identifies Half-Life (`valve`); Source requires an explicit folder. Missing or ambiguous launch metadata cannot select a folder-specific profile; dedicated game executables still match their exact names. Legacy profiles with no folders retain their original basename priority.
+
+Keep the previous profile export if rolling back to Studio0.3.0: that version cannot read the new optional folder rules or Valve scene IDs. Restore its profile backup along with its matching Android0.4.0 product image; keep the confirmed default settings untouched.
+
+CS2 and Dota 2 statistics use their supported Game State Integration, as described below. Other titles have no connected statistics provider. No FPS, score or game telemetry is invented. Existing pin/system/fan/storage/weather widgets remain available subject to actual sensor support.
+
+Profiles are in`game-profiles.json` beside the existing settings file: Windows`%LOCALAPPDATA%/RYUO Studio/`, Linux`$XDG_STATE_HOME/ryuo-studio/` or`~/.local/state/ryuo-studio/`. Corrupt files are retained and automatic changes disabled. Repair them from an exported profile backup; never replace the confirmed layout to repair game profiles.
+
+## Valve character backgrounds
+
+Thirty existing saved profiles are retained. The 27 approved Valve character clips are selected behind the existing family scenes, including each supported expansion, so profile count and the 32-profile limit do not change. Manual grouped profiles use the base title; automatic mode uses its debounced launch-folder identity. Changing a profile to another scene family respects that override. Exiting the game returns to the current saved default layout and brightness.
+# Live statistics for CS2 and Dota 2
+
+Open **Game profiles → Live game statistics → Install setup** for each installed game, then restart it. For Dota2 also add `-gamestateintegration` to its Steam Properties → Launch Options. The interface reports the receiver and configuration status; it does not install games or change unrelated integrations. The same controls/configuration format work on Windows, Ubuntu and Mint; actual Dota2 receipt under Linux remains unverified.
+
+During an automatically detected CS2/Dota2 session the existing side weather widget becomes a game HUD. It shows available health, armour/ammo or hero mana/level/gold and K/D/A. When you leave the game, weather returns. The six pin cards, confirmed fold, saved layout and brightness are unchanged. Disable the HUD with **Show on side weather widget**. Other Valve games keep their animated backgrounds and sensor/weather dashboard; no statistics provider is claimed for them.
+
+This uses the games' HTTP Game State Integration: [Valve's Counter-Strike reference](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive_Game_State_Integration). The receiver binds only literal127.0.0.1, accepts authenticated bounded JSON and publishes only a small sanitized HUD. Player names, Steam IDs and the configuration token are omitted from Studio/cooler telemetry. It does not read game memory or inject code. Waiting and stale game data are explicit; polling/drawing cannot renew an old game frame. The standard port is26770; an occupied port is preserved and reported. Keep another application from occupying that port.
+
+The private `game-statistics.json` in Studio's user data directory holds the endpoint/token/preference, separate from layout/profile exports. Integration setup writes only `gamestate_integration_ryuo_studio.cfg` inside the discovered installed game. Other integrations are preserved. Refreshing an owned configuration saves its prior bytes under `gsi-backups`; an unrecognized same-name file is preserved and setup reports an error. Remove the owned cfg to stop a game's submissions; disabling the HUD also discards received game values.

@@ -1,0 +1,8 @@
+{
+  "earth.png": {
+    "page": "https://science.nasa.gov/svs/blue-marble-a-seamless-image-mosaic-of-the-earth-wms/",
+    "download": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a002900/a002915/bluemarble-2048.png",
+    "credit": "Reto Stockli (NASA/GSFC), NASA Earth Observatory / Blue Marble",
+    "sha256": "ae6214b078ed0864c96f74bcb10ae3021f6eb116f8059797efe0fa9ea8b89d35"
+  }
+}

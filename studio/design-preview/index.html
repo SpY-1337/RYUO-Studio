@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>RYUO Studio · Desktop design preview</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/studio.css">
+</head>
+<body>
+<div class="app">
+  <header class="titlebar">
+    <a class="brand" href="/" aria-label="RYUO Studio"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><strong>RYUO <span>Studio</span></strong></a>
+    <span class="build-label">Desktop design preview</span>
+    <button class="quiet help" id="help" aria-label="Keyboard shortcuts"><span class="icon" data-icon="help"></span></button>
+  </header>
+
+  <div class="page-heading">
+    <div><div class="device-eyebrow">ROG RYUO IV <span>/</span> Curved AMOLED</div><h1>Display studio<span class="heading-slashes" aria-hidden="true">///</span></h1></div>
+    <div class="heading-actions"><span class="feed-state" id="feed-state"><i></i><span>Connecting sensors</span></span><span class="heading-divider"></span><button id="reset" class="button"><span class="icon" data-icon="reset"></span>Reset layout</button><button id="save" class="button primary"><span class="icon" data-icon="save"></span>Save draft</button></div>
+  </div>
+
+  <main class="workspace">
+    <section class="screen-section" aria-label="Display layout editor">
+      <div class="section-top"><div class="layout-name"><span class="red-tick"></span><h2>My default layout</h2><span id="draft-state">Unsaved preview</span></div><div class="history"><button id="undo" class="quiet" disabled title="Undo (Ctrl+Z)" aria-label="Undo"><span class="icon" data-icon="undo"></span></button><button id="redo" class="quiet" disabled title="Redo (Ctrl+Shift+Z)" aria-label="Redo"><span class="icon" data-icon="redo"></span></button></div></div>
+      <div class="editor-frame">
+        <aside class="view-rail" aria-label="Display view">
+          <div class="view-buttons"><button class="view-button active" data-view="flat" aria-pressed="true"><span class="icon" data-icon="layout"></span><span>Arrange</span></button><button class="view-button" data-view="folded" aria-pressed="false"><span class="icon" data-icon="fold"></span><span>Folded view</span></button></div>
+          <button id="show-guides" class="rail-option active" aria-pressed="true"><span class="icon" data-icon="guides"></span><span>Fold guides</span></button>
+          <div class="brightness"><label for="brightness"><span class="icon" data-icon="sun"></span><span id="brightness-value">85%</span></label><input id="brightness" type="range" min="5" max="100" value="85" aria-label="Preview brightness"><small>Preview brightness</small></div>
+        </aside>
+        <div class="preview-area">
+          <div class="canvas-toolbar"><span id="mode-instruction">Drag a widget to move it. Pull its corner to resize.</span><label class="snap-control"><input id="snap" type="checkbox" checked><span>Snap to grid</span></label></div>
+          <div class="stage" id="stage">
+            <div id="flat-fit">
+              <div class="surface-labels" aria-hidden="true"><span>Front · critical readings</span><span>Bend</span><span>Right face</span></div>
+              <div class="flat-surface" id="flat-surface">
+                <canvas id="screen-texture" width="2240" height="1080" aria-label="Screen texture with current sensors"></canvas>
+                <div id="grid" class="grid" aria-hidden="true"></div>
+                <div class="fold-guide front-guide" aria-hidden="true"><span>Front boundary</span></div><div class="fold-guide bend-guide" aria-hidden="true"></div>
+                <div id="widget-targets" aria-label="Movable screen widgets"></div>
+              </div>
+              <div class="surface-ruler" aria-hidden="true"><span>0</span><span>1344</span><span>1837</span><span>2240 px</span></div>
+            </div>
+            <canvas id="folded-canvas" aria-label="Calibrated folded screen preview" hidden></canvas>
+            <div class="folded-note" id="folded-note" hidden><span class="icon" data-icon="seat"></span><div><strong>Your seated view</strong><span>Right fold · 56° view · 30° elevation</span></div><button id="return-arrange" class="button small">Arrange widgets</button></div>
+          </div>
+          <div class="canvas-footer"><span class="resolution">2240 <span>×</span> 1080 <i></i> Continuous screen</span><span class="calibrated"><span class="icon" data-icon="check"></span>Fold calibration confirmed</span></div>
+        </div>
+      </div>
+      <div class="placement-status" id="placement-status" role="status"><span class="icon" data-icon="check"></span><span>All six pin readings stay on the front.</span><span class="subtle">Front 60% · bend 22%</span></div>
+
+      <section class="scene-section" aria-labelledby="scenes-heading">
+        <div class="section-top"><div class="layout-name"><span class="red-tick"></span><h2 id="scenes-heading">Scene library</h2><span>A continuous background, around the bend</span></div><button id="motion" class="quiet motion" aria-pressed="false"><span class="icon" data-icon="pause"></span><span>Pause motion</span></button></div>
+        <div class="scene-list">
+          <button class="scene-card active" data-scene="orbit" aria-pressed="true"><span class="scene-art orbit-art"><i></i><i></i><i></i><b></b></span><span class="scene-details"><strong>Observatory</strong><small>Orbital motion</small></span><span class="scene-selection icon" data-icon="check"></span></button>
+          <button class="scene-card" data-scene="crimson" aria-pressed="false"><span class="scene-art crimson-art"><i></i><i></i><i></i></span><span class="scene-details"><strong>Crimson flow</strong><small>Ribbon depth</small></span><span class="scene-selection icon" data-icon="check"></span></button>
+          <button class="scene-card" data-scene="weather" aria-pressed="false"><span class="scene-art weather-art"><i></i><i></i><b></b></span><span class="scene-details"><strong>Weather room</strong><small>Follows local weather</small></span><span class="scene-selection icon" data-icon="check"></span></button>
+        </div>
+      </section>
+    </section>
+
+    <aside class="properties" aria-label="Widget controls">
+      <div class="property-tabs" role="tablist" aria-label="Widget controls"><button id="inspector-tab" role="tab" aria-selected="true" aria-controls="inspector" class="active">Selected widget</button><button id="library-tab" role="tab" aria-selected="false" aria-controls="library" tabindex="-1">Add widgets<span class="icon" data-icon="plus"></span></button></div>
+      <section id="inspector" role="tabpanel" aria-labelledby="inspector-tab">
+        <div class="selected-heading"><span class="selected-glyph icon" data-icon="pins"></span><div><h2 id="selected-name">Pin 1</h2><span id="selected-source">GPU connector current</span></div><button id="delete" class="quiet" title="Remove selected widget" aria-label="Remove selected widget"><span class="icon" data-icon="trash"></span></button></div>
+        <div class="inspector-content" id="inspector-content">
+          <label class="field title-field">Widget title<input id="widget-title" type="text" maxlength="45" value="Pin 1"></label>
+          <div class="property-group"><h3>Position <span>px</span></h3><div class="numeric-grid"><label><span>X</span><input id="widget-x" type="number" min="0" step="1"></label><label><span>Y</span><input id="widget-y" type="number" min="0" step="1"></label></div></div>
+          <div class="property-group"><h3>Size <span>px</span></h3><div class="numeric-grid"><label><span>W</span><input id="widget-w" type="number" min="1" step="1"></label><label><span>H</span><input id="widget-h" type="number" min="1" step="1"></label></div></div>
+          <div class="property-group text-scale"><label for="text-scale">Text size <output id="text-scale-value">100%</output></label><input id="text-scale" type="range" min="70" max="160" value="100"></div>
+          <div class="widget-reading"><div><span>Current reading</span><span id="reading-status" class="live-label">Live</span></div><strong id="selected-reading">— <small>A</small></strong><span id="reading-detail">Waiting for the sensor feed</span></div>
+          <div class="position-advice" id="position-advice"><span class="icon" data-icon="shield"></span><div><strong>On the front face</strong><p>Critical readings remain visible from your seat.</p></div></div>
+          <p class="edit-tip"><span class="icon" data-icon="move"></span><span>Arrow keys move a selected widget.<br>Hold Shift for 10 px steps.</span></p>
+        </div>
+        <div id="empty-selection" hidden><span class="icon" data-icon="layout"></span><h3>Choose a widget</h3><p>Select one on the canvas, or add a widget from the library.</p><button id="open-library" class="button">Add widgets</button></div>
+      </section>
+      <section id="library" role="tabpanel" aria-labelledby="library-tab" hidden>
+        <div class="library-intro"><h2>Make it your screen.</h2><p>Add a widget, then place it anywhere on the canvas.</p></div>
+        <div id="library-items"></div>
+        <div class="library-note"><span class="icon" data-icon="info"></span><p>Unavailable sensor channels show a dash. Each pin card uses its own measured current.</p></div>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="app-footer"><span><i></i><span id="save-note">Preview only · cooler layout unchanged</span></span><button id="platform-info" class="footer-button"><span class="icon" data-icon="desktop"></span>Windows + Ubuntu / Linux Mint</button></footer>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="dialog-title"></h2><button id="close-dialog" class="quiet" aria-label="Close"><span class="icon" data-icon="close"></span></button></div><div id="dialog-content"></div><button id="dialog-done" class="button primary">Got it</button></dialog>
+<script src="/shared/live-model.js"></script>
+<script src="/shared/weather-model.js"></script>
+<script src="/shared/weather-effects.js"></script>
+<script type="module" src="/app.mjs"></script>
+</body>
+</html>

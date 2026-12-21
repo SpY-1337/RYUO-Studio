@@ -1,0 +1,186 @@
+{
+  "format": "ryuo-preset-concepts",
+  "version": 1,
+  "presets": [
+    {
+      "id": "orbital-earth",
+      "title": "Orbital Earth",
+      "collection": "Space",
+      "description": "A slowly rotating Earth with city lights; the horizon disappears around the right face while satellites pass at different depths."
+    },
+    {
+      "id": "event-horizon",
+      "title": "Event horizon",
+      "collection": "Space",
+      "description": "A spinning accretion disc with gravitational lensing; the bright ring bends into the side while the front behind readings stays restrained."
+    },
+    {
+      "id": "stellar-nursery",
+      "title": "Stellar nursery",
+      "collection": "Space",
+      "description": "Layered clouds and thousands of distant stars move in parallax; nearer dust drifts across the bend."
+    },
+    {
+      "id": "solar-observatory",
+      "title": "Solar observatory",
+      "collection": "Space",
+      "description": "A detailed sun rotates behind magnetic loops and slow solar flares; luminous arcs travel onto the side face."
+    },
+    {
+      "id": "warp-corridor",
+      "title": "Warp corridor",
+      "collection": "Space",
+      "description": "A deep star tunnel accelerates gently through the corner; a fixed distant focal point sells depth without shaking numbers."
+    },
+    {
+      "id": "neural-pathways",
+      "title": "Neural pathways",
+      "collection": "Computing",
+      "description": "Signals light branching traces that appear embedded inside a chip; activity travels from the front around the bend."
+    },
+    {
+      "id": "silicon-city",
+      "title": "Silicon city",
+      "collection": "Computing",
+      "description": "A miniature city built from processors, capacitors and heatsinks; camera movement reveals streets extending onto the side."
+    },
+    {
+      "id": "electron-run",
+      "title": "Electron run",
+      "collection": "Computing",
+      "description": "Glowing electrons race through layered copper traces; taller components cast moving shadows into the curved corner."
+    },
+    {
+      "id": "quantum-core",
+      "title": "Quantum core",
+      "collection": "Computing",
+      "description": "Suspended rings and a luminous central processor rotate at different speeds inside a dark chamber."
+    },
+    {
+      "id": "data-ocean",
+      "title": "Data ocean",
+      "collection": "Computing",
+      "description": "Packets rise like a field of light across a gridded circuit landscape; distant traffic continues beyond the bend."
+    },
+    {
+      "id": "fusion-chamber",
+      "title": "Fusion chamber",
+      "collection": "Science fiction",
+      "description": "A contained plasma sphere pulses inside rotating mechanical rings; reflections glide over the side face."
+    },
+    {
+      "id": "hologram-foundry",
+      "title": "Hologram foundry",
+      "collection": "Science fiction",
+      "description": "A scanner gradually builds and dissolves a floating mechanical model, with restrained scan lines and volumetric light."
+    },
+    {
+      "id": "orbital-dock",
+      "title": "Orbital dock",
+      "collection": "Science fiction",
+      "description": "A spacecraft slowly approaches an illuminated station; foreground gantries frame the curved side as a window."
+    },
+    {
+      "id": "mech-workshop",
+      "title": "Mech workshop",
+      "collection": "Science fiction",
+      "description": "Robotic arms assemble and test a small machine in the distance; foreground sparks drift across the right face."
+    },
+    {
+      "id": "cyberpunk-rooftop",
+      "title": "Cyberpunk rooftop",
+      "collection": "Science fiction",
+      "description": "Rain, distant flying traffic and animated neon signs in a layered night skyline viewed through a wraparound window."
+    },
+    {
+      "id": "deep-ocean",
+      "title": "Deep ocean",
+      "collection": "Nature",
+      "description": "Caustic light moves through dark water; bioluminescent fish and particles pass in front of and behind the bend."
+    },
+    {
+      "id": "aurora-valley",
+      "title": "Aurora valley",
+      "collection": "Nature",
+      "description": "Curtains of green and violet light sweep over a quiet mountain landscape; subtle star parallax creates depth."
+    },
+    {
+      "id": "storm-front",
+      "title": "Storm front",
+      "collection": "Nature",
+      "description": "Layered clouds roll slowly overhead, rain flows diagonally, and occasional softened lightning illuminates the distance."
+    },
+    {
+      "id": "lava-cavern",
+      "title": "Lava cavern",
+      "collection": "Nature",
+      "description": "Dark rock surrounds flowing lava and floating embers; a glowing fissure continues down the side face."
+    },
+    {
+      "id": "winter-forest",
+      "title": "Winter forest",
+      "collection": "Nature",
+      "description": "Snow drifts through near branches and distant trees; a gentle camera slide makes the right side reveal more forest."
+    },
+    {
+      "id": "liquid-chrome",
+      "title": "Liquid chrome",
+      "collection": "Abstract",
+      "description": "A reflective metallic ribbon folds through a dark virtual room, with controlled highlights moving across the corner."
+    },
+    {
+      "id": "silk-current",
+      "title": "Silk current",
+      "collection": "Abstract",
+      "description": "Soft translucent ribbons drift through several depth layers; the fold behaves like a continuous sculptural space."
+    },
+    {
+      "id": "prism-tunnel",
+      "title": "Prism tunnel",
+      "collection": "Abstract",
+      "description": "Refracted light travels through a geometric tunnel; color stays concentrated outside the key sensor area."
+    },
+    {
+      "id": "magnetic-field",
+      "title": "Magnetic field",
+      "collection": "Abstract",
+      "description": "Thousands of fine particles follow curved field lines around a hovering object, showing direction and depth."
+    },
+    {
+      "id": "impossible-room",
+      "title": "Impossible room",
+      "collection": "Abstract",
+      "description": "A miniature perspective room extends into the bend; cubes, shadows and windows create a stable anamorphic illusion."
+    },
+    {
+      "id": "dimensional-gateways",
+      "title": "Dimensional gateways",
+      "collection": "Game inspired",
+      "description": "Paired luminous gates open and close, showing a different room through each; objects cross the boundary in slow motion."
+    },
+    {
+      "id": "voxel-expedition",
+      "title": "Voxel expedition",
+      "collection": "Game inspired",
+      "description": "A tiny explorer travels through layered block terrain with day/night lighting and distant floating islands."
+    },
+    {
+      "id": "retro-arcade-skyline",
+      "title": "Retro arcade skyline",
+      "collection": "Game inspired",
+      "description": "Pixel ships, parallax buildings and restrained projectiles move through a colorful arcade scene."
+    },
+    {
+      "id": "neon-race-tunnel",
+      "title": "Neon race tunnel",
+      "collection": "Game inspired",
+      "description": "A vehicle passes through an illuminated tunnel; road markings flow continuously from front to right side."
+    },
+    {
+      "id": "dungeon-forge",
+      "title": "Dungeon forge",
+      "collection": "Game inspired",
+      "description": "A glowing sword and anvil sit inside a deep stone workshop; embers, gears and distant torchlight keep the scene alive."
+    }
+  ]
+}
