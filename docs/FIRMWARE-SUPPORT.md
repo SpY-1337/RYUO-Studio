@@ -27,7 +27,7 @@ Vendor upgrades stay in ASUS tools, using firmware obtained from the [model-spec
 
 ## Supporting another base
 
-1. Collect a reviewed, redacted report and identify the exact cooler variant using the [firmware compatibility issue form](https://github.com/SpY-1337/RYUO-Studio/issues/new?template=firmware-compatibility.yml).
+1. Collect a reviewed, redacted report and identify the exact cooler variant using the [firmware compatibility issue form](https://github.com/SpY-1337/RYUO-Studio-ROG-RYUO-IV-SLC-360-ARGB/issues/new?template=firmware-compatibility.yml).
 2. Obtain the legitimately available, exact ASUS base and review its layout, kernel, drivers and panel settings separately. Private owner backups stay private.
 3. Validate installation and matching stock restoration on suitable spare hardware before adding an exact base to the installer. Do not use a working owner's cooler as an assumed downgrade test.
 4. Publish the precise build/hash requirements and actual acceptance evidence. A matching model name, VM test or version number cannot substitute for this work.

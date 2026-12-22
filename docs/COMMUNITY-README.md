@@ -1,4 +1,4 @@
-# RYUO Studio
+# RYUO Studio - ASUS ROG RYUO IV SLC 360 ARGB
 
 **A community dashboard for the ASUS ROG RYUO IV SLC 360 ARGB curved cooler display.**
 
@@ -8,7 +8,7 @@ I love ASUS hardware. This curved display has enormous potential, and I wanted m
 
 **Independent community project. Experimental first public release. Not an ASUS product or endorsement.**
 
-[Download compiled apps and firmware components](https://github.com/SpY-1337/RYUO-Studio/releases) · [Firmware compatibility and installation](FIRMWARE-INSTALLATION.md) · [MIT licence](../LICENSE) · [Third-party notices](../THIRD_PARTY.md)
+[Download compiled apps and firmware components](https://github.com/SpY-1337/RYUO-Studio-ROG-RYUO-IV-SLC-360-ARGB/releases) · [Firmware compatibility and installation](FIRMWARE-INSTALLATION.md) · [MIT licence](../LICENSE) · [Third-party notices](../THIRD_PARTY.md)
 
 ## What it does
 

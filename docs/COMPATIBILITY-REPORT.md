@@ -8,7 +8,7 @@ Studio0.8.1 adds a report for owners whose firmware is not supported by the inst
 2. Choose **Collect read-only report**. Older builds can be identified even though they remain blocked by the installer.
 3. Open **Review redacted JSON** and inspect the entire report. Only bounded model, version, build timestamp, partition sizes and fixed status fields are exported. Unexpected values become unavailable instead of being copied verbatim.
 4. Check **I have reviewed this report before sharing it**, then **Copy JSON** or **Download JSON**. The filename is always `ryuo-compatibility-report.json`. If clipboard permission is unavailable, select the text inside the read-only report field and copy it normally, or download the file.
-5. Open the repository's [Firmware compatibility (read-only) issue form](https://github.com/SpY-1337/RYUO-Studio/issues/new?template=firmware-compatibility.yml), identify the cooler variant/OS and paste only the reviewed JSON. Studio does not submit an issue or upload the report.
+5. Open the repository's [Firmware compatibility (read-only) issue form](https://github.com/SpY-1337/RYUO-Studio-ROG-RYUO-IV-SLC-360-ARGB/issues/new?template=firmware-compatibility.yml), identify the cooler variant/OS and paste only the reviewed JSON. Studio does not submit an issue or upload the report.
 
 The report excludes serials and serial hashes, usernames, hostnames, local paths, network addresses, weather/location, settings, game-integration credentials, logs, raw device output and exception text. It contains no report UUID or collection timestamp. Review still matters before you post anything publicly. Do not paste the surrounding installer status, which includes the selected serial and private backup path.
 
