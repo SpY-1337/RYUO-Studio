@@ -7,7 +7,7 @@ body:
       value: |
         Unverified firmware remains blocked from flashing. This form requests investigation; it cannot authorize an installation.
 
-        In Studio0.8.1 or later, open Display settings → Open firmware installer → Collect read-only report. Review the JSON before sharing it. See the [report guide](https://github.com/SpY-1337/RYUO-Studio/blob/main/docs/COMPATIBILITY-REPORT.md) and [support table](https://github.com/SpY-1337/RYUO-Studio/blob/main/docs/FIRMWARE-SUPPORT.md).
+        In Studio0.8.1 or later, open Display settings → Open firmware installer → Collect read-only report. Review the JSON before sharing it. See the [report guide](https://github.com/SpY-1337/RYUO-Studio-ROG-RYUO-IV-SLC-360-ARGB/blob/main/docs/COMPATIBILITY-REPORT.md) and [support table](https://github.com/SpY-1337/RYUO-Studio-ROG-RYUO-IV-SLC-360-ARGB/blob/main/docs/FIRMWARE-SUPPORT.md).
 
         Do not attach full firmware backups, AppData/configuration folders, logs, installer status, serial numbers, tokens, local paths or screenshots revealing your location.
   - type: checkboxes
